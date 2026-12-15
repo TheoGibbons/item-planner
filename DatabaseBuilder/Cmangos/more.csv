@@ -1,0 +1,17 @@
+# What gives the items CMaNGOS's Classic-DB has no source for. Kept by hand; import-cmangos leaves it alone.
+# From pfQuest's database, https://github.com/shagu/pfQuest, by Eric Mauser (Shagu), under the MIT licence.
+# Fankriss the Unyielding: Pauldrons of the Unrelenting
+# Overlord Wyrmthalak: Heart of the Scale
+# Trash in the Temple of Ahn'Qiraj: Gloves of the Fallen Prophet
+# Vultros: Feathered Cape
+# Riverpaw Overseer: Overseer's Ring
+# Dark Iron Bombardier: Dark Iron Leather
+# Fargon Mortalak sells the Heavy Notched Belt
+item,kind,ids
+21639,npc,15510
+13164,npc,9568
+21890,npc,15240 15246 15252 15277
+5971,npc,462
+1189,npc,125
+5108,npc,4062
+12257,vendor,2845

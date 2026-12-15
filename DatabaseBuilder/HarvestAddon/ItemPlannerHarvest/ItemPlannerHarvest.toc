@@ -1,0 +1,9 @@
+## Interface: 16001
+## Title: ItemPlanner Harvest
+## Notes: Reads every item on its list from the game for the ItemPlanner database builder. Enable it only while rebuilding the database.
+## Version: 1.0.0
+## SavedVariables: ItemPlannerHarvestDB
+## IconTexture: Interface\Icons\INV_Misc_Bag_10
+
+HarvestList.lua
+ItemPlannerHarvest.lua

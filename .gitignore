@@ -1,0 +1,9 @@
+.idea
+# Zips made by Addon/package.ps1
+dist/
+# The game's own data, and reports that hold a character's name: see DatabaseBuilder/README.md
+DatabaseBuilder/Source/
+DatabaseBuilder/Harvest/
+DatabaseBuilder/Reports/
+DatabaseBuilder/Cache/
+__pycache__/

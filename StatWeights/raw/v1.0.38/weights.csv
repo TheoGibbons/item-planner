@@ -1,0 +1,1987 @@
+class,spec,build,stat,metric,weight,weight_stdev,samples
+druid,balance,Default,StatIntellect,DPS,0.169309,0.951675,1000
+druid,balance,Default,StatSpellDamage,DPS,0.766542,0.0354809,1000
+druid,balance,Default,StatArcaneDamage,DPS,0.492975,0.0302843,1000
+druid,balance,Default,StatNatureDamage,DPS,0.273567,0.0139252,1000
+druid,balance,Default,StatSpellPiercing,DPS,1.45381,0.334038,500
+druid,balance,Default,StatSpirit,DPS,0.0228287,0.688456,1000
+druid,balance,Default,StatHitRating,DPS,0.866796,2.22079,2300
+druid,balance,Default,StatCritRating,DPS,0.523464,0.921495,1000
+druid,balance,Default,StatHasteRating,DPS,0.737579,2.48248,3000
+druid,balance,Default,StatMP5,DPS,0.0575143,1.09176,1000
+druid,balance,Default,StatIntellect,TPS,0.151389,0.957637,1000
+druid,balance,Default,StatSpellDamage,TPS,0.766542,0.0354809,1000
+druid,balance,Default,StatArcaneDamage,TPS,0.492975,0.0302843,1000
+druid,balance,Default,StatNatureDamage,TPS,0.273567,0.0139252,1000
+druid,balance,Default,StatSpellPiercing,TPS,1.45381,0.334038,500
+druid,balance,Default,StatSpirit,TPS,-0.00149732,0.689009,1000
+druid,balance,Default,StatHitRating,TPS,0.867263,2.22614,2300
+druid,balance,Default,StatCritRating,TPS,0.52562,0.920064,1000
+druid,balance,Default,StatHasteRating,TPS,0.766169,2.49335,3000
+druid,balance,Default,StatMP5,TPS,-0.00259102,1.10079,1000
+druid,balance,Default,StatIntellect,DTPS,-0.0233355,0.16734,1000
+druid,balance,Default,StatSpellDamage,DTPS,0,0,1000
+druid,balance,Default,StatArcaneDamage,DTPS,0,0,1000
+druid,balance,Default,StatNatureDamage,DTPS,0,0,1000
+druid,balance,Default,StatSpellPiercing,DTPS,0.0118145,0.0235431,500
+druid,balance,Default,StatSpirit,DTPS,-0.0236552,0.155142,1000
+druid,balance,Default,StatHitRating,DTPS,-0.00455498,0.173095,2300
+druid,balance,Default,StatCritRating,DTPS,0.00426995,0.0694521,1000
+druid,balance,Default,StatHasteRating,DTPS,0.0181785,0.218097,3000
+druid,balance,Default,StatMP5,DTPS,-0.047761,0.244648,1000
+druid,feralcat,Default,StatStrength,DPS,0.671987,0.020497,1000
+druid,feralcat,Default,StatAgility,DPS,0.80462,0.695716,1000
+druid,feralcat,Default,StatAttackPower,DPS,0.277973,0.00822425,1000
+druid,feralcat,Default,StatHitRating,DPS,0.588312,1.95375,2300
+druid,feralcat,Default,StatCritRating,DPS,0.64858,0.697192,1000
+druid,feralcat,Default,StatHasteRating,DPS,0.300889,2.06968,2600
+druid,feralcat,Default,StatArmorPenetration,DPS,0.0984041,0.004889,1000
+druid,feralcat,Default,StatExpertiseRating,DPS,0.564485,1.94308,2300
+druid,feralcat,Default,StatPhysicalDamage,DPS,1.96444,0.0784181,1000
+druid,feralcat,Default,PseudoStatMainHandDps,DPS,2.44254,0.0963294,1000
+druid,feralcat,Default,PseudoStatFeralCombatSkill,DPS,5.04113,8.55544,43900
+druid,feralcat,Default,StatStrength,TPS,0.477117,0.0145568,1000
+druid,feralcat,Default,StatAgility,TPS,0.572545,0.495294,1000
+druid,feralcat,Default,StatAttackPower,TPS,0.197364,0.00584111,1000
+druid,feralcat,Default,StatHitRating,TPS,0.442168,1.39486,2300
+druid,feralcat,Default,StatCritRating,TPS,0.460959,0.495627,1000
+druid,feralcat,Default,StatHasteRating,TPS,0.228164,1.47595,2600
+druid,feralcat,Default,StatArmorPenetration,TPS,0.0698673,0.00347126,1000
+druid,feralcat,Default,StatExpertiseRating,TPS,0.425085,1.38711,2300
+druid,feralcat,Default,StatPhysicalDamage,TPS,1.39476,0.0556763,1000
+druid,feralcat,Default,PseudoStatMainHandDps,TPS,1.73422,0.0683969,1000
+druid,feralcat,Default,PseudoStatFeralCombatSkill,TPS,3.64644,6.10414,43900
+druid,feralcat,Default,StatStrength,DTPS,0,0,1000
+druid,feralcat,Default,StatAgility,DTPS,0.00184334,0.0426507,1000
+druid,feralcat,Default,StatAttackPower,DTPS,0,0,1000
+druid,feralcat,Default,StatHitRating,DTPS,-0.000619901,0.126408,2300
+druid,feralcat,Default,StatCritRating,DTPS,0.00505772,0.0438419,1000
+druid,feralcat,Default,StatHasteRating,DTPS,-0.00021609,0.132685,2600
+druid,feralcat,Default,StatArmorPenetration,DTPS,0,0,1000
+druid,feralcat,Default,StatExpertiseRating,DTPS,-0.00164946,0.119818,2300
+druid,feralcat,Default,StatPhysicalDamage,DTPS,0,0,1000
+druid,feralcat,Default,PseudoStatMainHandDps,DTPS,0,0,1000
+druid,feralcat,Default,PseudoStatFeralCombatSkill,DTPS,0.00588886,0.517782,43900
+hunter,dps,SV Weave,StatStrength,DPS,0.161547,0.0145292,1000
+hunter,dps,SV Weave,StatAgility,DPS,0.851228,0.33511,1000
+hunter,dps,SV Weave,StatIntellect,DPS,0.364733,0.0522076,1000
+hunter,dps,SV Weave,StatSpirit,DPS,0.0312508,0.129005,1000
+hunter,dps,SV Weave,StatAttackPower,DPS,0.146861,0.0132084,1000
+hunter,dps,SV Weave,StatRangedAttackPower,DPS,0.176421,0.00726377,1000
+hunter,dps,SV Weave,StatHitRating,DPS,0.11067,0.286458,500
+hunter,dps,SV Weave,StatCritRating,DPS,0.709482,0.483562,1000
+hunter,dps,SV Weave,StatHasteRating,DPS,-0.0467331,2.85961,3200
+hunter,dps,SV Weave,StatArmorPenetration,DPS,0.113794,0.0064254,1000
+hunter,dps,SV Weave,StatExpertiseRating,DPS,0.520405,1.72693,1200
+hunter,dps,SV Weave,StatMP5,DPS,0.0940357,0.192657,1000
+hunter,dps,SV Weave,StatPhysicalDamage,DPS,1.23791,0.0552954,1000
+hunter,dps,SV Weave,PseudoStatMainHandDps,DPS,2.08697,0.189784,1000
+hunter,dps,SV Weave,PseudoStatOffHandDps,DPS,0,0,0
+hunter,dps,SV Weave,PseudoStatRangedDps,DPS,1.58619,0.0943162,1000
+hunter,dps,SV Weave,PseudoStatRangedHitPercent,DPS,0,0,0
+hunter,dps,SV Weave,PseudoStatRangedCritPercent,DPS,5.36583,4.55738,1000
+hunter,dps,SV Weave,PseudoStatMainHandWeaponSkill,DPS,1.89695,4.21855,6700
+hunter,dps,SV Weave,StatStrength,TPS,0.161547,0.0145292,1000
+hunter,dps,SV Weave,StatAgility,TPS,0.851269,0.335143,1000
+hunter,dps,SV Weave,StatIntellect,TPS,0.365166,0.0528593,1000
+hunter,dps,SV Weave,StatSpirit,TPS,-0.0157212,0.0846874,1000
+hunter,dps,SV Weave,StatAttackPower,TPS,0.146861,0.0132084,1000
+hunter,dps,SV Weave,StatRangedAttackPower,TPS,0.176421,0.00726377,1000
+hunter,dps,SV Weave,StatHitRating,TPS,0.108488,0.283423,500
+hunter,dps,SV Weave,StatCritRating,TPS,0.7088,0.481906,1000
+hunter,dps,SV Weave,StatHasteRating,TPS,-0.0735878,2.98678,3200
+hunter,dps,SV Weave,StatArmorPenetration,TPS,0.113794,0.0064254,1000
+hunter,dps,SV Weave,StatExpertiseRating,TPS,0.515849,1.73402,1200
+hunter,dps,SV Weave,StatMP5,TPS,-0.0626463,0.146464,1000
+hunter,dps,SV Weave,StatPhysicalDamage,TPS,1.23791,0.0552954,1000
+hunter,dps,SV Weave,PseudoStatMainHandDps,TPS,2.08697,0.189784,1000
+hunter,dps,SV Weave,PseudoStatOffHandDps,TPS,0,0,0
+hunter,dps,SV Weave,PseudoStatRangedDps,TPS,1.58619,0.0943162,1000
+hunter,dps,SV Weave,PseudoStatRangedHitPercent,TPS,0,0,0
+hunter,dps,SV Weave,PseudoStatRangedCritPercent,TPS,5.35475,4.54783,1000
+hunter,dps,SV Weave,PseudoStatMainHandWeaponSkill,TPS,1.89489,4.23168,6700
+hunter,dps,SV Weave,StatStrength,DTPS,0,0,1000
+hunter,dps,SV Weave,StatAgility,DTPS,-9.448e-05,0.00331751,1000
+hunter,dps,SV Weave,StatIntellect,DTPS,0.00109055,0.0148561,1000
+hunter,dps,SV Weave,StatSpirit,DTPS,-0.0088568,0.170327,1000
+hunter,dps,SV Weave,StatAttackPower,DTPS,0,0,1000
+hunter,dps,SV Weave,StatRangedAttackPower,DTPS,0,0,1000
+hunter,dps,SV Weave,StatHitRating,DTPS,0.00421015,0.0950988,500
+hunter,dps,SV Weave,StatCritRating,DTPS,0.00409069,0.041465,1000
+hunter,dps,SV Weave,StatHasteRating,DTPS,0.0116375,0.263148,3200
+hunter,dps,SV Weave,StatArmorPenetration,DTPS,0,0,1000
+hunter,dps,SV Weave,StatExpertiseRating,DTPS,-0.0108577,0.16071,1200
+hunter,dps,SV Weave,StatMP5,DTPS,-0.0459187,0.269785,1000
+hunter,dps,SV Weave,StatPhysicalDamage,DTPS,0,0,1000
+hunter,dps,SV Weave,PseudoStatMainHandDps,DTPS,0,0,1000
+hunter,dps,SV Weave,PseudoStatOffHandDps,DTPS,0,0,0
+hunter,dps,SV Weave,PseudoStatRangedDps,DTPS,0,0,1000
+hunter,dps,SV Weave,PseudoStatRangedHitPercent,DTPS,0,0,0
+hunter,dps,SV Weave,PseudoStatRangedCritPercent,DTPS,0.00720763,0.27116,1000
+hunter,dps,SV Weave,PseudoStatMainHandWeaponSkill,DTPS,-0.00170129,0.39564,6700
+hunter,dps,SV Weave,StatStrength,HPS,0,0,1000
+hunter,dps,SV Weave,StatAgility,HPS,0,0,1000
+hunter,dps,SV Weave,StatIntellect,HPS,3.38583e-05,0.00107016,1000
+hunter,dps,SV Weave,StatSpirit,HPS,3.38583e-05,0.00107016,1000
+hunter,dps,SV Weave,StatAttackPower,HPS,0,0,1000
+hunter,dps,SV Weave,StatRangedAttackPower,HPS,0,0,1000
+hunter,dps,SV Weave,StatHitRating,HPS,0,0,500
+hunter,dps,SV Weave,StatCritRating,HPS,0,0,1000
+hunter,dps,SV Weave,StatHasteRating,HPS,0.0197323,0.0435088,3200
+hunter,dps,SV Weave,StatArmorPenetration,HPS,0,0,1000
+hunter,dps,SV Weave,StatExpertiseRating,HPS,0.0194247,0.03234,1200
+hunter,dps,SV Weave,StatMP5,HPS,3.89506e-07,0.0015055,1000
+hunter,dps,SV Weave,StatPhysicalDamage,HPS,0,0,1000
+hunter,dps,SV Weave,PseudoStatMainHandDps,HPS,0,0,1000
+hunter,dps,SV Weave,PseudoStatOffHandDps,HPS,0,0,0
+hunter,dps,SV Weave,PseudoStatRangedDps,HPS,0,0,1000
+hunter,dps,SV Weave,PseudoStatRangedHitPercent,HPS,0,0,0
+hunter,dps,SV Weave,PseudoStatRangedCritPercent,HPS,0,0,1000
+hunter,dps,SV Weave,PseudoStatMainHandWeaponSkill,HPS,0.0194532,0.0731901,6700
+hunter,dps,MM,StatStrength,DPS,0,0,0
+hunter,dps,MM,StatAgility,DPS,0.710825,0.270022,1000
+hunter,dps,MM,StatIntellect,DPS,0.451121,0.973105,1000
+hunter,dps,MM,StatSpirit,DPS,0.0721253,0.861456,1000
+hunter,dps,MM,StatAttackPower,DPS,0,0,0
+hunter,dps,MM,StatRangedAttackPower,DPS,0.237734,0.00906437,1000
+hunter,dps,MM,StatHitRating,DPS,0.0254432,0.0616626,500
+hunter,dps,MM,StatCritRating,DPS,0.683866,0.445454,1000
+hunter,dps,MM,StatHasteRating,DPS,0.462364,2.19808,2600
+hunter,dps,MM,StatArmorPenetration,DPS,0.0849227,0.00445897,1000
+hunter,dps,MM,StatExpertiseRating,DPS,0.156884,1.57983,1400
+hunter,dps,MM,StatMP5,DPS,0.2948,1.09902,1000
+hunter,dps,MM,StatPhysicalDamage,DPS,0.71017,0.0356749,1000
+hunter,dps,MM,PseudoStatMainHandDps,DPS,0,0,0
+hunter,dps,MM,PseudoStatOffHandDps,DPS,0,0,0
+hunter,dps,MM,PseudoStatRangedDps,DPS,2.34356,0.117727,1000
+hunter,dps,MM,PseudoStatRangedHitPercent,DPS,0,0,0
+hunter,dps,MM,PseudoStatRangedCritPercent,DPS,8.82651,6.23969,1000
+hunter,dps,MM,PseudoStatMainHandWeaponSkill,DPS,0,0,0
+hunter,dps,MM,StatStrength,TPS,0,0,0
+hunter,dps,MM,StatAgility,TPS,0.6657,0.266843,1000
+hunter,dps,MM,StatIntellect,TPS,0.434113,0.988756,1000
+hunter,dps,MM,StatSpirit,TPS,0.0730849,0.879638,1000
+hunter,dps,MM,StatAttackPower,TPS,0,0,0
+hunter,dps,MM,StatRangedAttackPower,TPS,0.229741,0.00904828,1000
+hunter,dps,MM,StatHitRating,TPS,0.0254432,0.0616626,500
+hunter,dps,MM,StatCritRating,TPS,0.59244,0.439748,1000
+hunter,dps,MM,StatHasteRating,TPS,0.464219,2.25963,2600
+hunter,dps,MM,StatArmorPenetration,TPS,0.0849227,0.00445897,1000
+hunter,dps,MM,StatExpertiseRating,TPS,0.0277784,1.65682,1400
+hunter,dps,MM,StatMP5,TPS,0.295919,1.13055,1000
+hunter,dps,MM,StatPhysicalDamage,TPS,0.71017,0.0356749,1000
+hunter,dps,MM,PseudoStatMainHandDps,TPS,0,0,0
+hunter,dps,MM,PseudoStatOffHandDps,TPS,0,0,0
+hunter,dps,MM,PseudoStatRangedDps,TPS,2.34356,0.117727,1000
+hunter,dps,MM,PseudoStatRangedHitPercent,TPS,0,0,0
+hunter,dps,MM,PseudoStatRangedCritPercent,TPS,8.21012,6.16065,1000
+hunter,dps,MM,PseudoStatMainHandWeaponSkill,TPS,0,0,0
+hunter,dps,MM,StatStrength,DTPS,0,0,0
+hunter,dps,MM,StatAgility,DTPS,0,0,1000
+hunter,dps,MM,StatIntellect,DTPS,0.000294412,0.0454546,1000
+hunter,dps,MM,StatSpirit,DTPS,-0.0017507,0.0782717,1000
+hunter,dps,MM,StatAttackPower,DTPS,0,0,0
+hunter,dps,MM,StatRangedAttackPower,DTPS,0,0,1000
+hunter,dps,MM,StatHitRating,DTPS,-0.00165001,0.0555049,500
+hunter,dps,MM,StatCritRating,DTPS,0.00294636,0.0213818,1000
+hunter,dps,MM,StatHasteRating,DTPS,-0.000472277,0.126388,2600
+hunter,dps,MM,StatArmorPenetration,DTPS,0,0,1000
+hunter,dps,MM,StatExpertiseRating,DTPS,-0.00236199,0.0676729,1400
+hunter,dps,MM,StatMP5,DTPS,-0.000331417,0.11394,1000
+hunter,dps,MM,StatPhysicalDamage,DTPS,0,0,1000
+hunter,dps,MM,PseudoStatMainHandDps,DTPS,0,0,0
+hunter,dps,MM,PseudoStatOffHandDps,DTPS,0,0,0
+hunter,dps,MM,PseudoStatRangedDps,DTPS,0,0,1000
+hunter,dps,MM,PseudoStatRangedHitPercent,DTPS,0,0,0
+hunter,dps,MM,PseudoStatRangedCritPercent,DTPS,0,0,1000
+hunter,dps,MM,PseudoStatMainHandWeaponSkill,DTPS,0,0,0
+hunter,dps,BM,StatStrength,DPS,0,0,0
+hunter,dps,BM,StatAgility,DPS,0.647241,0.321329,1000
+hunter,dps,BM,StatIntellect,DPS,0.262849,0.403355,1000
+hunter,dps,BM,StatSpirit,DPS,0.028407,0.340476,1000
+hunter,dps,BM,StatAttackPower,DPS,0,0,0
+hunter,dps,BM,StatRangedAttackPower,DPS,0.212034,0.00775244,1000
+hunter,dps,BM,StatHitRating,DPS,0.0167382,0.0496508,500
+hunter,dps,BM,StatCritRating,DPS,0.619334,0.506992,1000
+hunter,dps,BM,StatHasteRating,DPS,0.392536,1.8734,2400
+hunter,dps,BM,StatArmorPenetration,DPS,0.071327,0.00362668,1000
+hunter,dps,BM,StatExpertiseRating,DPS,0.303384,1.35728,1200
+hunter,dps,BM,StatMP5,DPS,0.0410476,0.465502,1000
+hunter,dps,BM,StatPhysicalDamage,DPS,0.592929,0.0300634,1000
+hunter,dps,BM,PseudoStatMainHandDps,DPS,0.256452,0.0134077,1000
+hunter,dps,BM,PseudoStatOffHandDps,DPS,0,0,0
+hunter,dps,BM,PseudoStatRangedDps,DPS,1.95667,0.0992093,1000
+hunter,dps,BM,PseudoStatRangedHitPercent,DPS,0,0,0
+hunter,dps,BM,PseudoStatRangedCritPercent,DPS,7.10758,6.35656,1000
+hunter,dps,BM,PseudoStatMainHandWeaponSkill,DPS,0,0,0
+hunter,dps,BM,StatStrength,TPS,0,0,0
+hunter,dps,BM,StatAgility,TPS,0.521992,0.291647,1000
+hunter,dps,BM,StatIntellect,TPS,0.214334,0.402306,1000
+hunter,dps,BM,StatSpirit,TPS,0.0130046,0.317825,1000
+hunter,dps,BM,StatAttackPower,TPS,0,0,0
+hunter,dps,BM,StatRangedAttackPower,TPS,0.178888,0.00737134,1000
+hunter,dps,BM,StatHitRating,TPS,0.0167382,0.0496508,500
+hunter,dps,BM,StatCritRating,TPS,0.409245,0.485691,1000
+hunter,dps,BM,StatHasteRating,TPS,0.356066,1.81284,2400
+hunter,dps,BM,StatArmorPenetration,TPS,0.071327,0.00362668,1000
+hunter,dps,BM,StatExpertiseRating,TPS,0.0167017,1.35696,1200
+hunter,dps,BM,StatMP5,TPS,0.0336162,0.453833,1000
+hunter,dps,BM,StatPhysicalDamage,TPS,0.592929,0.0300634,1000
+hunter,dps,BM,PseudoStatMainHandDps,TPS,0,0,1000
+hunter,dps,BM,PseudoStatOffHandDps,TPS,0,0,0
+hunter,dps,BM,PseudoStatRangedDps,TPS,1.95667,0.0992093,1000
+hunter,dps,BM,PseudoStatRangedHitPercent,TPS,0,0,0
+hunter,dps,BM,PseudoStatRangedCritPercent,TPS,5.64392,5.94596,1000
+hunter,dps,BM,PseudoStatMainHandWeaponSkill,TPS,0,0,0
+hunter,dps,BM,StatStrength,DTPS,0,0,0
+hunter,dps,BM,StatAgility,DTPS,-0.000250117,0.0123341,1000
+hunter,dps,BM,StatIntellect,DTPS,-0.000297558,0.0229575,1000
+hunter,dps,BM,StatSpirit,DTPS,0.00272879,0.0681283,1000
+hunter,dps,BM,StatAttackPower,DTPS,0,0,0
+hunter,dps,BM,StatRangedAttackPower,DTPS,0,0,1000
+hunter,dps,BM,StatHitRating,DTPS,-0.00461734,0.054801,500
+hunter,dps,BM,StatCritRating,DTPS,0.00197271,0.0308514,1000
+hunter,dps,BM,StatHasteRating,DTPS,-0.00283488,0.130953,2400
+hunter,dps,BM,StatArmorPenetration,DTPS,0,0,1000
+hunter,dps,BM,StatExpertiseRating,DTPS,0.000311253,0.0882499,1200
+hunter,dps,BM,StatMP5,DTPS,0.00123827,0.117899,1000
+hunter,dps,BM,StatPhysicalDamage,DTPS,0,0,1000
+hunter,dps,BM,PseudoStatMainHandDps,DTPS,0,0,1000
+hunter,dps,BM,PseudoStatOffHandDps,DTPS,0,0,0
+hunter,dps,BM,PseudoStatRangedDps,DTPS,0,0,1000
+hunter,dps,BM,PseudoStatRangedHitPercent,DTPS,0,0,0
+hunter,dps,BM,PseudoStatRangedCritPercent,DTPS,-0.00247977,0.309122,1000
+hunter,dps,BM,PseudoStatMainHandWeaponSkill,DTPS,0,0,0
+hunter,dps,SV,StatStrength,DPS,0,0,0
+hunter,dps,SV,StatAgility,DPS,0.695259,0.273658,1000
+hunter,dps,SV,StatIntellect,DPS,0.469719,0.659886,1000
+hunter,dps,SV,StatSpirit,DPS,0.0888393,0.521522,1000
+hunter,dps,SV,StatAttackPower,DPS,0,0,0
+hunter,dps,SV,StatRangedAttackPower,DPS,0.224033,0.00820672,1000
+hunter,dps,SV,StatHitRating,DPS,0.0203159,0.0553705,500
+hunter,dps,SV,StatCritRating,DPS,0.519692,0.416136,1000
+hunter,dps,SV,StatHasteRating,DPS,0.484674,1.06041,1000
+hunter,dps,SV,StatArmorPenetration,DPS,0.081946,0.00414254,1000
+hunter,dps,SV,StatExpertiseRating,DPS,0,0,0
+hunter,dps,SV,StatMP5,DPS,0.336393,0.75005,1000
+hunter,dps,SV,StatPhysicalDamage,DPS,0.686679,0.0328454,1000
+hunter,dps,SV,PseudoStatMainHandDps,DPS,0,0,0
+hunter,dps,SV,PseudoStatOffHandDps,DPS,0,0,0
+hunter,dps,SV,PseudoStatRangedDps,DPS,2.26604,0.10839,1000
+hunter,dps,SV,PseudoStatRangedHitPercent,DPS,0,0,0
+hunter,dps,SV,PseudoStatRangedCritPercent,DPS,7.17352,5.81642,1000
+hunter,dps,SV,PseudoStatMainHandWeaponSkill,DPS,0,0,0
+hunter,dps,SV,StatStrength,TPS,0,0,0
+hunter,dps,SV,StatAgility,TPS,0.695313,0.273699,1000
+hunter,dps,SV,StatIntellect,TPS,0.471547,0.662739,1000
+hunter,dps,SV,StatSpirit,TPS,0.0886492,0.524306,1000
+hunter,dps,SV,StatAttackPower,TPS,0,0,0
+hunter,dps,SV,StatRangedAttackPower,TPS,0.224033,0.00820672,1000
+hunter,dps,SV,StatHitRating,TPS,0.0203159,0.0553705,500
+hunter,dps,SV,StatCritRating,TPS,0.519863,0.416338,1000
+hunter,dps,SV,StatHasteRating,TPS,0.490104,1.06517,1000
+hunter,dps,SV,StatArmorPenetration,TPS,0.081946,0.00414254,1000
+hunter,dps,SV,StatExpertiseRating,TPS,0,0,0
+hunter,dps,SV,StatMP5,TPS,0.339008,0.757469,1000
+hunter,dps,SV,StatPhysicalDamage,TPS,0.686679,0.0328454,1000
+hunter,dps,SV,PseudoStatMainHandDps,TPS,0,0,0
+hunter,dps,SV,PseudoStatOffHandDps,TPS,0,0,0
+hunter,dps,SV,PseudoStatRangedDps,TPS,2.26604,0.10839,1000
+hunter,dps,SV,PseudoStatRangedHitPercent,TPS,0,0,0
+hunter,dps,SV,PseudoStatRangedCritPercent,TPS,7.17591,5.81937,1000
+hunter,dps,SV,PseudoStatMainHandWeaponSkill,TPS,0,0,0
+hunter,dps,SV,StatStrength,DTPS,0,0,0
+hunter,dps,SV,StatAgility,DTPS,0.00014673,0.0119181,1000
+hunter,dps,SV,StatIntellect,DTPS,0.00117588,0.0414015,1000
+hunter,dps,SV,StatSpirit,DTPS,-0.00018025,0.0558213,1000
+hunter,dps,SV,StatAttackPower,DTPS,0,0,0
+hunter,dps,SV,StatRangedAttackPower,DTPS,0,0,1000
+hunter,dps,SV,StatHitRating,DTPS,0.00160217,0.0597599,500
+hunter,dps,SV,StatCritRating,DTPS,0.00285358,0.0252382,1000
+hunter,dps,SV,StatHasteRating,DTPS,0.000821,0.0778136,1000
+hunter,dps,SV,StatArmorPenetration,DTPS,0,0,1000
+hunter,dps,SV,StatExpertiseRating,DTPS,0,0,0
+hunter,dps,SV,StatMP5,DTPS,-0.0025177,0.10074,1000
+hunter,dps,SV,StatPhysicalDamage,DTPS,0,0,1000
+hunter,dps,SV,PseudoStatMainHandDps,DTPS,0,0,0
+hunter,dps,SV,PseudoStatOffHandDps,DTPS,0,0,0
+hunter,dps,SV,PseudoStatRangedDps,DTPS,0,0,1000
+hunter,dps,SV,PseudoStatRangedHitPercent,DTPS,0,0,0
+hunter,dps,SV,PseudoStatRangedCritPercent,DTPS,0.00094231,0.151284,1000
+hunter,dps,SV,PseudoStatMainHandWeaponSkill,DTPS,0,0,0
+hunter,dps,SV Melee,StatStrength,DPS,0.21856,0.013211,1000
+hunter,dps,SV Melee,StatAgility,DPS,0.559731,0.194541,1000
+hunter,dps,SV Melee,StatIntellect,DPS,0.330799,0.906601,1000
+hunter,dps,SV Melee,StatSpirit,DPS,0,0,0
+hunter,dps,SV Melee,StatAttackPower,DPS,0.198691,0.01201,1000
+hunter,dps,SV Melee,StatRangedAttackPower,DPS,0.0732689,0.003049,1000
+hunter,dps,SV Melee,StatHitRating,DPS,0.539486,2.13658,4000
+hunter,dps,SV Melee,StatCritRating,DPS,0.650776,0.300048,1000
+hunter,dps,SV Melee,StatHasteRating,DPS,0.447927,2.91168,7400
+hunter,dps,SV Melee,StatArmorPenetration,DPS,0.0870428,0.00488648,1000
+hunter,dps,SV Melee,StatExpertiseRating,DPS,1.1566,2.47466,5300
+hunter,dps,SV Melee,StatMP5,DPS,0.0468447,1.21852,1400
+hunter,dps,SV Melee,StatPhysicalDamage,DPS,2.01043,0.0964488,1000
+hunter,dps,SV Melee,PseudoStatMainHandDps,DPS,2.43819,0.158009,1000
+hunter,dps,SV Melee,PseudoStatOffHandDps,DPS,0.627942,0.0461631,1000
+hunter,dps,SV Melee,PseudoStatRangedDps,DPS,0.167263,0.0247386,1000
+hunter,dps,SV Melee,PseudoStatRangedHitPercent,DPS,0,0,0
+hunter,dps,SV Melee,PseudoStatRangedCritPercent,DPS,2.18969,2.01573,1000
+hunter,dps,SV Melee,PseudoStatMainHandWeaponSkill,DPS,2.771,6.70376,38900
+hunter,dps,SV Melee,PseudoStatOffHandWeaponSkill,DPS,2.57449,8.02162,55600
+hunter,dps,SV Melee,StatStrength,TPS,0.21856,0.013211,1000
+hunter,dps,SV Melee,StatAgility,TPS,0.452598,0.181962,1000
+hunter,dps,SV Melee,StatIntellect,TPS,0.294057,0.932626,1000
+hunter,dps,SV Melee,StatSpirit,TPS,0,0,0
+hunter,dps,SV Melee,StatAttackPower,TPS,0.198691,0.01201,1000
+hunter,dps,SV Melee,StatRangedAttackPower,TPS,0.0467274,0.00296599,1000
+hunter,dps,SV Melee,StatHitRating,TPS,0.564392,2.1835,4000
+hunter,dps,SV Melee,StatCritRating,TPS,0.485255,0.279972,1000
+hunter,dps,SV Melee,StatHasteRating,TPS,0.464001,2.98709,7400
+hunter,dps,SV Melee,StatArmorPenetration,TPS,0.0870428,0.00488648,1000
+hunter,dps,SV Melee,StatExpertiseRating,TPS,0.91737,2.52163,5300
+hunter,dps,SV Melee,StatMP5,TPS,0.0125125,1.27239,1400
+hunter,dps,SV Melee,StatPhysicalDamage,TPS,2.01043,0.0964488,1000
+hunter,dps,SV Melee,PseudoStatMainHandDps,TPS,2.23093,0.157784,1000
+hunter,dps,SV Melee,PseudoStatOffHandDps,TPS,0.627942,0.0461631,1000
+hunter,dps,SV Melee,PseudoStatRangedDps,TPS,0.167263,0.0247386,1000
+hunter,dps,SV Melee,PseudoStatRangedHitPercent,TPS,0,0,0
+hunter,dps,SV Melee,PseudoStatRangedCritPercent,TPS,0.987522,1.15758,1000
+hunter,dps,SV Melee,PseudoStatMainHandWeaponSkill,TPS,2.77393,6.90667,38900
+hunter,dps,SV Melee,PseudoStatOffHandWeaponSkill,TPS,2.56953,8.24359,55600
+hunter,dps,SV Melee,StatStrength,DTPS,0,0,1000
+hunter,dps,SV Melee,StatAgility,DTPS,0,0,1000
+hunter,dps,SV Melee,StatIntellect,DTPS,0.00377362,0.0843073,1000
+hunter,dps,SV Melee,StatSpirit,DTPS,0,0,0
+hunter,dps,SV Melee,StatAttackPower,DTPS,0,0,1000
+hunter,dps,SV Melee,StatRangedAttackPower,DTPS,0,0,1000
+hunter,dps,SV Melee,StatHitRating,DTPS,0.000895797,0.187942,4000
+hunter,dps,SV Melee,StatCritRating,DTPS,0.00417291,0.0240359,1000
+hunter,dps,SV Melee,StatHasteRating,DTPS,-0.00150907,0.236926,7400
+hunter,dps,SV Melee,StatArmorPenetration,DTPS,0,0,1000
+hunter,dps,SV Melee,StatExpertiseRating,DTPS,-0.00327949,0.210268,5300
+hunter,dps,SV Melee,StatMP5,DTPS,-0.00572848,0.184761,1400
+hunter,dps,SV Melee,StatPhysicalDamage,DTPS,0,0,1000
+hunter,dps,SV Melee,PseudoStatMainHandDps,DTPS,0,0,1000
+hunter,dps,SV Melee,PseudoStatOffHandDps,DTPS,0,0,1000
+hunter,dps,SV Melee,PseudoStatRangedDps,DTPS,0,0,1000
+hunter,dps,SV Melee,PseudoStatRangedHitPercent,DTPS,0,0,0
+hunter,dps,SV Melee,PseudoStatRangedCritPercent,DTPS,0,0,1000
+hunter,dps,SV Melee,PseudoStatMainHandWeaponSkill,DTPS,0.000250998,0.533706,38900
+hunter,dps,SV Melee,PseudoStatOffHandWeaponSkill,DTPS,-0.0020885,0.66938,55600
+hunter,dps,SV Melee,StatStrength,HPS,0,0,1000
+hunter,dps,SV Melee,StatAgility,HPS,0,0,1000
+hunter,dps,SV Melee,StatIntellect,HPS,-0.0130198,0.109289,1000
+hunter,dps,SV Melee,StatSpirit,HPS,0,0,0
+hunter,dps,SV Melee,StatAttackPower,HPS,0,0,1000
+hunter,dps,SV Melee,StatRangedAttackPower,HPS,0,0,1000
+hunter,dps,SV Melee,StatHitRating,HPS,0.03886,0.246114,4000
+hunter,dps,SV Melee,StatCritRating,HPS,0,0,1000
+hunter,dps,SV Melee,StatHasteRating,HPS,0.0353543,0.322516,7400
+hunter,dps,SV Melee,StatArmorPenetration,HPS,0,0,1000
+hunter,dps,SV Melee,StatExpertiseRating,HPS,0.049778,0.302024,5300
+hunter,dps,SV Melee,StatMP5,HPS,-0.0173608,0.138597,1400
+hunter,dps,SV Melee,StatPhysicalDamage,HPS,0,0,1000
+hunter,dps,SV Melee,PseudoStatMainHandDps,HPS,0,0,1000
+hunter,dps,SV Melee,PseudoStatOffHandDps,HPS,0,0,1000
+hunter,dps,SV Melee,PseudoStatRangedDps,HPS,0,0,1000
+hunter,dps,SV Melee,PseudoStatRangedHitPercent,HPS,0,0,0
+hunter,dps,SV Melee,PseudoStatRangedCritPercent,HPS,0,0,1000
+hunter,dps,SV Melee,PseudoStatMainHandWeaponSkill,HPS,0.0465467,0.757793,38900
+hunter,dps,SV Melee,PseudoStatOffHandWeaponSkill,HPS,0.0779557,0.947629,55600
+mage,dps,Arcane / Arcane,StatIntellect,DPS,0.488339,0.974533,1000
+mage,dps,Arcane / Arcane,StatSpellDamage,DPS,0.54261,0.0283847,1000
+mage,dps,Arcane / Arcane,StatArcaneDamage,DPS,0.482619,0.0277512,1000
+mage,dps,Arcane / Arcane,StatFireDamage,DPS,0.0599915,0.00522713,1000
+mage,dps,Arcane / Arcane,StatFrostDamage,DPS,0,0,0
+mage,dps,Arcane / Arcane,StatSpellPiercing,DPS,1.41412,0.333372,500
+mage,dps,Arcane / Arcane,StatSpirit,DPS,0.127189,0.950363,1000
+mage,dps,Arcane / Arcane,StatHitRating,DPS,0.748382,1.79335,3000
+mage,dps,Arcane / Arcane,StatCritRating,DPS,0.359231,0.648525,1000
+mage,dps,Arcane / Arcane,StatHasteRating,DPS,0.392824,1.91637,3400
+mage,dps,Arcane / Arcane,StatMana,DPS,0.00874907,0.179243,1000
+mage,dps,Arcane / Arcane,StatMP5,DPS,0.142594,1.00366,1000
+mage,dps,Arcane / Arcane,PseudoStatSchoolHitPercentArcane,DPS,6.53687,16.9996,2700
+mage,dps,Arcane / Arcane,PseudoStatSchoolHitPercentFire,DPS,0.906475,7.05295,500
+mage,dps,Arcane / Arcane,PseudoStatSchoolHitPercentFrost,DPS,0,0,0
+mage,dps,Arcane / Arcane,StatIntellect,TPS,0.427208,0.948367,1000
+mage,dps,Arcane / Arcane,StatSpellDamage,TPS,0.44808,0.0240373,1000
+mage,dps,Arcane / Arcane,StatArcaneDamage,TPS,0.388089,0.0232668,1000
+mage,dps,Arcane / Arcane,StatFireDamage,TPS,0.0599915,0.00522713,1000
+mage,dps,Arcane / Arcane,StatFrostDamage,TPS,0,0,0
+mage,dps,Arcane / Arcane,StatSpellPiercing,TPS,1.18752,0.30672,500
+mage,dps,Arcane / Arcane,StatSpirit,TPS,0.0857982,0.932545,1000
+mage,dps,Arcane / Arcane,StatHitRating,TPS,0.628771,1.80076,3000
+mage,dps,Arcane / Arcane,StatCritRating,TPS,0.300461,0.629473,1000
+mage,dps,Arcane / Arcane,StatHasteRating,TPS,0.245842,1.87777,3400
+mage,dps,Arcane / Arcane,StatMana,TPS,0.00857213,0.174767,1000
+mage,dps,Arcane / Arcane,StatMP5,TPS,0.105229,0.978251,1000
+mage,dps,Arcane / Arcane,PseudoStatSchoolHitPercentArcane,TPS,5.34279,17.0915,2700
+mage,dps,Arcane / Arcane,PseudoStatSchoolHitPercentFire,TPS,0.88565,7.25172,500
+mage,dps,Arcane / Arcane,PseudoStatSchoolHitPercentFrost,TPS,0,0,0
+mage,dps,Arcane / Arcane Fire,StatIntellect,DPS,0.540072,1.3896,1400
+mage,dps,Arcane / Arcane Fire,StatSpellDamage,DPS,0.615232,0.0317259,1000
+mage,dps,Arcane / Arcane Fire,StatArcaneDamage,DPS,0.378839,0.0305776,1000
+mage,dps,Arcane / Arcane Fire,StatFireDamage,DPS,0.236393,0.0240929,1000
+mage,dps,Arcane / Arcane Fire,StatFrostDamage,DPS,0,0,0
+mage,dps,Arcane / Arcane Fire,StatSpellPiercing,DPS,1.53624,0.332228,500
+mage,dps,Arcane / Arcane Fire,StatSpirit,DPS,0.123496,1.35523,1400
+mage,dps,Arcane / Arcane Fire,StatHitRating,DPS,0.941807,2.48175,4500
+mage,dps,Arcane / Arcane Fire,StatCritRating,DPS,0.411553,0.961807,1000
+mage,dps,Arcane / Arcane Fire,StatHasteRating,DPS,0.537898,2.41258,4200
+mage,dps,Arcane / Arcane Fire,StatMana,DPS,0.00183606,0.348866,1000
+mage,dps,Arcane / Arcane Fire,StatMP5,DPS,0.168896,1.45196,1600
+mage,dps,Arcane / Arcane Fire,PseudoStatSchoolHitPercentArcane,DPS,5.61679,21.2974,3300
+mage,dps,Arcane / Arcane Fire,PseudoStatSchoolHitPercentFire,DPS,4.20696,15.6558,1800
+mage,dps,Arcane / Arcane Fire,PseudoStatSchoolHitPercentFrost,DPS,0,0,0
+mage,dps,Arcane / Arcane Fire,StatIntellect,TPS,0.476902,1.42172,1400
+mage,dps,Arcane / Arcane Fire,StatSpellDamage,TPS,0.527042,0.0272317,1000
+mage,dps,Arcane / Arcane Fire,StatArcaneDamage,TPS,0.290649,0.0230148,1000
+mage,dps,Arcane / Arcane Fire,StatFireDamage,TPS,0.236393,0.0240929,1000
+mage,dps,Arcane / Arcane Fire,StatFrostDamage,TPS,0,0,0
+mage,dps,Arcane / Arcane Fire,StatSpellPiercing,TPS,1.32702,0.307404,500
+mage,dps,Arcane / Arcane Fire,StatSpirit,TPS,0.0799718,1.3933,1400
+mage,dps,Arcane / Arcane Fire,StatHitRating,TPS,0.836892,2.44748,4500
+mage,dps,Arcane / Arcane Fire,StatCritRating,TPS,0.355164,0.979776,1000
+mage,dps,Arcane / Arcane Fire,StatHasteRating,TPS,0.582258,2.4145,4200
+mage,dps,Arcane / Arcane Fire,StatMana,TPS,0.00174398,0.374274,1000
+mage,dps,Arcane / Arcane Fire,StatMP5,TPS,0.136484,1.48605,1600
+mage,dps,Arcane / Arcane Fire,PseudoStatSchoolHitPercentArcane,TPS,4.42553,21.1188,3300
+mage,dps,Arcane / Arcane Fire,PseudoStatSchoolHitPercentFire,TPS,4.11894,15.7402,1800
+mage,dps,Arcane / Arcane Fire,PseudoStatSchoolHitPercentFrost,TPS,0,0,0
+mage,dps,FFB / FFB,StatIntellect,DPS,0.127316,2.64891,3800
+mage,dps,FFB / FFB,StatSpellDamage,DPS,0.720021,0.0547202,1000
+mage,dps,FFB / FFB,StatArcaneDamage,DPS,0,0,0
+mage,dps,FFB / FFB,StatFireDamage,DPS,0.720021,0.0547202,1000
+mage,dps,FFB / FFB,StatFrostDamage,DPS,0,0,0
+mage,dps,FFB / FFB,StatSpellPiercing,DPS,1.60019,0.415948,500
+mage,dps,FFB / FFB,StatSpirit,DPS,-0.0646813,2.16942,2600
+mage,dps,FFB / FFB,StatHitRating,DPS,1.06029,2.99174,4700
+mage,dps,FFB / FFB,StatCritRating,DPS,0.684923,1.77821,1800
+mage,dps,FFB / FFB,StatHasteRating,DPS,0.87515,4.05523,8600
+mage,dps,FFB / FFB,StatMana,DPS,0.0245081,0.538246,1000
+mage,dps,FFB / FFB,StatMP5,DPS,-0.0959284,2.80945,4200
+mage,dps,FFB / FFB,PseudoStatSchoolHitPercentArcane,DPS,0,0,0
+mage,dps,FFB / FFB,PseudoStatSchoolHitPercentFire,DPS,10.6029,29.9174,4700
+mage,dps,FFB / FFB,PseudoStatSchoolHitPercentFrost,DPS,4.51108,19.815,2100
+mage,dps,FFB / FFB,StatIntellect,TPS,0.129382,2.67226,3800
+mage,dps,FFB / FFB,StatSpellDamage,TPS,0.720021,0.0547202,1000
+mage,dps,FFB / FFB,StatArcaneDamage,TPS,0,0,0
+mage,dps,FFB / FFB,StatFireDamage,TPS,0.720021,0.0547202,1000
+mage,dps,FFB / FFB,StatFrostDamage,TPS,0,0,0
+mage,dps,FFB / FFB,StatSpellPiercing,TPS,1.60019,0.415948,500
+mage,dps,FFB / FFB,StatSpirit,TPS,-0.0786129,2.18971,2600
+mage,dps,FFB / FFB,StatHitRating,TPS,1.07123,3.01698,4700
+mage,dps,FFB / FFB,StatCritRating,TPS,0.692101,1.79294,1800
+mage,dps,FFB / FFB,StatHasteRating,TPS,0.909877,4.08903,8600
+mage,dps,FFB / FFB,StatMana,TPS,0.0254844,0.540081,1000
+mage,dps,FFB / FFB,StatMP5,TPS,-0.127397,2.83615,4200
+mage,dps,FFB / FFB,PseudoStatSchoolHitPercentArcane,TPS,0,0,0
+mage,dps,FFB / FFB,PseudoStatSchoolHitPercentFire,TPS,10.7123,30.1698,4700
+mage,dps,FFB / FFB,PseudoStatSchoolHitPercentFrost,TPS,4.5431,19.9981,2100
+mage,dps,Fire / Fire,StatIntellect,DPS,0.336654,1.14387,1000
+mage,dps,Fire / Fire,StatSpellDamage,DPS,0.692846,0.0355926,1000
+mage,dps,Fire / Fire,StatArcaneDamage,DPS,0.0865186,0.0176603,1000
+mage,dps,Fire / Fire,StatFireDamage,DPS,0.606328,0.0387638,1000
+mage,dps,Fire / Fire,StatFrostDamage,DPS,0,0,0
+mage,dps,Fire / Fire,StatSpellPiercing,DPS,1.52116,0.362874,500
+mage,dps,Fire / Fire,StatSpirit,DPS,0.0917988,0.610612,1000
+mage,dps,Fire / Fire,StatHitRating,DPS,1.03094,3.43208,6700
+mage,dps,Fire / Fire,StatCritRating,DPS,0.58039,1.53331,1400
+mage,dps,Fire / Fire,StatHasteRating,DPS,0.545613,4.95304,14000
+mage,dps,Fire / Fire,StatMana,DPS,0.00987111,0.293492,1000
+mage,dps,Fire / Fire,StatMP5,DPS,0.120947,0.66206,1000
+mage,dps,Fire / Fire,PseudoStatSchoolHitPercentArcane,DPS,0.802928,17.1064,1700
+mage,dps,Fire / Fire,PseudoStatSchoolHitPercentFire,DPS,9.25935,30.4342,5300
+mage,dps,Fire / Fire,PseudoStatSchoolHitPercentFrost,DPS,0,0,0
+mage,dps,Fire / Fire,StatIntellect,TPS,0.334132,1.1856,1000
+mage,dps,Fire / Fire,StatSpellDamage,TPS,0.666891,0.0356662,1000
+mage,dps,Fire / Fire,StatArcaneDamage,TPS,0.060563,0.0123622,1000
+mage,dps,Fire / Fire,StatFireDamage,TPS,0.606328,0.0387638,1000
+mage,dps,Fire / Fire,StatFrostDamage,TPS,0,0,0
+mage,dps,Fire / Fire,StatSpellPiercing,TPS,1.46951,0.358651,500
+mage,dps,Fire / Fire,StatSpirit,TPS,0.0836914,0.610547,1000
+mage,dps,Fire / Fire,StatHitRating,TPS,1.00978,3.53442,6700
+mage,dps,Fire / Fire,StatCritRating,TPS,0.584226,1.58491,1400
+mage,dps,Fire / Fire,StatHasteRating,TPS,0.386671,5.12063,14000
+mage,dps,Fire / Fire,StatMana,TPS,0.0101334,0.303072,1000
+mage,dps,Fire / Fire,StatMP5,TPS,0.108709,0.661589,1000
+mage,dps,Fire / Fire,PseudoStatSchoolHitPercentArcane,TPS,0.512528,17.7009,1700
+mage,dps,Fire / Fire,PseudoStatSchoolHitPercentFire,TPS,9.33544,31.3397,5300
+mage,dps,Fire / Fire,PseudoStatSchoolHitPercentFrost,TPS,0,0,0
+mage,dps,Frost / Frost Incin,StatIntellect,DPS,0.358411,1.04823,1000
+mage,dps,Frost / Frost Incin,StatSpellDamage,DPS,0.654527,0.0422718,1000
+mage,dps,Frost / Frost Incin,StatArcaneDamage,DPS,0,0,0
+mage,dps,Frost / Frost Incin,StatFireDamage,DPS,0,0,0
+mage,dps,Frost / Frost Incin,StatFrostDamage,DPS,0.654527,0.0422718,1000
+mage,dps,Frost / Frost Incin,StatSpellPiercing,DPS,1.40164,0.422007,500
+mage,dps,Frost / Frost Incin,StatSpirit,DPS,0.217193,1.04251,1000
+mage,dps,Frost / Frost Incin,StatHitRating,DPS,1.00495,1.98642,2600
+mage,dps,Frost / Frost Incin,StatCritRating,DPS,0.459743,0.562496,1000
+mage,dps,Frost / Frost Incin,StatHasteRating,DPS,0.56378,1.60657,1800
+mage,dps,Frost / Frost Incin,StatMana,DPS,0.0245459,0.328727,1000
+mage,dps,Frost / Frost Incin,StatMP5,DPS,0.562143,1.42203,1400
+mage,dps,Frost / Frost Incin,PseudoStatSchoolHitPercentArcane,DPS,0,0,0
+mage,dps,Frost / Frost Incin,PseudoStatSchoolHitPercentFire,DPS,0,0,0
+mage,dps,Frost / Frost Incin,PseudoStatSchoolHitPercentFrost,DPS,10.0495,19.8642,2600
+mage,dps,Frost / Frost Incin,StatIntellect,TPS,0.330864,0.974274,1000
+mage,dps,Frost / Frost Incin,StatSpellDamage,TPS,0.589074,0.0380446,1000
+mage,dps,Frost / Frost Incin,StatArcaneDamage,TPS,0,0,0
+mage,dps,Frost / Frost Incin,StatFireDamage,TPS,0,0,0
+mage,dps,Frost / Frost Incin,StatFrostDamage,TPS,0.589074,0.0380446,1000
+mage,dps,Frost / Frost Incin,StatSpellPiercing,TPS,1.26148,0.379806,500
+mage,dps,Frost / Frost Incin,StatSpirit,TPS,0.193889,0.975255,1000
+mage,dps,Frost / Frost Incin,StatHitRating,TPS,0.914271,1.82755,2600
+mage,dps,Frost / Frost Incin,StatCritRating,TPS,0.413768,0.506247,1000
+mage,dps,Frost / Frost Incin,StatHasteRating,TPS,0.520051,1.47837,1800
+mage,dps,Frost / Frost Incin,StatMana,TPS,0.0222937,0.300686,1000
+mage,dps,Frost / Frost Incin,StatMP5,TPS,0.512526,1.32657,1400
+mage,dps,Frost / Frost Incin,PseudoStatSchoolHitPercentArcane,TPS,0,0,0
+mage,dps,Frost / Frost Incin,PseudoStatSchoolHitPercentFire,TPS,0,0,0
+mage,dps,Frost / Frost Incin,PseudoStatSchoolHitPercentFrost,TPS,9.14271,18.2755,2600
+mage,dps,Frost / Frost Med,StatIntellect,DPS,0.144643,0.425742,1000
+mage,dps,Frost / Frost Med,StatSpellDamage,DPS,0.663087,0.0378284,1000
+mage,dps,Frost / Frost Med,StatArcaneDamage,DPS,0,0,0
+mage,dps,Frost / Frost Med,StatFireDamage,DPS,0,0,0
+mage,dps,Frost / Frost Med,StatFrostDamage,DPS,0.663087,0.0378284,1000
+mage,dps,Frost / Frost Med,StatSpellPiercing,DPS,1.41672,0.399525,500
+mage,dps,Frost / Frost Med,StatSpirit,DPS,0.0223093,0.41948,1000
+mage,dps,Frost / Frost Med,StatHitRating,DPS,0.970106,1.75279,2000
+mage,dps,Frost / Frost Med,StatCritRating,DPS,0.463313,0.558,1000
+mage,dps,Frost / Frost Med,StatHasteRating,DPS,0.712645,1.33335,1200
+mage,dps,Frost / Frost Med,StatMana,DPS,0.000790765,0.0235034,1000
+mage,dps,Frost / Frost Med,StatMP5,DPS,0.0349419,0.461772,1000
+mage,dps,Frost / Frost Med,PseudoStatSchoolHitPercentArcane,DPS,0,0,0
+mage,dps,Frost / Frost Med,PseudoStatSchoolHitPercentFire,DPS,0,0,0
+mage,dps,Frost / Frost Med,PseudoStatSchoolHitPercentFrost,DPS,9.70106,17.5279,2000
+mage,dps,Frost / Frost Med,StatIntellect,TPS,0.146357,0.437757,1000
+mage,dps,Frost / Frost Med,StatSpellDamage,TPS,0.663087,0.0378284,1000
+mage,dps,Frost / Frost Med,StatArcaneDamage,TPS,0,0,0
+mage,dps,Frost / Frost Med,StatFireDamage,TPS,0,0,0
+mage,dps,Frost / Frost Med,StatFrostDamage,TPS,0.663087,0.0378284,1000
+mage,dps,Frost / Frost Med,StatSpellPiercing,TPS,1.41672,0.399525,500
+mage,dps,Frost / Frost Med,StatSpirit,TPS,0.0183442,0.452467,1000
+mage,dps,Frost / Frost Med,StatHitRating,TPS,0.978908,1.7708,2000
+mage,dps,Frost / Frost Med,StatCritRating,TPS,0.463313,0.558,1000
+mage,dps,Frost / Frost Med,StatHasteRating,TPS,0.725556,1.35133,1200
+mage,dps,Frost / Frost Med,StatMana,TPS,0.000807579,0.0240316,1000
+mage,dps,Frost / Frost Med,StatMP5,TPS,0.0310411,0.502333,1000
+mage,dps,Frost / Frost Med,PseudoStatSchoolHitPercentArcane,TPS,0,0,0
+mage,dps,Frost / Frost Med,PseudoStatSchoolHitPercentFire,TPS,0,0,0
+mage,dps,Frost / Frost Med,PseudoStatSchoolHitPercentFrost,TPS,9.78908,17.708,2000
+paladin,retribution,Unsealed Wrath,StatStrength,DPS,0.484668,0.0397362,1000
+paladin,retribution,Unsealed Wrath,StatAgility,DPS,0.388207,0.419444,1200
+paladin,retribution,Unsealed Wrath,StatIntellect,DPS,0.296619,0.0407707,1000
+paladin,retribution,Unsealed Wrath,StatSpellDamage,DPS,0.390704,0.0208596,1000
+paladin,retribution,Unsealed Wrath,StatHolyDamage,DPS,0.317656,0.0147856,1000
+paladin,retribution,Unsealed Wrath,StatSpellPiercing,DPS,0.129434,0.077906,500
+paladin,retribution,Unsealed Wrath,StatAttackPower,DPS,0.201945,0.0165567,1000
+paladin,retribution,Unsealed Wrath,StatHitRating,DPS,0.160234,0.274275,500
+paladin,retribution,Unsealed Wrath,StatCritRating,DPS,0.544952,0.401692,1200
+paladin,retribution,Unsealed Wrath,StatHasteRating,DPS,0.508232,2.38483,37800
+paladin,retribution,Unsealed Wrath,StatArmorPenetration,DPS,0.0452543,0.00443304,1000
+paladin,retribution,Unsealed Wrath,StatExpertiseRating,DPS,1.09282,1.85229,22800
+paladin,retribution,Unsealed Wrath,StatMP5,DPS,-0.000296321,0.102932,1000
+paladin,retribution,Unsealed Wrath,PseudoStatMainHandDps,DPS,2.85501,0.232704,1000
+paladin,retribution,Unsealed Wrath,PseudoStatSchoolHitPercentHoly,DPS,0.922382,2.28121,500
+paladin,retribution,Unsealed Wrath,PseudoStatRangedHitPercent,DPS,0,0,0
+paladin,retribution,Unsealed Wrath,PseudoStatMainHandWeaponSkill,DPS,3.93318,4.52018,135700
+paladin,retribution,Unsealed Wrath,StatStrength,TPS,0.387734,0.031789,1000
+paladin,retribution,Unsealed Wrath,StatAgility,TPS,0.310579,0.335563,1200
+paladin,retribution,Unsealed Wrath,StatIntellect,TPS,0.237559,0.0329872,1000
+paladin,retribution,Unsealed Wrath,StatSpellDamage,TPS,0.312563,0.0166876,1000
+paladin,retribution,Unsealed Wrath,StatHolyDamage,TPS,0.254124,0.0118285,1000
+paladin,retribution,Unsealed Wrath,StatSpellPiercing,TPS,0.107361,0.066389,500
+paladin,retribution,Unsealed Wrath,StatAttackPower,TPS,0.161556,0.0132454,1000
+paladin,retribution,Unsealed Wrath,StatHitRating,TPS,0.128017,0.223055,500
+paladin,retribution,Unsealed Wrath,StatCritRating,TPS,0.436877,0.321318,1200
+paladin,retribution,Unsealed Wrath,StatHasteRating,TPS,0.413981,1.92429,37800
+paladin,retribution,Unsealed Wrath,StatArmorPenetration,TPS,0.0362034,0.00354643,1000
+paladin,retribution,Unsealed Wrath,StatExpertiseRating,TPS,0.88847,1.49605,22800
+paladin,retribution,Unsealed Wrath,StatMP5,TPS,-0.00700599,0.110017,1000
+paladin,retribution,Unsealed Wrath,PseudoStatMainHandDps,TPS,2.28401,0.186163,1000
+paladin,retribution,Unsealed Wrath,PseudoStatSchoolHitPercentHoly,TPS,0.74052,1.86004,500
+paladin,retribution,Unsealed Wrath,PseudoStatRangedHitPercent,TPS,0,0,0
+paladin,retribution,Unsealed Wrath,PseudoStatMainHandWeaponSkill,TPS,3.16055,3.65079,135700
+paladin,retribution,Unsealed Wrath,StatStrength,DTPS,0,0,1000
+paladin,retribution,Unsealed Wrath,StatAgility,DTPS,0,0,1200
+paladin,retribution,Unsealed Wrath,StatIntellect,DTPS,0.000803067,0.0107756,1000
+paladin,retribution,Unsealed Wrath,StatSpellDamage,DTPS,0,0,1000
+paladin,retribution,Unsealed Wrath,StatHolyDamage,DTPS,0,0,1000
+paladin,retribution,Unsealed Wrath,StatSpellPiercing,DTPS,0.0138822,0.0587856,500
+paladin,retribution,Unsealed Wrath,StatAttackPower,DTPS,0,0,1000
+paladin,retribution,Unsealed Wrath,StatHitRating,DTPS,-0.00425499,0.111776,500
+paladin,retribution,Unsealed Wrath,StatCritRating,DTPS,0.00279989,0.0185367,1200
+paladin,retribution,Unsealed Wrath,StatHasteRating,DTPS,-0.000340103,0.145113,37800
+paladin,retribution,Unsealed Wrath,StatArmorPenetration,DTPS,0,0,1000
+paladin,retribution,Unsealed Wrath,StatExpertiseRating,DTPS,-0.000572818,0.10013,22800
+paladin,retribution,Unsealed Wrath,StatMP5,DTPS,0.00023623,0.168355,1000
+paladin,retribution,Unsealed Wrath,PseudoStatMainHandDps,DTPS,0,0,1000
+paladin,retribution,Unsealed Wrath,PseudoStatSchoolHitPercentHoly,DTPS,-0.0323063,1.07161,500
+paladin,retribution,Unsealed Wrath,PseudoStatRangedHitPercent,DTPS,0,0,0
+paladin,retribution,Unsealed Wrath,PseudoStatMainHandWeaponSkill,DTPS,0.000735871,0.245505,135700
+paladin,retribution,Unsealed Wrath,StatStrength,HPS,0,0,1000
+paladin,retribution,Unsealed Wrath,StatAgility,HPS,0.000393706,0.00228975,1200
+paladin,retribution,Unsealed Wrath,StatIntellect,HPS,3.33566e-05,0.000532562,1000
+paladin,retribution,Unsealed Wrath,StatSpellDamage,HPS,0,0,1000
+paladin,retribution,Unsealed Wrath,StatHolyDamage,HPS,0,0,1000
+paladin,retribution,Unsealed Wrath,StatSpellPiercing,HPS,0,0,500
+paladin,retribution,Unsealed Wrath,StatAttackPower,HPS,0,0,1000
+paladin,retribution,Unsealed Wrath,StatHitRating,HPS,7.09844e-05,0.00094172,500
+paladin,retribution,Unsealed Wrath,StatCritRating,HPS,0.000634395,0.00213852,1200
+paladin,retribution,Unsealed Wrath,StatHasteRating,HPS,0.0133202,0.0644137,37800
+paladin,retribution,Unsealed Wrath,StatArmorPenetration,HPS,0,0,1000
+paladin,retribution,Unsealed Wrath,StatExpertiseRating,HPS,0.0360578,0.0547516,22800
+paladin,retribution,Unsealed Wrath,StatMP5,HPS,0,0,1000
+paladin,retribution,Unsealed Wrath,PseudoStatMainHandDps,HPS,0,0,1000
+paladin,retribution,Unsealed Wrath,PseudoStatSchoolHitPercentHoly,HPS,4.59799e-05,0.00657516,500
+paladin,retribution,Unsealed Wrath,PseudoStatRangedHitPercent,HPS,0,0,0
+paladin,retribution,Unsealed Wrath,PseudoStatMainHandWeaponSkill,HPS,0.0359118,0.129865,135700
+paladin,retribution,Holy Shock,StatStrength,DPS,0.404634,0.0305676,1000
+paladin,retribution,Holy Shock,StatAgility,DPS,0.314897,0.351481,1200
+paladin,retribution,Holy Shock,StatIntellect,DPS,0.304475,0.0735933,1000
+paladin,retribution,Holy Shock,StatSpellDamage,DPS,0.418216,0.0190601,1000
+paladin,retribution,Holy Shock,StatHolyDamage,DPS,0.350445,0.0124931,1000
+paladin,retribution,Holy Shock,StatSpellPiercing,DPS,0.135307,0.0785286,500
+paladin,retribution,Holy Shock,StatAttackPower,DPS,0.168598,0.0127365,1000
+paladin,retribution,Holy Shock,StatHitRating,DPS,0.294452,0.891915,7600
+paladin,retribution,Holy Shock,StatCritRating,DPS,0.502358,0.339102,1200
+paladin,retribution,Holy Shock,StatHasteRating,DPS,0.53921,2.30045,50400
+paladin,retribution,Holy Shock,StatArmorPenetration,DPS,0.036874,0.00330104,1000
+paladin,retribution,Holy Shock,StatExpertiseRating,DPS,0.803404,1.49573,21400
+paladin,retribution,Holy Shock,StatMP5,DPS,0.00384719,0.170917,1000
+paladin,retribution,Holy Shock,PseudoStatMainHandDps,DPS,2.35526,0.178015,1000
+paladin,retribution,Holy Shock,PseudoStatSchoolHitPercentHoly,DPS,2.15277,8.91228,7600
+paladin,retribution,Holy Shock,PseudoStatRangedHitPercent,DPS,0,0,0
+paladin,retribution,Holy Shock,PseudoStatMainHandWeaponSkill,DPS,3.37544,3.74423,133500
+paladin,retribution,Holy Shock,StatStrength,TPS,0.323707,0.0244541,1000
+paladin,retribution,Holy Shock,StatAgility,TPS,0.251918,0.281185,1200
+paladin,retribution,Holy Shock,StatIntellect,TPS,0.243738,0.0590141,1000
+paladin,retribution,Holy Shock,StatSpellDamage,TPS,0.334573,0.0152481,1000
+paladin,retribution,Holy Shock,StatHolyDamage,TPS,0.280356,0.00999447,1000
+paladin,retribution,Holy Shock,StatSpellPiercing,TPS,0.112478,0.0699254,500
+paladin,retribution,Holy Shock,StatAttackPower,TPS,0.134878,0.0101892,1000
+paladin,retribution,Holy Shock,StatHitRating,TPS,0.237783,0.713959,7600
+paladin,retribution,Holy Shock,StatCritRating,TPS,0.402918,0.271269,1200
+paladin,retribution,Holy Shock,StatHasteRating,TPS,0.441724,1.85527,50400
+paladin,retribution,Holy Shock,StatArmorPenetration,TPS,0.0294992,0.00264083,1000
+paladin,retribution,Holy Shock,StatExpertiseRating,TPS,0.654007,1.20826,21400
+paladin,retribution,Holy Shock,StatMP5,TPS,-0.0129441,0.162807,1000
+paladin,retribution,Holy Shock,PseudoStatMainHandDps,TPS,1.8842,0.142412,1000
+paladin,retribution,Holy Shock,PseudoStatSchoolHitPercentHoly,TPS,1.74977,7.13651,7600
+paladin,retribution,Holy Shock,PseudoStatRangedHitPercent,TPS,0,0,0
+paladin,retribution,Holy Shock,PseudoStatMainHandWeaponSkill,TPS,2.71132,3.02223,133500
+paladin,retribution,Holy Shock,StatStrength,DTPS,0,0,1000
+paladin,retribution,Holy Shock,StatAgility,DTPS,0,0,1200
+paladin,retribution,Holy Shock,StatIntellect,DTPS,0.000470628,0.0136826,1000
+paladin,retribution,Holy Shock,StatSpellDamage,DTPS,0,0,1000
+paladin,retribution,Holy Shock,StatHolyDamage,DTPS,0,0,1000
+paladin,retribution,Holy Shock,StatSpellPiercing,DTPS,0.0109594,0.0547573,500
+paladin,retribution,Holy Shock,StatAttackPower,DTPS,0,0,1000
+paladin,retribution,Holy Shock,StatHitRating,DTPS,-0.0020717,0.119366,7600
+paladin,retribution,Holy Shock,StatCritRating,DTPS,0.00271907,0.0187263,1200
+paladin,retribution,Holy Shock,StatHasteRating,DTPS,-0.000572179,0.15247,50400
+paladin,retribution,Holy Shock,StatArmorPenetration,DTPS,0,0,1000
+paladin,retribution,Holy Shock,StatExpertiseRating,DTPS,-0.00250146,0.0977389,21400
+paladin,retribution,Holy Shock,StatMP5,DTPS,-0.0203324,0.181246,1000
+paladin,retribution,Holy Shock,PseudoStatMainHandDps,DTPS,0,0,1000
+paladin,retribution,Holy Shock,PseudoStatSchoolHitPercentHoly,DTPS,-0.00518181,1.19325,7600
+paladin,retribution,Holy Shock,PseudoStatRangedHitPercent,DTPS,0,0,0
+paladin,retribution,Holy Shock,PseudoStatMainHandWeaponSkill,DTPS,-0.0027359,0.238439,133500
+paladin,retribution,Holy Shock,StatStrength,HPS,0,0,1000
+paladin,retribution,Holy Shock,StatAgility,HPS,0.000220498,0.00177676,1200
+paladin,retribution,Holy Shock,StatIntellect,HPS,1.71555e-05,0.000212759,1000
+paladin,retribution,Holy Shock,StatSpellDamage,HPS,0,0,1000
+paladin,retribution,Holy Shock,StatHolyDamage,HPS,0,0,1000
+paladin,retribution,Holy Shock,StatSpellPiercing,HPS,0,0,500
+paladin,retribution,Holy Shock,StatAttackPower,HPS,0,0,1000
+paladin,retribution,Holy Shock,StatHitRating,HPS,2.55813e-05,0.00348756,7600
+paladin,retribution,Holy Shock,StatCritRating,HPS,0.000391719,0.00161504,1200
+paladin,retribution,Holy Shock,StatHasteRating,HPS,0.0237031,0.0695306,50400
+paladin,retribution,Holy Shock,StatArmorPenetration,HPS,0,0,1000
+paladin,retribution,Holy Shock,StatExpertiseRating,HPS,0.0318705,0.0470663,21400
+paladin,retribution,Holy Shock,StatMP5,HPS,4.05585e-06,0.000128193,1000
+paladin,retribution,Holy Shock,PseudoStatMainHandDps,HPS,0,0,1000
+paladin,retribution,Holy Shock,PseudoStatSchoolHitPercentHoly,HPS,0.000115573,0.0355484,7600
+paladin,retribution,Holy Shock,PseudoStatRangedHitPercent,HPS,0,0,0
+paladin,retribution,Holy Shock,PseudoStatMainHandWeaponSkill,HPS,0.0322125,0.112948,133500
+priest,dps,Shadow,StatIntellect,DPS,0.145515,0.25165,1000
+priest,dps,Shadow,StatSpellDamage,DPS,0.551856,0.0160429,1000
+priest,dps,Shadow,StatHolyDamage,DPS,0,0,0
+priest,dps,Shadow,StatShadowDamage,DPS,0.551856,0.0160429,1000
+priest,dps,Shadow,StatSpellPiercing,DPS,1.38431,0.255828,500
+priest,dps,Shadow,StatSpirit,DPS,0.00562296,0.28905,1000
+priest,dps,Shadow,StatHitRating,DPS,0.643687,1.83514,3000
+priest,dps,Shadow,StatCritRating,DPS,0.518916,0.382238,1000
+priest,dps,Shadow,StatHasteRating,DPS,-0.037187,0.856119,1000
+priest,dps,Shadow,StatMana,DPS,0,0,0
+priest,dps,Shadow,StatMP5,DPS,0.0166339,0.395012,1000
+priest,dps,Shadow,PseudoStatSchoolHitPercentHoly,DPS,0,0,0
+priest,dps,Shadow,PseudoStatSchoolHitPercentShadow,DPS,6.43687,18.3514,3000
+priest,dps,Shadow,StatIntellect,TPS,0.102382,0.176167,1000
+priest,dps,Shadow,StatSpellDamage,TPS,0.38721,0.0110854,1000
+priest,dps,Shadow,StatHolyDamage,TPS,0,0,0
+priest,dps,Shadow,StatShadowDamage,TPS,0.38721,0.0110854,1000
+priest,dps,Shadow,StatSpellPiercing,TPS,0.975409,0.179843,500
+priest,dps,Shadow,StatSpirit,TPS,-0.00372599,0.195892,1000
+priest,dps,Shadow,StatHitRating,TPS,0.434415,1.36233,3000
+priest,dps,Shadow,StatCritRating,TPS,0.36509,0.268299,1000
+priest,dps,Shadow,StatHasteRating,TPS,-0.0129612,0.602045,1000
+priest,dps,Shadow,StatMana,TPS,0,0,0
+priest,dps,Shadow,StatMP5,TPS,-0.0133812,0.273238,1000
+priest,dps,Shadow,PseudoStatSchoolHitPercentHoly,TPS,0,0,0
+priest,dps,Shadow,PseudoStatSchoolHitPercentShadow,TPS,4.34415,13.6233,3000
+priest,dps,Shadow,StatIntellect,DTPS,0.00127377,0.0183331,1000
+priest,dps,Shadow,StatSpellDamage,DTPS,0,0,1000
+priest,dps,Shadow,StatHolyDamage,DTPS,0,0,0
+priest,dps,Shadow,StatShadowDamage,DTPS,0,0,1000
+priest,dps,Shadow,StatSpellPiercing,DTPS,0.0116666,0.0243272,500
+priest,dps,Shadow,StatSpirit,DTPS,-0.0068256,0.162841,1000
+priest,dps,Shadow,StatHitRating,DTPS,-0.00924996,0.191101,3000
+priest,dps,Shadow,StatCritRating,DTPS,0.00253702,0.0217092,1000
+priest,dps,Shadow,StatHasteRating,DTPS,0.00493097,0.104088,1000
+priest,dps,Shadow,StatMana,DTPS,0,0,0
+priest,dps,Shadow,StatMP5,DTPS,-0.0336635,0.223287,1000
+priest,dps,Shadow,PseudoStatSchoolHitPercentHoly,DTPS,0,0,0
+priest,dps,Shadow,PseudoStatSchoolHitPercentShadow,DTPS,-0.0924996,1.91101,3000
+priest,dps,Shadow,StatIntellect,Death,0,0,1000
+priest,dps,Shadow,StatSpellDamage,Death,0,0,1000
+priest,dps,Shadow,StatHolyDamage,Death,0,0,0
+priest,dps,Shadow,StatShadowDamage,Death,0,0,1000
+priest,dps,Shadow,StatSpellPiercing,Death,0,0,500
+priest,dps,Shadow,StatSpirit,Death,0,0,1000
+priest,dps,Shadow,StatHitRating,Death,0.0002,0,3000
+priest,dps,Shadow,StatCritRating,Death,0,0,1000
+priest,dps,Shadow,StatHasteRating,Death,0,0,1000
+priest,dps,Shadow,StatMana,Death,0,0,0
+priest,dps,Shadow,StatMP5,Death,0.0001,0,1000
+priest,dps,Shadow,PseudoStatSchoolHitPercentHoly,Death,0,0,0
+priest,dps,Shadow,PseudoStatSchoolHitPercentShadow,Death,0.002,0,3000
+priest,dps,Shadow,StatIntellect,HPS,0.0138606,0.0479484,1000
+priest,dps,Shadow,StatSpellDamage,HPS,0.055735,0.0059938,1000
+priest,dps,Shadow,StatHolyDamage,HPS,0,0,0
+priest,dps,Shadow,StatShadowDamage,HPS,0.055735,0.0059938,1000
+priest,dps,Shadow,StatSpellPiercing,HPS,0.194483,0.0600769,500
+priest,dps,Shadow,StatSpirit,HPS,-0.00323418,0.10411,1000
+priest,dps,Shadow,StatHitRating,HPS,0.153026,1.35868,3000
+priest,dps,Shadow,StatCritRating,HPS,0.0614459,0.0855343,1000
+priest,dps,Shadow,StatHasteRating,HPS,0.0388329,0.233187,1000
+priest,dps,Shadow,StatMana,HPS,0,0,0
+priest,dps,Shadow,StatMP5,HPS,-0.000742293,0.151092,1000
+priest,dps,Shadow,PseudoStatSchoolHitPercentHoly,HPS,0,0,0
+priest,dps,Shadow,PseudoStatSchoolHitPercentShadow,HPS,1.53026,13.5868,3000
+rogue,dps,Asn Muti,StatStrength,DPS,0.339442,0.0138343,1000
+rogue,dps,Asn Muti,StatAgility,DPS,0.588838,0.726895,1600
+rogue,dps,Asn Muti,StatStamina,DPS,0,0,0
+rogue,dps,Asn Muti,StatSpellPiercing,DPS,0.218374,0.061685,500
+rogue,dps,Asn Muti,StatAttackPower,DPS,0.308584,0.0125766,1000
+rogue,dps,Asn Muti,StatHitRating,DPS,0.593312,2.37468,16100
+rogue,dps,Asn Muti,StatCritRating,DPS,0.573879,0.861218,2200
+rogue,dps,Asn Muti,StatHasteRating,DPS,0.428541,2.96372,25000
+rogue,dps,Asn Muti,StatArmorPenetration,DPS,0.126798,0.00709869,1000
+rogue,dps,Asn Muti,StatExpertiseRating,DPS,0.801369,2.7018,20800
+rogue,dps,Asn Muti,StatPhysicalDamage,DPS,2.97907,0.119551,1000
+rogue,dps,Asn Muti,PseudoStatMainHandDps,DPS,2.26836,0.128037,1000
+rogue,dps,Asn Muti,PseudoStatOffHandDps,DPS,0.863952,0.0401573,1000
+rogue,dps,Asn Muti,PseudoStatMainHandWeaponSkill,DPS,3.87377,9.24158,242800
+rogue,dps,Asn Muti,PseudoStatOffHandWeaponSkill,DPS,1.73532,8.00251,182000
+rogue,dps,Asn Muti,StatStrength,TPS,0.241004,0.00982235,1000
+rogue,dps,Asn Muti,StatAgility,TPS,0.418075,0.516096,1600
+rogue,dps,Asn Muti,StatStamina,TPS,0,0,0
+rogue,dps,Asn Muti,StatSpellPiercing,TPS,0.155046,0.0437963,500
+rogue,dps,Asn Muti,StatAttackPower,TPS,0.219094,0.00892941,1000
+rogue,dps,Asn Muti,StatHitRating,TPS,0.421252,1.68602,16100
+rogue,dps,Asn Muti,StatCritRating,TPS,0.407454,0.611464,2200
+rogue,dps,Asn Muti,StatHasteRating,TPS,0.304264,2.10424,25000
+rogue,dps,Asn Muti,StatArmorPenetration,TPS,0.0900268,0.00504007,1000
+rogue,dps,Asn Muti,StatExpertiseRating,TPS,0.568972,1.91828,20800
+rogue,dps,Asn Muti,StatPhysicalDamage,TPS,2.11514,0.0848815,1000
+rogue,dps,Asn Muti,PseudoStatMainHandDps,TPS,1.61054,0.0909066,1000
+rogue,dps,Asn Muti,PseudoStatOffHandDps,TPS,0.613406,0.0285117,1000
+rogue,dps,Asn Muti,PseudoStatMainHandWeaponSkill,TPS,2.75038,6.56152,242800
+rogue,dps,Asn Muti,PseudoStatOffHandWeaponSkill,TPS,1.23208,5.68178,182000
+rogue,dps,Combat Venom,StatStrength,DPS,0.401206,0.0155154,1000
+rogue,dps,Combat Venom,StatAgility,DPS,0.675686,0.270305,1000
+rogue,dps,Combat Venom,StatStamina,DPS,0,0,0
+rogue,dps,Combat Venom,StatSpellPiercing,DPS,0.199397,0.0575826,500
+rogue,dps,Combat Venom,StatAttackPower,DPS,0.364733,0.0141049,1000
+rogue,dps,Combat Venom,StatHitRating,DPS,0.665446,1.85338,7000
+rogue,dps,Combat Venom,StatCritRating,DPS,0.592454,0.319768,1000
+rogue,dps,Combat Venom,StatHasteRating,DPS,0.489551,2.37157,11600
+rogue,dps,Combat Venom,StatArmorPenetration,DPS,0.125656,0.00582752,1000
+rogue,dps,Combat Venom,StatExpertiseRating,DPS,0.75517,2.04628,8600
+rogue,dps,Combat Venom,StatPhysicalDamage,DPS,2.91496,0.116601,1000
+rogue,dps,Combat Venom,PseudoStatMainHandDps,DPS,3.27686,0.180214,1000
+rogue,dps,Combat Venom,PseudoStatOffHandDps,DPS,1.22969,0.0680481,1000
+rogue,dps,Combat Venom,PseudoStatMainHandWeaponSkill,DPS,4.24231,6.57754,88100
+rogue,dps,Combat Venom,PseudoStatOffHandWeaponSkill,DPS,3.2737,6.4536,84800
+rogue,dps,Combat Venom,StatStrength,TPS,0.284857,0.011016,1000
+rogue,dps,Combat Venom,StatAgility,TPS,0.479737,0.191917,1000
+rogue,dps,Combat Venom,StatStamina,TPS,0,0,0
+rogue,dps,Combat Venom,StatSpellPiercing,TPS,0.141572,0.0408837,500
+rogue,dps,Combat Venom,StatAttackPower,TPS,0.258961,0.0100145,1000
+rogue,dps,Combat Venom,StatHitRating,TPS,0.472467,1.3159,7000
+rogue,dps,Combat Venom,StatCritRating,TPS,0.420642,0.227035,1000
+rogue,dps,Combat Venom,StatHasteRating,TPS,0.347581,1.68381,11600
+rogue,dps,Combat Venom,StatArmorPenetration,TPS,0.0892155,0.00413754,1000
+rogue,dps,Combat Venom,StatExpertiseRating,TPS,0.536171,1.45286,8600
+rogue,dps,Combat Venom,StatPhysicalDamage,TPS,2.06962,0.0827866,1000
+rogue,dps,Combat Venom,PseudoStatMainHandDps,TPS,2.32657,0.127952,1000
+rogue,dps,Combat Venom,PseudoStatOffHandDps,TPS,0.873081,0.0483141,1000
+rogue,dps,Combat Venom,PseudoStatMainHandWeaponSkill,TPS,3.01204,4.67005,88100
+rogue,dps,Combat Venom,PseudoStatOffHandWeaponSkill,TPS,2.32433,4.58206,84800
+rogue,dps,Combat SS,StatStrength,DPS,0.405567,0.015963,1000
+rogue,dps,Combat SS,StatAgility,DPS,0.700488,0.285641,1000
+rogue,dps,Combat SS,StatStamina,DPS,0,0,0
+rogue,dps,Combat SS,StatSpellPiercing,DPS,0.112681,0.0399563,500
+rogue,dps,Combat SS,StatAttackPower,DPS,0.368697,0.0145119,1000
+rogue,dps,Combat SS,StatHitRating,DPS,0.649852,1.82821,6700
+rogue,dps,Combat SS,StatCritRating,DPS,0.603764,0.348118,1000
+rogue,dps,Combat SS,StatHasteRating,DPS,0.499855,2.35231,11200
+rogue,dps,Combat SS,StatArmorPenetration,DPS,0.136858,0.00618304,1000
+rogue,dps,Combat SS,StatExpertiseRating,DPS,0.815421,2.06419,8600
+rogue,dps,Combat SS,StatPhysicalDamage,DPS,3.04815,0.116456,1000
+rogue,dps,Combat SS,PseudoStatMainHandDps,DPS,3.52967,0.186779,1000
+rogue,dps,Combat SS,PseudoStatOffHandDps,DPS,1.2547,0.0674496,1000
+rogue,dps,Combat SS,PseudoStatMainHandWeaponSkill,DPS,4.48899,6.64265,87900
+rogue,dps,Combat SS,PseudoStatOffHandWeaponSkill,DPS,3.45313,6.48144,83700
+rogue,dps,Combat SS,StatStrength,TPS,0.287952,0.0113338,1000
+rogue,dps,Combat SS,StatAgility,TPS,0.497347,0.202805,1000
+rogue,dps,Combat SS,StatStamina,TPS,0,0,0
+rogue,dps,Combat SS,StatSpellPiercing,TPS,0.0800035,0.028369,500
+rogue,dps,Combat SS,StatAttackPower,TPS,0.261775,0.0103034,1000
+rogue,dps,Combat SS,StatHitRating,TPS,0.461395,1.29803,6700
+rogue,dps,Combat SS,StatCritRating,TPS,0.428672,0.247164,1000
+rogue,dps,Combat SS,StatHasteRating,TPS,0.354897,1.67014,11200
+rogue,dps,Combat SS,StatArmorPenetration,TPS,0.0971691,0.00438996,1000
+rogue,dps,Combat SS,StatExpertiseRating,TPS,0.578949,1.46557,8600
+rogue,dps,Combat SS,StatPhysicalDamage,TPS,2.16419,0.0826835,1000
+rogue,dps,Combat SS,PseudoStatMainHandDps,TPS,2.50607,0.132613,1000
+rogue,dps,Combat SS,PseudoStatOffHandDps,TPS,0.890838,0.0478892,1000
+rogue,dps,Combat SS,PseudoStatMainHandWeaponSkill,TPS,3.18718,4.71628,87900
+rogue,dps,Combat SS,PseudoStatOffHandWeaponSkill,TPS,2.45172,4.60182,83700
+rogue,dps,Combat BS,StatStrength,DPS,0.355347,0.0118974,1000
+rogue,dps,Combat BS,StatAgility,DPS,0.605802,0.260499,1000
+rogue,dps,Combat BS,StatStamina,DPS,0,0,0
+rogue,dps,Combat BS,StatSpellPiercing,DPS,0.109479,0.036283,500
+rogue,dps,Combat BS,StatAttackPower,DPS,0.323043,0.0108159,1000
+rogue,dps,Combat BS,StatHitRating,DPS,0.593612,1.63987,7100
+rogue,dps,Combat BS,StatCritRating,DPS,0.504074,0.306938,1000
+rogue,dps,Combat BS,StatHasteRating,DPS,0.507815,2.10585,11600
+rogue,dps,Combat BS,StatArmorPenetration,DPS,0.125049,0.00534343,1000
+rogue,dps,Combat BS,StatExpertiseRating,DPS,0.745668,1.8815,9300
+rogue,dps,Combat BS,StatPhysicalDamage,DPS,3.63117,0.130976,1000
+rogue,dps,Combat BS,PseudoStatMainHandDps,DPS,2.65339,0.11666,1000
+rogue,dps,Combat BS,PseudoStatOffHandDps,DPS,1.26612,0.067505,1000
+rogue,dps,Combat BS,PseudoStatMainHandWeaponSkill,DPS,3.85758,6.27608,102200
+rogue,dps,Combat BS,PseudoStatOffHandWeaponSkill,DPS,3.32636,5.26024,71800
+rogue,dps,Combat BS,StatStrength,TPS,0.252296,0.00844718,1000
+rogue,dps,Combat BS,StatAgility,TPS,0.43012,0.184954,1000
+rogue,dps,Combat BS,StatStamina,TPS,0,0,0
+rogue,dps,Combat BS,StatSpellPiercing,TPS,0.0777299,0.0257609,500
+rogue,dps,Combat BS,StatAttackPower,TPS,0.22936,0.00767926,1000
+rogue,dps,Combat BS,StatHitRating,TPS,0.421464,1.16431,7100
+rogue,dps,Combat BS,StatCritRating,TPS,0.357893,0.217926,1000
+rogue,dps,Combat BS,StatHasteRating,TPS,0.360549,1.49515,11600
+rogue,dps,Combat BS,StatArmorPenetration,TPS,0.0887851,0.00379384,1000
+rogue,dps,Combat BS,StatExpertiseRating,TPS,0.529424,1.33586,9300
+rogue,dps,Combat BS,StatPhysicalDamage,TPS,2.57813,0.0929928,1000
+rogue,dps,Combat BS,PseudoStatMainHandDps,TPS,1.88391,0.0828284,1000
+rogue,dps,Combat BS,PseudoStatOffHandDps,TPS,0.898942,0.0479286,1000
+rogue,dps,Combat BS,PseudoStatMainHandWeaponSkill,TPS,2.73888,4.45602,102200
+rogue,dps,Combat BS,PseudoStatOffHandWeaponSkill,TPS,2.36172,3.73477,71800
+rogue,dps,Subtlety Death Mark,StatStrength,DPS,0.440667,0.0155777,1000
+rogue,dps,Subtlety Death Mark,StatAgility,DPS,0.760661,0.254703,1000
+rogue,dps,Subtlety Death Mark,StatStamina,DPS,0,0,0
+rogue,dps,Subtlety Death Mark,StatSpellPiercing,DPS,0.0981041,0.0363913,500
+rogue,dps,Subtlety Death Mark,StatAttackPower,DPS,0.400605,0.0141605,1000
+rogue,dps,Subtlety Death Mark,StatHitRating,DPS,0.624401,2.22741,8400
+rogue,dps,Subtlety Death Mark,StatCritRating,DPS,0.656594,0.306283,1000
+rogue,dps,Subtlety Death Mark,StatHasteRating,DPS,0.393117,2.86927,14000
+rogue,dps,Subtlety Death Mark,StatArmorPenetration,DPS,0.0972593,0.00489543,1000
+rogue,dps,Subtlety Death Mark,StatExpertiseRating,DPS,0.79143,2.47032,10300
+rogue,dps,Subtlety Death Mark,StatPhysicalDamage,DPS,2.20645,0.095233,1000
+rogue,dps,Subtlety Death Mark,PseudoStatMainHandDps,DPS,3.56768,0.188468,1000
+rogue,dps,Subtlety Death Mark,PseudoStatOffHandDps,DPS,0.699235,0.0450139,1000
+rogue,dps,Subtlety Death Mark,PseudoStatMainHandWeaponSkill,DPS,4.78513,7.73116,100800
+rogue,dps,Subtlety Death Mark,PseudoStatOffHandWeaponSkill,DPS,2.16748,7.85714,104100
+rogue,dps,Subtlety Death Mark,StatStrength,TPS,0.312873,0.0110602,1000
+rogue,dps,Subtlety Death Mark,StatAgility,TPS,0.540069,0.180839,1000
+rogue,dps,Subtlety Death Mark,StatStamina,TPS,0,0,0
+rogue,dps,Subtlety Death Mark,StatSpellPiercing,TPS,0.0696539,0.0258378,500
+rogue,dps,Subtlety Death Mark,StatAttackPower,TPS,0.284429,0.0100539,1000
+rogue,dps,Subtlety Death Mark,StatHitRating,TPS,0.443324,1.58146,8400
+rogue,dps,Subtlety Death Mark,StatCritRating,TPS,0.466182,0.217461,1000
+rogue,dps,Subtlety Death Mark,StatHasteRating,TPS,0.279113,2.03718,14000
+rogue,dps,Subtlety Death Mark,StatArmorPenetration,TPS,0.0690541,0.00347576,1000
+rogue,dps,Subtlety Death Mark,StatExpertiseRating,TPS,0.561915,1.75393,10300
+rogue,dps,Subtlety Death Mark,StatPhysicalDamage,TPS,1.56658,0.0676155,1000
+rogue,dps,Subtlety Death Mark,PseudoStatMainHandDps,TPS,2.53306,0.133813,1000
+rogue,dps,Subtlety Death Mark,PseudoStatOffHandDps,TPS,0.496457,0.0319599,1000
+rogue,dps,Subtlety Death Mark,PseudoStatMainHandWeaponSkill,TPS,3.39744,5.48913,100800
+rogue,dps,Subtlety Death Mark,PseudoStatOffHandWeaponSkill,TPS,1.53891,5.57857,104100
+rogue,dps,Hemo Seal Fate,StatStrength,DPS,0.415101,0.0155945,1000
+rogue,dps,Hemo Seal Fate,StatAgility,DPS,0.690938,0.898655,1600
+rogue,dps,Hemo Seal Fate,StatStamina,DPS,0,0,0
+rogue,dps,Hemo Seal Fate,StatSpellPiercing,DPS,0.191057,0.0563547,500
+rogue,dps,Hemo Seal Fate,StatAttackPower,DPS,0.377365,0.0141768,1000
+rogue,dps,Hemo Seal Fate,StatHitRating,DPS,0.550939,2.24638,9600
+rogue,dps,Hemo Seal Fate,StatCritRating,DPS,0.630816,1.05186,2200
+rogue,dps,Hemo Seal Fate,StatHasteRating,DPS,0.366236,2.88037,15800
+rogue,dps,Hemo Seal Fate,StatArmorPenetration,DPS,0.103311,0.00553264,1000
+rogue,dps,Hemo Seal Fate,StatExpertiseRating,DPS,0.801911,2.57625,12700
+rogue,dps,Hemo Seal Fate,StatPhysicalDamage,DPS,2.06166,0.0825101,1000
+rogue,dps,Hemo Seal Fate,PseudoStatMainHandDps,DPS,3.45429,0.19135,1000
+rogue,dps,Hemo Seal Fate,PseudoStatOffHandDps,DPS,0.573977,0.0335953,1000
+rogue,dps,Hemo Seal Fate,PseudoStatMainHandWeaponSkill,DPS,4.23793,8.25138,129400
+rogue,dps,Hemo Seal Fate,PseudoStatOffHandWeaponSkill,DPS,1.75933,7.85124,117200
+rogue,dps,Hemo Seal Fate,StatStrength,TPS,0.294722,0.0110721,1000
+rogue,dps,Hemo Seal Fate,StatAgility,TPS,0.490566,0.638045,1600
+rogue,dps,Hemo Seal Fate,StatStamina,TPS,0,0,0
+rogue,dps,Hemo Seal Fate,StatSpellPiercing,TPS,0.135651,0.0400118,500
+rogue,dps,Hemo Seal Fate,StatAttackPower,TPS,0.267929,0.0100656,1000
+rogue,dps,Hemo Seal Fate,StatHitRating,TPS,0.391167,1.59493,9600
+rogue,dps,Hemo Seal Fate,StatCritRating,TPS,0.447879,0.746821,2200
+rogue,dps,Hemo Seal Fate,StatHasteRating,TPS,0.260028,2.04506,15800
+rogue,dps,Hemo Seal Fate,StatArmorPenetration,TPS,0.0733511,0.00392817,1000
+rogue,dps,Hemo Seal Fate,StatExpertiseRating,TPS,0.569357,1.82914,12700
+rogue,dps,Hemo Seal Fate,StatPhysicalDamage,TPS,1.46378,0.0585822,1000
+rogue,dps,Hemo Seal Fate,PseudoStatMainHandDps,TPS,2.45254,0.135859,1000
+rogue,dps,Hemo Seal Fate,PseudoStatOffHandDps,TPS,0.407524,0.0238527,1000
+rogue,dps,Hemo Seal Fate,PseudoStatMainHandWeaponSkill,TPS,3.00893,5.85848,129400
+rogue,dps,Hemo Seal Fate,PseudoStatOffHandWeaponSkill,TPS,1.24912,5.57438,117200
+shaman,elemental,Default,StatIntellect,DPS,0.145858,0.542657,1000
+shaman,elemental,Default,StatSpellDamage,DPS,0.627378,0.0270288,1000
+shaman,elemental,Default,StatFireDamage,DPS,0.0726498,0.00374144,1000
+shaman,elemental,Default,StatNatureDamage,DPS,0.554728,0.0267396,1000
+shaman,elemental,Default,StatSpellPiercing,DPS,1.46454,0.304591,500
+shaman,elemental,Default,StatSpirit,DPS,0.0140076,0.42657,1000
+shaman,elemental,Default,StatHitRating,DPS,0.995179,2.41845,4100
+shaman,elemental,Default,StatCritRating,DPS,0.500323,0.431551,1000
+shaman,elemental,Default,StatHasteRating,DPS,0.608713,2.57601,4600
+shaman,elemental,Default,StatMP5,DPS,-0.0167014,0.630144,1000
+shaman,elemental,Default,StatIntellect,TPS,0.14897,0.544614,1000
+shaman,elemental,Default,StatSpellDamage,TPS,0.56746,0.0235157,1000
+shaman,elemental,Default,StatFireDamage,TPS,0.0726498,0.00374144,1000
+shaman,elemental,Default,StatNatureDamage,TPS,0.494811,0.0232017,1000
+shaman,elemental,Default,StatSpellPiercing,TPS,1.3133,0.296044,500
+shaman,elemental,Default,StatSpirit,TPS,0.0162537,0.430855,1000
+shaman,elemental,Default,StatHitRating,TPS,0.830734,2.42451,4100
+shaman,elemental,Default,StatCritRating,TPS,0.458619,0.421716,1000
+shaman,elemental,Default,StatHasteRating,TPS,0.548586,2.50394,4600
+shaman,elemental,Default,StatMP5,TPS,-0.0281682,0.644854,1000
+shaman,elemental,Default,StatIntellect,DTPS,0.000961989,0.130684,1000
+shaman,elemental,Default,StatSpellDamage,DTPS,0,0,1000
+shaman,elemental,Default,StatFireDamage,DTPS,0,0,1000
+shaman,elemental,Default,StatNatureDamage,DTPS,0,0,1000
+shaman,elemental,Default,StatSpellPiercing,DTPS,0.00913216,0.0192714,500
+shaman,elemental,Default,StatSpirit,DTPS,-0.00161374,0.122956,1000
+shaman,elemental,Default,StatHitRating,DTPS,0.00275396,0.114582,4100
+shaman,elemental,Default,StatCritRating,DTPS,0.00160625,0.0155018,1000
+shaman,elemental,Default,StatHasteRating,DTPS,-0.000878275,0.133289,4600
+shaman,elemental,Default,StatMP5,DTPS,0.00308031,0.155363,1000
+shaman,enhancement,Default,StatStrength,DPS,0.450795,0.0374473,1000
+shaman,enhancement,Default,StatAgility,DPS,0.310442,1.1759,9000
+shaman,enhancement,Default,StatIntellect,DPS,0.449722,0.579342,2400
+shaman,enhancement,Default,StatSpellDamage,DPS,0.397035,0.0218796,1000
+shaman,enhancement,Default,StatFireDamage,DPS,0.151327,0.0116868,1000
+shaman,enhancement,Default,StatNatureDamage,DPS,0.205004,0.0165057,1000
+shaman,enhancement,Default,StatSpellPiercing,DPS,0.92088,0.292558,600
+shaman,enhancement,Default,StatSpirit,DPS,-0.00363137,0.320018,1000
+shaman,enhancement,Default,StatAttackPower,DPS,0.204907,0.0170215,1000
+shaman,enhancement,Default,StatHitRating,DPS,0,0,0
+shaman,enhancement,Default,StatCritRating,DPS,0.643119,1.14119,8600
+shaman,enhancement,Default,StatHasteRating,DPS,0.724778,2.60653,43800
+shaman,enhancement,Default,StatArmorPenetration,DPS,0.0734552,0.00656669,1000
+shaman,enhancement,Default,StatExpertiseRating,DPS,1.03066,2.60082,43700
+shaman,enhancement,Default,PseudoStatMainHandDps,DPS,2.86802,0.2385,1000
+shaman,enhancement,Default,PseudoStatMainHandWeaponSkill,DPS,4.07387,7.28558,342100
+shaman,enhancement,Default,StatStrength,TPS,0.315556,0.0262131,1000
+shaman,enhancement,Default,StatAgility,TPS,0.218694,0.831571,9000
+shaman,enhancement,Default,StatIntellect,TPS,0.306882,0.4233,2400
+shaman,enhancement,Default,StatSpellDamage,TPS,0.277925,0.0153157,1000
+shaman,enhancement,Default,StatFireDamage,TPS,0.105929,0.00818078,1000
+shaman,enhancement,Default,StatNatureDamage,TPS,0.143503,0.011554,1000
+shaman,enhancement,Default,StatSpellPiercing,TPS,0.644616,0.20479,600
+shaman,enhancement,Default,StatSpirit,TPS,-0.00603153,0.221209,1000
+shaman,enhancement,Default,StatAttackPower,TPS,0.143435,0.011915,1000
+shaman,enhancement,Default,StatHitRating,TPS,0,0,0
+shaman,enhancement,Default,StatCritRating,TPS,0.452598,0.808208,8600
+shaman,enhancement,Default,StatHasteRating,TPS,0.519832,1.84671,43800
+shaman,enhancement,Default,StatArmorPenetration,TPS,0.0514187,0.00459668,1000
+shaman,enhancement,Default,StatExpertiseRating,TPS,0.736813,1.84468,43700
+shaman,enhancement,Default,PseudoStatMainHandDps,TPS,2.00762,0.16695,1000
+shaman,enhancement,Default,PseudoStatMainHandWeaponSkill,TPS,2.86798,5.16525,342100
+shaman,enhancement,Default,StatStrength,DTPS,0,0,1000
+shaman,enhancement,Default,StatAgility,DTPS,-0.000135087,0.0790827,9000
+shaman,enhancement,Default,StatIntellect,DTPS,-0.0200944,0.149543,2400
+shaman,enhancement,Default,StatSpellDamage,DTPS,0,0,1000
+shaman,enhancement,Default,StatFireDamage,DTPS,0,0,1000
+shaman,enhancement,Default,StatNatureDamage,DTPS,0,0,1000
+shaman,enhancement,Default,StatSpellPiercing,DTPS,0.0143835,0.0676901,600
+shaman,enhancement,Default,StatSpirit,DTPS,-0.00418215,0.0823238,1000
+shaman,enhancement,Default,StatAttackPower,DTPS,0,0,1000
+shaman,enhancement,Default,StatHitRating,DTPS,0,0,0
+shaman,enhancement,Default,StatCritRating,DTPS,0.0014966,0.0801523,8600
+shaman,enhancement,Default,StatHasteRating,DTPS,-0.00134309,0.194107,43800
+shaman,enhancement,Default,StatArmorPenetration,DTPS,0,0,1000
+shaman,enhancement,Default,StatExpertiseRating,DTPS,-0.00950175,0.1771,43700
+shaman,enhancement,Default,PseudoStatMainHandDps,DTPS,0,0,1000
+shaman,enhancement,Default,PseudoStatMainHandWeaponSkill,DTPS,-0.00726982,0.484086,342100
+warlock,dps,Demo (Fire Brand),StatStamina,DPS,0,0,0
+warlock,dps,Demo (Fire Brand),StatIntellect,DPS,0.245638,1.93362,1800
+warlock,dps,Demo (Fire Brand),StatSpellDamage,DPS,0.763185,0.0275964,1000
+warlock,dps,Demo (Fire Brand),StatFireDamage,DPS,0.565674,0.0261501,1000
+warlock,dps,Demo (Fire Brand),StatShadowDamage,DPS,0.197511,0.00865561,1000
+warlock,dps,Demo (Fire Brand),StatSpellPiercing,DPS,1.00819,0.306531,500
+warlock,dps,Demo (Fire Brand),StatSpirit,DPS,0.0690647,1.44704,1000
+warlock,dps,Demo (Fire Brand),StatHitRating,DPS,0.939205,2.36098,2600
+warlock,dps,Demo (Fire Brand),StatCritRating,DPS,0.465085,0.373235,1000
+warlock,dps,Demo (Fire Brand),StatHasteRating,DPS,0.55315,2.75822,3600
+warlock,dps,Demo (Fire Brand),StatMP5,DPS,0.245255,2.07465,2000
+warlock,dps,Demo (Fire Brand),StatStamina,TPS,0,0,0
+warlock,dps,Demo (Fire Brand),StatIntellect,TPS,0.173385,2.07404,1800
+warlock,dps,Demo (Fire Brand),StatSpellDamage,TPS,0.630188,0.0262194,1000
+warlock,dps,Demo (Fire Brand),StatFireDamage,TPS,0.48851,0.024801,1000
+warlock,dps,Demo (Fire Brand),StatShadowDamage,TPS,0.141678,0.00789664,1000
+warlock,dps,Demo (Fire Brand),StatSpellPiercing,TPS,0.968418,0.294429,500
+warlock,dps,Demo (Fire Brand),StatSpirit,TPS,0.0677668,1.52168,1000
+warlock,dps,Demo (Fire Brand),StatHitRating,TPS,0.673335,2.44582,2600
+warlock,dps,Demo (Fire Brand),StatCritRating,TPS,0.383286,0.353384,1000
+warlock,dps,Demo (Fire Brand),StatHasteRating,TPS,0.583194,3.024,3600
+warlock,dps,Demo (Fire Brand),StatMP5,TPS,0.145284,2.25553,2000
+warlock,dps,Demo (Fire Brand),StatStamina,DTPS,0,0,0
+warlock,dps,Demo (Fire Brand),StatIntellect,DTPS,-0.000418028,0.102295,1800
+warlock,dps,Demo (Fire Brand),StatSpellDamage,DTPS,0,0,1000
+warlock,dps,Demo (Fire Brand),StatFireDamage,DTPS,0,0,1000
+warlock,dps,Demo (Fire Brand),StatShadowDamage,DTPS,0,0,1000
+warlock,dps,Demo (Fire Brand),StatSpellPiercing,DTPS,0.0193096,0.0767101,500
+warlock,dps,Demo (Fire Brand),StatSpirit,DTPS,-0.00335026,0.058006,1000
+warlock,dps,Demo (Fire Brand),StatHitRating,DTPS,-0.00496142,0.125866,2600
+warlock,dps,Demo (Fire Brand),StatCritRating,DTPS,0.00393183,0.0243935,1000
+warlock,dps,Demo (Fire Brand),StatHasteRating,DTPS,0.000559657,0.161362,3600
+warlock,dps,Demo (Fire Brand),StatMP5,DTPS,-0.00110121,0.136653,2000
+warlock,dps,Demo (Fire Brand),StatStamina,Death,0,0,0
+warlock,dps,Demo (Fire Brand),StatIntellect,Death,-0.0009,0,1800
+warlock,dps,Demo (Fire Brand),StatSpellDamage,Death,0,0,1000
+warlock,dps,Demo (Fire Brand),StatFireDamage,Death,0,0,1000
+warlock,dps,Demo (Fire Brand),StatShadowDamage,Death,0,0,1000
+warlock,dps,Demo (Fire Brand),StatSpellPiercing,Death,0.0002,0,500
+warlock,dps,Demo (Fire Brand),StatSpirit,Death,0,0,1000
+warlock,dps,Demo (Fire Brand),StatHitRating,Death,-0.0006,0,2600
+warlock,dps,Demo (Fire Brand),StatCritRating,Death,0.000142857,0,1000
+warlock,dps,Demo (Fire Brand),StatHasteRating,Death,-0.0001,0,3600
+warlock,dps,Demo (Fire Brand),StatMP5,Death,0,0,2000
+warlock,dps,Demo (Fire Brand),StatStamina,HPS,0,0,0
+warlock,dps,Demo (Fire Brand),StatIntellect,HPS,-0.00426272,0.194801,1800
+warlock,dps,Demo (Fire Brand),StatSpellDamage,HPS,0.000206504,0.000565965,1000
+warlock,dps,Demo (Fire Brand),StatFireDamage,HPS,0,0,1000
+warlock,dps,Demo (Fire Brand),StatShadowDamage,HPS,0.000206504,0.000565965,1000
+warlock,dps,Demo (Fire Brand),StatSpellPiercing,HPS,0.00115178,0.00883263,500
+warlock,dps,Demo (Fire Brand),StatSpirit,HPS,-0.00518814,0.186772,1000
+warlock,dps,Demo (Fire Brand),StatHitRating,HPS,0.00134847,0.184987,2600
+warlock,dps,Demo (Fire Brand),StatCritRating,HPS,0.000293721,0.00656139,1000
+warlock,dps,Demo (Fire Brand),StatHasteRating,HPS,-0.00270269,0.201605,3600
+warlock,dps,Demo (Fire Brand),StatMP5,HPS,0.0012648,0.195329,2000
+warlock,dps,Demo (Shadow Brand),StatStamina,DPS,0,0,0
+warlock,dps,Demo (Shadow Brand),StatIntellect,DPS,0.328629,2.91954,3600
+warlock,dps,Demo (Shadow Brand),StatSpellDamage,DPS,0.800659,0.0460077,1000
+warlock,dps,Demo (Shadow Brand),StatFireDamage,DPS,0.072317,0.00726223,1000
+warlock,dps,Demo (Shadow Brand),StatShadowDamage,DPS,0.728342,0.0460057,1000
+warlock,dps,Demo (Shadow Brand),StatSpellPiercing,DPS,1.08294,0.431751,500
+warlock,dps,Demo (Shadow Brand),StatSpirit,DPS,0.124511,2.2002,2200
+warlock,dps,Demo (Shadow Brand),StatHitRating,DPS,1.11592,3.39025,4900
+warlock,dps,Demo (Shadow Brand),StatCritRating,DPS,0.579016,0.923942,1000
+warlock,dps,Demo (Shadow Brand),StatHasteRating,DPS,0.600825,4.32528,8000
+warlock,dps,Demo (Shadow Brand),StatMP5,DPS,0.272585,3.07461,4000
+warlock,dps,Demo (Shadow Brand),StatStamina,TPS,0,0,0
+warlock,dps,Demo (Shadow Brand),StatIntellect,TPS,0.267034,2.88887,3600
+warlock,dps,Demo (Shadow Brand),StatSpellDamage,TPS,0.69885,0.043964,1000
+warlock,dps,Demo (Shadow Brand),StatFireDamage,TPS,0.0694243,0.00697174,1000
+warlock,dps,Demo (Shadow Brand),StatShadowDamage,TPS,0.629426,0.0440348,1000
+warlock,dps,Demo (Shadow Brand),StatSpellPiercing,TPS,1.03962,0.414481,500
+warlock,dps,Demo (Shadow Brand),StatSpirit,TPS,0.130967,2.17485,2200
+warlock,dps,Demo (Shadow Brand),StatHitRating,TPS,0.955497,3.32899,4900
+warlock,dps,Demo (Shadow Brand),StatCritRating,TPS,0.475696,0.890858,1000
+warlock,dps,Demo (Shadow Brand),StatHasteRating,TPS,0.519158,4.30118,8000
+warlock,dps,Demo (Shadow Brand),StatMP5,TPS,0.201201,3.05245,4000
+warlock,dps,Demo (Shadow Brand),StatStamina,DTPS,0,0,0
+warlock,dps,Demo (Shadow Brand),StatIntellect,DTPS,0.00035891,0.142072,3600
+warlock,dps,Demo (Shadow Brand),StatSpellDamage,DTPS,0,0,1000
+warlock,dps,Demo (Shadow Brand),StatFireDamage,DTPS,0,0,1000
+warlock,dps,Demo (Shadow Brand),StatShadowDamage,DTPS,0,0,1000
+warlock,dps,Demo (Shadow Brand),StatSpellPiercing,DTPS,0.0284426,0.0926725,500
+warlock,dps,Demo (Shadow Brand),StatSpirit,DTPS,-0.000394008,0.101218,2200
+warlock,dps,Demo (Shadow Brand),StatHitRating,DTPS,0.00294453,0.140676,4900
+warlock,dps,Demo (Shadow Brand),StatCritRating,DTPS,0.00329908,0.0275823,1000
+warlock,dps,Demo (Shadow Brand),StatHasteRating,DTPS,0.000828646,0.202963,8000
+warlock,dps,Demo (Shadow Brand),StatMP5,DTPS,0.00134464,0.162424,4000
+warlock,dps,Destro,StatStamina,DPS,0,0,0
+warlock,dps,Destro,StatIntellect,DPS,0.215744,2.50972,3000
+warlock,dps,Destro,StatSpellDamage,DPS,0.759224,0.0334588,1000
+warlock,dps,Destro,StatFireDamage,DPS,0.494123,0.0260945,1000
+warlock,dps,Destro,StatShadowDamage,DPS,0.265101,0.020406,1000
+warlock,dps,Destro,StatSpellPiercing,DPS,1.05528,0.351273,500
+warlock,dps,Destro,StatSpirit,DPS,0.0433794,1.60652,1400
+warlock,dps,Destro,StatHitRating,DPS,0.764343,2.28456,2500
+warlock,dps,Destro,StatCritRating,DPS,0.546726,0.540899,1000
+warlock,dps,Destro,StatHasteRating,DPS,0.546484,3.33768,5400
+warlock,dps,Destro,StatMP5,DPS,0.251482,2.46577,3000
+warlock,dps,Destro,StatStamina,TPS,0,0,0
+warlock,dps,Destro,StatIntellect,TPS,0.131688,2.03781,3000
+warlock,dps,Destro,StatSpellDamage,TPS,0.599274,0.0268791,1000
+warlock,dps,Destro,StatFireDamage,TPS,0.396723,0.0210127,1000
+warlock,dps,Destro,StatShadowDamage,TPS,0.202551,0.0163176,1000
+warlock,dps,Destro,StatSpellPiercing,TPS,0.847867,0.282042,500
+warlock,dps,Destro,StatSpirit,TPS,0.0540977,1.31219,1400
+warlock,dps,Destro,StatHitRating,TPS,0.581954,1.84968,2500
+warlock,dps,Destro,StatCritRating,TPS,0.402654,0.433182,1000
+warlock,dps,Destro,StatHasteRating,TPS,0.501855,2.71508,5400
+warlock,dps,Destro,StatMP5,TPS,0.129994,2.003,3000
+warlock,dps,Destro,StatStamina,DTPS,0,0,0
+warlock,dps,Destro,StatIntellect,DTPS,-0.0046248,0.119213,3000
+warlock,dps,Destro,StatSpellDamage,DTPS,0,0,1000
+warlock,dps,Destro,StatFireDamage,DTPS,0,0,1000
+warlock,dps,Destro,StatShadowDamage,DTPS,0,0,1000
+warlock,dps,Destro,StatSpellPiercing,DTPS,0.0152694,0.0853882,500
+warlock,dps,Destro,StatSpirit,DTPS,-0.00288466,0.0913087,1400
+warlock,dps,Destro,StatHitRating,DTPS,4.79093e-05,0.111794,2500
+warlock,dps,Destro,StatCritRating,DTPS,0.00491247,0.0293577,1000
+warlock,dps,Destro,StatHasteRating,DTPS,-0.000926014,0.157041,5400
+warlock,dps,Destro,StatMP5,DTPS,0.00253034,0.13419,3000
+warlock,dps,SM/Ruin,StatStamina,DPS,-2.16257e-05,0.000683521,1000
+warlock,dps,SM/Ruin,StatIntellect,DPS,0.197743,3.21826,5600
+warlock,dps,SM/Ruin,StatSpellDamage,DPS,0.717866,0.040576,1000
+warlock,dps,SM/Ruin,StatFireDamage,DPS,0.0664894,0.00386106,1000
+warlock,dps,SM/Ruin,StatShadowDamage,DPS,0.651377,0.0407624,1000
+warlock,dps,SM/Ruin,StatSpellPiercing,DPS,0.852723,0.334444,500
+warlock,dps,SM/Ruin,StatSpirit,DPS,0.091295,2.59591,3600
+warlock,dps,SM/Ruin,StatHitRating,DPS,0.638375,2.85764,4300
+warlock,dps,SM/Ruin,StatCritRating,DPS,0.541499,1.07237,1000
+warlock,dps,SM/Ruin,StatHasteRating,DPS,0.492508,3.89767,8000
+warlock,dps,SM/Ruin,StatMP5,DPS,0.205494,3.39375,6200
+warlock,dps,SM/Ruin,StatStamina,TPS,-1.73005e-05,0.000546817,1000
+warlock,dps,SM/Ruin,StatIntellect,TPS,0.108278,2.5916,5600
+warlock,dps,SM/Ruin,StatSpellDamage,TPS,0.571602,0.032587,1000
+warlock,dps,SM/Ruin,StatFireDamage,TPS,0.0531915,0.00308885,1000
+warlock,dps,SM/Ruin,StatShadowDamage,TPS,0.51841,0.0327344,1000
+warlock,dps,SM/Ruin,StatSpellPiercing,TPS,0.68361,0.267505,500
+warlock,dps,SM/Ruin,StatSpirit,TPS,0.0895778,2.09006,3600
+warlock,dps,SM/Ruin,StatHitRating,TPS,0.480934,2.29751,4300
+warlock,dps,SM/Ruin,StatCritRating,TPS,0.407606,0.861944,1000
+warlock,dps,SM/Ruin,StatHasteRating,TPS,0.469391,3.13976,8000
+warlock,dps,SM/Ruin,StatMP5,TPS,0.083619,2.73032,6200
+warlock,dps,SM/Ruin,StatStamina,DTPS,0,0,1000
+warlock,dps,SM/Ruin,StatIntellect,DTPS,3.42444e-05,0.0933307,5600
+warlock,dps,SM/Ruin,StatSpellDamage,DTPS,0,0,1000
+warlock,dps,SM/Ruin,StatFireDamage,DTPS,0,0,1000
+warlock,dps,SM/Ruin,StatShadowDamage,DTPS,0,0,1000
+warlock,dps,SM/Ruin,StatSpellPiercing,DTPS,0.0167335,0.0684784,500
+warlock,dps,SM/Ruin,StatSpirit,DTPS,0.00235258,0.0819496,3600
+warlock,dps,SM/Ruin,StatHitRating,DTPS,0.000863205,0.0874582,4300
+warlock,dps,SM/Ruin,StatCritRating,DTPS,0.0020261,0.0363234,1000
+warlock,dps,SM/Ruin,StatHasteRating,DTPS,-0.000267641,0.121006,8000
+warlock,dps,SM/Ruin,StatMP5,DTPS,1.47392e-05,0.116055,6200
+warlock,dps,SM/Ruin,StatStamina,Death,-0.0007,0,1000
+warlock,dps,SM/Ruin,StatIntellect,Death,-0.0001,0,5600
+warlock,dps,SM/Ruin,StatSpellDamage,Death,-0.0002,0,1000
+warlock,dps,SM/Ruin,StatFireDamage,Death,0,0,1000
+warlock,dps,SM/Ruin,StatShadowDamage,Death,-0.0002,0,1000
+warlock,dps,SM/Ruin,StatSpellPiercing,Death,0.0002,0,500
+warlock,dps,SM/Ruin,StatSpirit,Death,0.0002,0,3600
+warlock,dps,SM/Ruin,StatHitRating,Death,-0.0002,0,4300
+warlock,dps,SM/Ruin,StatCritRating,Death,0,0,1000
+warlock,dps,SM/Ruin,StatHasteRating,Death,0.0004,0,8000
+warlock,dps,SM/Ruin,StatMP5,Death,-0.0008,0,6200
+warlock,dps,SM/Ruin,StatStamina,HPS,0,0,1000
+warlock,dps,SM/Ruin,StatIntellect,HPS,0.00869256,0.17008,5600
+warlock,dps,SM/Ruin,StatSpellDamage,HPS,0.0230668,0.00138465,1000
+warlock,dps,SM/Ruin,StatFireDamage,HPS,0,0,1000
+warlock,dps,SM/Ruin,StatShadowDamage,HPS,0.0230668,0.00138465,1000
+warlock,dps,SM/Ruin,StatSpellPiercing,HPS,0,0,500
+warlock,dps,SM/Ruin,StatSpirit,HPS,0.00364378,0.14466,3600
+warlock,dps,SM/Ruin,StatHitRating,HPS,0.00479251,0.14131,4300
+warlock,dps,SM/Ruin,StatCritRating,HPS,0.0256573,0.0640712,1000
+warlock,dps,SM/Ruin,StatHasteRating,HPS,0.0208027,0.21616,8000
+warlock,dps,SM/Ruin,StatMP5,HPS,0.00289437,0.17678,6200
+warlock,dps,Aff (Wrack),StatStamina,DPS,0,0,0
+warlock,dps,Aff (Wrack),StatIntellect,DPS,0.247683,1.23626,1000
+warlock,dps,Aff (Wrack),StatSpellDamage,DPS,0.809126,0.0272448,1000
+warlock,dps,Aff (Wrack),StatFireDamage,DPS,0,0,0
+warlock,dps,Aff (Wrack),StatShadowDamage,DPS,0.809126,0.0272448,1000
+warlock,dps,Aff (Wrack),StatSpellPiercing,DPS,0.140464,0.120155,500
+warlock,dps,Aff (Wrack),StatSpirit,DPS,0.0276578,0.499425,1000
+warlock,dps,Aff (Wrack),StatHitRating,DPS,0.532964,1.36988,800
+warlock,dps,Aff (Wrack),StatCritRating,DPS,0.644691,0.429291,1000
+warlock,dps,Aff (Wrack),StatHasteRating,DPS,0.289313,1.35634,1000
+warlock,dps,Aff (Wrack),StatMP5,DPS,0.227649,1.33712,1000
+warlock,dps,Aff (Wrack),StatStamina,TPS,0,0,0
+warlock,dps,Aff (Wrack),StatIntellect,TPS,0.128473,0.952821,1000
+warlock,dps,Aff (Wrack),StatSpellDamage,TPS,0.647522,0.021776,1000
+warlock,dps,Aff (Wrack),StatFireDamage,TPS,0,0,0
+warlock,dps,Aff (Wrack),StatShadowDamage,TPS,0.647522,0.021776,1000
+warlock,dps,Aff (Wrack),StatSpellPiercing,TPS,0.118521,0.103236,500
+warlock,dps,Aff (Wrack),StatSpirit,TPS,0.0288218,0.370692,1000
+warlock,dps,Aff (Wrack),StatHitRating,TPS,0.385732,1.04533,800
+warlock,dps,Aff (Wrack),StatCritRating,TPS,0.517351,0.343316,1000
+warlock,dps,Aff (Wrack),StatHasteRating,TPS,0.246342,1.05686,1000
+warlock,dps,Aff (Wrack),StatMP5,TPS,0.0513417,1.02225,1000
+warlock,dps,Aff (Wrack),StatStamina,DTPS,0,0,0
+warlock,dps,Aff (Wrack),StatIntellect,DTPS,0.00397853,0.0971224,1000
+warlock,dps,Aff (Wrack),StatSpellDamage,DTPS,0,0,1000
+warlock,dps,Aff (Wrack),StatFireDamage,DTPS,0,0,0
+warlock,dps,Aff (Wrack),StatShadowDamage,DTPS,0,0,1000
+warlock,dps,Aff (Wrack),StatSpellPiercing,DTPS,0.0163182,0.0700403,500
+warlock,dps,Aff (Wrack),StatSpirit,DTPS,0.000916962,0.0342105,1000
+warlock,dps,Aff (Wrack),StatHitRating,DTPS,0.00334293,0.089928,800
+warlock,dps,Aff (Wrack),StatCritRating,DTPS,0.00351877,0.0261754,1000
+warlock,dps,Aff (Wrack),StatHasteRating,DTPS,0.00165501,0.10781,1000
+warlock,dps,Aff (Wrack),StatMP5,DTPS,-0.00139322,0.130831,1000
+warlock,dps,Aff (Wrack),StatStamina,HPS,0,0,0
+warlock,dps,Aff (Wrack),StatIntellect,HPS,0.0224251,0.376271,1000
+warlock,dps,Aff (Wrack),StatSpellDamage,HPS,0.0449206,0.00237449,1000
+warlock,dps,Aff (Wrack),StatFireDamage,HPS,0,0,0
+warlock,dps,Aff (Wrack),StatShadowDamage,HPS,0.0449206,0.00237449,1000
+warlock,dps,Aff (Wrack),StatSpellPiercing,HPS,0.00435697,0.0189616,500
+warlock,dps,Aff (Wrack),StatSpirit,HPS,0.013946,0.181836,1000
+warlock,dps,Aff (Wrack),StatHitRating,HPS,0.0442722,0.306747,800
+warlock,dps,Aff (Wrack),StatCritRating,HPS,0.051258,0.0510915,1000
+warlock,dps,Aff (Wrack),StatHasteRating,HPS,0.0414499,0.343876,1000
+warlock,dps,Aff (Wrack),StatMP5,HPS,0.016426,0.402793,1000
+warrior,dps,Fury / Pre-BiS,StatStrength,DPS,0.715644,0.035171,1000
+warrior,dps,Fury / Pre-BiS,StatAgility,DPS,0.600085,2.86405,4400
+warrior,dps,Fury / Pre-BiS,StatAttackPower,DPS,0.325293,0.0159868,1000
+warrior,dps,Fury / Pre-BiS,StatHitRating,DPS,0.553149,3.8599,7900
+warrior,dps,Fury / Pre-BiS,StatCritRating,DPS,0.740777,2.43106,3200
+warrior,dps,Fury / Pre-BiS,StatHasteRating,DPS,0.592542,4.10915,9000
+warrior,dps,Fury / Pre-BiS,StatArmorPenetration,DPS,0.134816,0.0074633,1000
+warrior,dps,Fury / Pre-BiS,StatExpertiseRating,DPS,0.711938,3.94,8300
+warrior,dps,Fury / Pre-BiS,PseudoStatMainHandDps,DPS,3.41283,0.234155,1000
+warrior,dps,Fury / Pre-BiS,PseudoStatOffHandDps,DPS,1.14076,0.072075,1000
+warrior,dps,Fury / Pre-BiS,PseudoStatMainHandWeaponSkill,DPS,3.67122,14.2022,106600
+warrior,dps,Fury / Pre-BiS,PseudoStatOffHandWeaponSkill,DPS,2.40725,17.0074,152900
+warrior,dps,Fury / Pre-BiS,StatStrength,TPS,0.561978,0.0280359,1000
+warrior,dps,Fury / Pre-BiS,StatAgility,TPS,0.508679,2.51912,4400
+warrior,dps,Fury / Pre-BiS,StatAttackPower,TPS,0.255445,0.0127436,1000
+warrior,dps,Fury / Pre-BiS,StatHitRating,TPS,0.477197,3.37546,7900
+warrior,dps,Fury / Pre-BiS,StatCritRating,TPS,0.621522,2.13908,3200
+warrior,dps,Fury / Pre-BiS,StatHasteRating,TPS,0.517622,3.58031,9000
+warrior,dps,Fury / Pre-BiS,StatArmorPenetration,TPS,0.109939,0.0062641,1000
+warrior,dps,Fury / Pre-BiS,StatExpertiseRating,TPS,0.868271,3.43786,8300
+warrior,dps,Fury / Pre-BiS,PseudoStatMainHandDps,TPS,2.65326,0.184654,1000
+warrior,dps,Fury / Pre-BiS,PseudoStatOffHandDps,TPS,0.912606,0.05766,1000
+warrior,dps,Fury / Pre-BiS,PseudoStatMainHandWeaponSkill,TPS,3.14551,12.5322,106600
+warrior,dps,Fury / Pre-BiS,PseudoStatOffHandWeaponSkill,TPS,2.06992,14.9302,152900
+warrior,dps,Fury / Pre-BiS,StatStrength,DTPS,0,0,1000
+warrior,dps,Fury / Pre-BiS,StatAgility,DTPS,0,0,4400
+warrior,dps,Fury / Pre-BiS,StatAttackPower,DTPS,0,0,1000
+warrior,dps,Fury / Pre-BiS,StatHitRating,DTPS,5.14509e-05,0.00768487,7900
+warrior,dps,Fury / Pre-BiS,StatCritRating,DTPS,0.00120023,0.0114265,3200
+warrior,dps,Fury / Pre-BiS,StatHasteRating,DTPS,0,0,9000
+warrior,dps,Fury / Pre-BiS,StatArmorPenetration,DTPS,0,0,1000
+warrior,dps,Fury / Pre-BiS,StatExpertiseRating,DTPS,0,0,8300
+warrior,dps,Fury / Pre-BiS,PseudoStatMainHandDps,DTPS,0,0,1000
+warrior,dps,Fury / Pre-BiS,PseudoStatOffHandDps,DTPS,0,0,1000
+warrior,dps,Fury / Pre-BiS,PseudoStatMainHandWeaponSkill,DTPS,0,0,106600
+warrior,dps,Fury / Pre-BiS,PseudoStatOffHandWeaponSkill,DTPS,0,0,152900
+warrior,dps,Fury 2H / Pre-BiS,StatStrength,DPS,0.631586,0.0398931,1000
+warrior,dps,Fury 2H / Pre-BiS,StatAgility,DPS,0.577854,2.04117,3000
+warrior,dps,Fury 2H / Pre-BiS,StatAttackPower,DPS,0.287085,0.0181332,1000
+warrior,dps,Fury 2H / Pre-BiS,StatHitRating,DPS,0.0278881,0.0742979,500
+warrior,dps,Fury 2H / Pre-BiS,StatCritRating,DPS,0.738029,1.77552,2200
+warrior,dps,Fury 2H / Pre-BiS,StatHasteRating,DPS,0.565982,4.33175,12800
+warrior,dps,Fury 2H / Pre-BiS,StatArmorPenetration,DPS,0.134695,0.00960119,1000
+warrior,dps,Fury 2H / Pre-BiS,StatExpertiseRating,DPS,0.685649,3.87992,10300
+warrior,dps,Fury 2H / Pre-BiS,PseudoStatMainHandDps,DPS,3.96309,0.264013,1000
+warrior,dps,Fury 2H / Pre-BiS,PseudoStatOffHandDps,DPS,0,0,0
+warrior,dps,Fury 2H / Pre-BiS,PseudoStatMainHandWeaponSkill,DPS,4.11346,11.4619,89200
+warrior,dps,Fury 2H / Pre-BiS,StatStrength,TPS,0.493066,0.0317566,1000
+warrior,dps,Fury 2H / Pre-BiS,StatAgility,TPS,0.482615,1.75001,3000
+warrior,dps,Fury 2H / Pre-BiS,StatAttackPower,TPS,0.224121,0.0144348,1000
+warrior,dps,Fury 2H / Pre-BiS,StatHitRating,TPS,0.0198727,0.089581,500
+warrior,dps,Fury 2H / Pre-BiS,StatCritRating,TPS,0.609545,1.5061,2200
+warrior,dps,Fury 2H / Pre-BiS,StatHasteRating,TPS,0.471575,3.64256,12800
+warrior,dps,Fury 2H / Pre-BiS,StatArmorPenetration,TPS,0.109514,0.00809544,1000
+warrior,dps,Fury 2H / Pre-BiS,StatExpertiseRating,TPS,0.855007,3.3016,10300
+warrior,dps,Fury 2H / Pre-BiS,PseudoStatMainHandDps,TPS,3.08711,0.207457,1000
+warrior,dps,Fury 2H / Pre-BiS,PseudoStatOffHandDps,TPS,0,0,0
+warrior,dps,Fury 2H / Pre-BiS,PseudoStatMainHandWeaponSkill,TPS,3.59139,9.76015,89200
+warrior,dps,Fury 2H / Pre-BiS,StatStrength,DTPS,0,0,1000
+warrior,dps,Fury 2H / Pre-BiS,StatAgility,DTPS,0,0,3000
+warrior,dps,Fury 2H / Pre-BiS,StatAttackPower,DTPS,0,0,1000
+warrior,dps,Fury 2H / Pre-BiS,StatHitRating,DTPS,0.000258954,0.0106012,500
+warrior,dps,Fury 2H / Pre-BiS,StatCritRating,DTPS,0.00108025,0.0104096,2200
+warrior,dps,Fury 2H / Pre-BiS,StatHasteRating,DTPS,0,0,12800
+warrior,dps,Fury 2H / Pre-BiS,StatArmorPenetration,DTPS,0,0,1000
+warrior,dps,Fury 2H / Pre-BiS,StatExpertiseRating,DTPS,0,0,10300
+warrior,dps,Fury 2H / Pre-BiS,PseudoStatMainHandDps,DTPS,0,0,1000
+warrior,dps,Fury 2H / Pre-BiS,PseudoStatOffHandDps,DTPS,0,0,0
+warrior,dps,Fury 2H / Pre-BiS,PseudoStatMainHandWeaponSkill,DTPS,0,0,89200
+warrior,dps,Fury 2H / Pre-BiS,StatStrength,HPS,0,0,1000
+warrior,dps,Fury 2H / Pre-BiS,StatAgility,HPS,0.00246446,0.049307,3000
+warrior,dps,Fury 2H / Pre-BiS,StatAttackPower,HPS,0,0,1000
+warrior,dps,Fury 2H / Pre-BiS,StatHitRating,HPS,-0.000172004,0.00777813,500
+warrior,dps,Fury 2H / Pre-BiS,StatCritRating,HPS,0.00389139,0.0464587,2200
+warrior,dps,Fury 2H / Pre-BiS,StatHasteRating,HPS,0.00521418,0.120095,12800
+warrior,dps,Fury 2H / Pre-BiS,StatArmorPenetration,HPS,0,0,1000
+warrior,dps,Fury 2H / Pre-BiS,StatExpertiseRating,HPS,0.0214617,0.104668,10300
+warrior,dps,Fury 2H / Pre-BiS,PseudoStatMainHandDps,HPS,0,0,1000
+warrior,dps,Fury 2H / Pre-BiS,PseudoStatOffHandDps,HPS,0,0,0
+warrior,dps,Fury 2H / Pre-BiS,PseudoStatMainHandWeaponSkill,HPS,0.0216941,0.3007,89200
+warrior,dps,Arms / Pre-BiS,StatStrength,DPS,0.590393,0.0331963,1000
+warrior,dps,Arms / Pre-BiS,StatAgility,DPS,0.522053,0.937632,1000
+warrior,dps,Arms / Pre-BiS,StatAttackPower,DPS,0.26836,0.0150892,1000
+warrior,dps,Arms / Pre-BiS,StatHitRating,DPS,0.0287312,0.0645587,500
+warrior,dps,Arms / Pre-BiS,StatCritRating,DPS,0.658955,0.834029,1000
+warrior,dps,Arms / Pre-BiS,StatHasteRating,DPS,0.421988,3.80403,11400
+warrior,dps,Arms / Pre-BiS,StatArmorPenetration,DPS,0.126715,0.0084536,1000
+warrior,dps,Arms / Pre-BiS,StatExpertiseRating,DPS,0.467193,3.20971,8000
+warrior,dps,Arms / Pre-BiS,PseudoStatMainHandDps,DPS,4.46519,0.266433,1000
+warrior,dps,Arms / Pre-BiS,PseudoStatOffHandDps,DPS,0,0,0
+warrior,dps,Arms / Pre-BiS,PseudoStatMainHandWeaponSkill,DPS,3.81565,8.90769,61600
+warrior,dps,Arms / Pre-BiS,StatStrength,TPS,0.453929,0.0255591,1000
+warrior,dps,Arms / Pre-BiS,StatAgility,TPS,0.42111,0.778731,1000
+warrior,dps,Arms / Pre-BiS,StatAttackPower,TPS,0.206331,0.0116178,1000
+warrior,dps,Arms / Pre-BiS,StatHitRating,TPS,0.022985,0.051647,500
+warrior,dps,Arms / Pre-BiS,StatCritRating,TPS,0.527838,0.688449,1000
+warrior,dps,Arms / Pre-BiS,StatHasteRating,TPS,0.336793,3.14074,11400
+warrior,dps,Arms / Pre-BiS,StatArmorPenetration,TPS,0.0999732,0.00683397,1000
+warrior,dps,Arms / Pre-BiS,StatExpertiseRating,TPS,0.555874,2.6684,8000
+warrior,dps,Arms / Pre-BiS,PseudoStatMainHandDps,TPS,3.44618,0.205909,1000
+warrior,dps,Arms / Pre-BiS,PseudoStatOffHandDps,TPS,0,0,0
+warrior,dps,Arms / Pre-BiS,PseudoStatMainHandWeaponSkill,TPS,3.2355,7.43334,61600
+warrior,dps,Arms / Pre-BiS,StatStrength,DTPS,0,0,1000
+warrior,dps,Arms / Pre-BiS,StatAgility,DTPS,0,0,1000
+warrior,dps,Arms / Pre-BiS,StatAttackPower,DTPS,0,0,1000
+warrior,dps,Arms / Pre-BiS,StatHitRating,DTPS,0.000291294,0.00650702,500
+warrior,dps,Arms / Pre-BiS,StatCritRating,DTPS,0.00016619,0.00374957,1000
+warrior,dps,Arms / Pre-BiS,StatHasteRating,DTPS,0,0,11400
+warrior,dps,Arms / Pre-BiS,StatArmorPenetration,DTPS,0,0,1000
+warrior,dps,Arms / Pre-BiS,StatExpertiseRating,DTPS,0,0,8000
+warrior,dps,Arms / Pre-BiS,PseudoStatMainHandDps,DTPS,0,0,1000
+warrior,dps,Arms / Pre-BiS,PseudoStatOffHandDps,DTPS,0,0,0
+warrior,dps,Arms / Pre-BiS,PseudoStatMainHandWeaponSkill,DTPS,0,0,61600
+druid,feralbear,Default,StatStrength,DPS,0.455885,0.0267842,20000
+druid,feralbear,Default,StatAgility,DPS,0.258219,0.957946,20000
+druid,feralbear,Default,StatStamina,DPS,0.0163131,0.579447,20000
+druid,feralbear,Default,StatAttackPower,DPS,0.20722,0.0121746,20000
+druid,feralbear,Default,StatHitRating,DPS,0.731803,1.40894,10000
+druid,feralbear,Default,StatCritRating,DPS,0.339561,0.277598,20000
+druid,feralbear,Default,StatHasteRating,DPS,0.245484,1.5986,20000
+druid,feralbear,Default,StatArmorPenetration,DPS,0.0729024,0.00445975,20000
+druid,feralbear,Default,StatExpertiseRating,DPS,1.44851,1.62341,10000
+druid,feralbear,Default,StatDefenseRating,DPS,0.0211682,1.03698,20000
+druid,feralbear,Default,StatDodgeRating,DPS,-0.00373599,0.927942,20000
+druid,feralbear,Default,StatArmor,DPS,0.00403359,0.089381,20000
+druid,feralbear,Default,StatBonusArmor,DPS,0.00403359,0.089381,20000
+druid,feralbear,Default,StatPhysicalDamage,DPS,1.03874,0.0613398,20000
+druid,feralbear,Default,StatArmorNoMods,DPS,0.000602157,0.0477672,20000
+druid,feralbear,Default,StatHP5,DPS,0.00560418,0.293755,10000
+druid,feralbear,Default,PseudoStatMainHandDps,DPS,2.90108,0.170445,20000
+druid,feralbear,Default,PseudoStatFeralCombatSkill,DPS,2.03547,6.08543,10000
+druid,feralbear,Default,StatStrength,TPS,1.38903,0.0797029,20000
+druid,feralbear,Default,StatAgility,TPS,0.61872,3.34674,20000
+druid,feralbear,Default,StatStamina,TPS,0.0231068,1.93838,20000
+druid,feralbear,Default,StatAttackPower,TPS,0.631376,0.0362286,20000
+druid,feralbear,Default,StatHitRating,TPS,2.17807,4.43915,10000
+druid,feralbear,Default,StatCritRating,TPS,1.08737,0.873,20000
+druid,feralbear,Default,StatHasteRating,TPS,0.611256,5.01969,20000
+druid,feralbear,Default,StatArmorPenetration,TPS,0.220218,0.0131444,20000
+druid,feralbear,Default,StatExpertiseRating,TPS,4.00267,5.10087,10000
+druid,feralbear,Default,StatDefenseRating,TPS,-0.661706,3.65515,20000
+druid,feralbear,Default,StatDodgeRating,TPS,-0.295096,3.34032,20000
+druid,feralbear,Default,StatArmor,TPS,-0.0489282,0.300254,20000
+druid,feralbear,Default,StatBonusArmor,TPS,-0.0489282,0.300254,20000
+druid,feralbear,Default,StatPhysicalDamage,TPS,3.15241,0.179966,20000
+druid,feralbear,Default,StatArmorNoMods,TPS,-0.0119135,0.160779,20000
+druid,feralbear,Default,StatHP5,TPS,-0.0392192,0.989308,10000
+druid,feralbear,Default,PseudoStatMainHandDps,TPS,8.83927,0.5072,20000
+druid,feralbear,Default,PseudoStatFeralCombatSkill,TPS,6.05755,19.2818,10000
+druid,feralbear,Default,StatStrength,DTPS,0,0,20000
+druid,feralbear,Default,StatAgility,DTPS,-0.752804,2.20677,20000
+druid,feralbear,Default,StatStamina,DTPS,0.0527752,0.645931,20000
+druid,feralbear,Default,StatAttackPower,DTPS,0,0,20000
+druid,feralbear,Default,StatHitRating,DTPS,0.00965198,1.50569,10000
+druid,feralbear,Default,StatCritRating,DTPS,0.00155995,0.11104,20000
+druid,feralbear,Default,StatHasteRating,DTPS,0.03959,1.6306,20000
+druid,feralbear,Default,StatArmorPenetration,DTPS,0,0,20000
+druid,feralbear,Default,StatExpertiseRating,DTPS,-0.469488,1.6872,10000
+druid,feralbear,Default,StatDefenseRating,DTPS,-1.87451,2.5482,20000
+druid,feralbear,Default,StatDodgeRating,DTPS,-1.03816,2.41711,20000
+druid,feralbear,Default,StatArmor,DTPS,-0.131409,0.103033,20000
+druid,feralbear,Default,StatBonusArmor,DTPS,-0.131409,0.103033,20000
+druid,feralbear,Default,StatPhysicalDamage,DTPS,0,0,20000
+druid,feralbear,Default,StatArmorNoMods,DTPS,-0.0282556,0.0535594,20000
+druid,feralbear,Default,StatHP5,DTPS,0.00812375,0.32152,10000
+druid,feralbear,Default,PseudoStatMainHandDps,DTPS,0,0,20000
+druid,feralbear,Default,PseudoStatFeralCombatSkill,DTPS,0.0431964,6.46423,10000
+druid,feralbear,Default,StatStrength,TMI,0,0,20000
+druid,feralbear,Default,StatAgility,TMI,-0.0045737,0.259061,20000
+druid,feralbear,Default,StatStamina,TMI,-0.0405952,0.117339,20000
+druid,feralbear,Default,StatAttackPower,TMI,0,0,20000
+druid,feralbear,Default,StatHitRating,TMI,0.00557018,0.269216,10000
+druid,feralbear,Default,StatCritRating,TMI,-0.000385592,0.0156662,20000
+druid,feralbear,Default,StatHasteRating,TMI,0.00465187,0.29903,20000
+druid,feralbear,Default,StatArmorPenetration,TMI,0,0,20000
+druid,feralbear,Default,StatExpertiseRating,TMI,-0.0207155,0.295789,10000
+druid,feralbear,Default,StatDefenseRating,TMI,-0.0618637,0.282819,20000
+druid,feralbear,Default,StatDodgeRating,TMI,-0.00190012,0.271157,20000
+druid,feralbear,Default,StatArmor,TMI,-0.00715671,0.0185638,20000
+druid,feralbear,Default,StatBonusArmor,TMI,-0.00715671,0.0185638,20000
+druid,feralbear,Default,StatPhysicalDamage,TMI,0,0,20000
+druid,feralbear,Default,StatArmorNoMods,TMI,-0.00154655,0.00956673,20000
+druid,feralbear,Default,StatHP5,TMI,-0.00421794,0.059992,10000
+druid,feralbear,Default,PseudoStatMainHandDps,TMI,0,0,20000
+druid,feralbear,Default,PseudoStatFeralCombatSkill,TMI,0.0373647,1.14279,10000
+druid,feralbear,Default,StatStrength,Death,0,0,20000
+druid,feralbear,Default,StatAgility,Death,-0.00028,0,20000
+druid,feralbear,Default,StatStamina,Death,-0.00054,0,20000
+druid,feralbear,Default,StatAttackPower,Death,0,0,20000
+druid,feralbear,Default,StatHitRating,Death,0.00026,0,10000
+druid,feralbear,Default,StatCritRating,Death,-1.78571e-05,0,20000
+druid,feralbear,Default,StatHasteRating,Death,0.00015,0,20000
+druid,feralbear,Default,StatArmorPenetration,Death,0,0,20000
+druid,feralbear,Default,StatExpertiseRating,Death,-0.00019,0,10000
+druid,feralbear,Default,StatDefenseRating,Death,-0.001725,0,20000
+druid,feralbear,Default,StatDodgeRating,Death,-0.000525,0,20000
+druid,feralbear,Default,StatArmor,Death,-0.0001885,0,20000
+druid,feralbear,Default,StatBonusArmor,Death,-0.0001885,0,20000
+druid,feralbear,Default,StatPhysicalDamage,Death,0,0,20000
+druid,feralbear,Default,StatArmorNoMods,Death,-3.3e-05,0,20000
+druid,feralbear,Default,StatHP5,Death,-0.00017,0,10000
+druid,feralbear,Default,PseudoStatMainHandDps,Death,0,0,20000
+druid,feralbear,Default,PseudoStatFeralCombatSkill,Death,0.00115,0,10000
+druid,feralbear,Default,StatStrength,HPS,0,0,20000
+druid,feralbear,Default,StatAgility,HPS,-0.181447,2.49615,20000
+druid,feralbear,Default,StatStamina,HPS,-0.0324762,1.26812,20000
+druid,feralbear,Default,StatAttackPower,HPS,0,0,20000
+druid,feralbear,Default,StatHitRating,HPS,0.0344783,2.20663,10000
+druid,feralbear,Default,StatCritRating,HPS,0.0119689,0.226514,20000
+druid,feralbear,Default,StatHasteRating,HPS,-0.0271253,2.44052,20000
+druid,feralbear,Default,StatArmorPenetration,HPS,0,0,20000
+druid,feralbear,Default,StatExpertiseRating,HPS,-0.282828,2.43287,10000
+druid,feralbear,Default,StatDefenseRating,HPS,-0.698112,2.77653,20000
+druid,feralbear,Default,StatDodgeRating,HPS,-0.251247,2.57504,20000
+druid,feralbear,Default,StatArmor,HPS,-0.0610046,0.211043,20000
+druid,feralbear,Default,StatBonusArmor,HPS,-0.0610046,0.211043,20000
+druid,feralbear,Default,StatPhysicalDamage,HPS,0,0,20000
+druid,feralbear,Default,StatArmorNoMods,HPS,-0.013815,0.112216,20000
+druid,feralbear,Default,StatHP5,HPS,-0.0541644,0.71061,10000
+druid,feralbear,Default,PseudoStatMainHandDps,HPS,0,0,20000
+druid,feralbear,Default,PseudoStatFeralCombatSkill,HPS,-0.0456176,9.67589,10000
+paladin,protection,Balanced / BiS,StatStrength,DPS,0.2207,0.017904,20000
+paladin,protection,Balanced / BiS,StatAgility,DPS,0.120741,0.810918,20000
+paladin,protection,Balanced / BiS,StatStamina,DPS,0.000383317,0.125576,20000
+paladin,protection,Balanced / BiS,StatSpellDamage,DPS,0.267866,0.00956464,20000
+paladin,protection,Balanced / BiS,StatHolyDamage,DPS,0.267866,0.00956464,20000
+paladin,protection,Balanced / BiS,StatAttackPower,DPS,0.100275,0.0060099,20000
+paladin,protection,Balanced / BiS,StatHitRating,DPS,0.208875,0.185825,10000
+paladin,protection,Balanced / BiS,StatCritRating,DPS,0.258475,0.170804,20000
+paladin,protection,Balanced / BiS,StatHasteRating,DPS,0.279863,1.02927,20000
+paladin,protection,Balanced / BiS,StatArmorPenetration,DPS,0.0175808,0.0012894,20000
+paladin,protection,Balanced / BiS,StatExpertiseRating,DPS,0.711537,1.0386,10000
+paladin,protection,Balanced / BiS,StatDefenseRating,DPS,-0.0930237,0.97655,20000
+paladin,protection,Balanced / BiS,StatBlockRating,DPS,0.199928,1.49603,20000
+paladin,protection,Balanced / BiS,StatBlockValue,DPS,0.000396309,0.032059,20000
+paladin,protection,Balanced / BiS,StatDodgeRating,DPS,-0.0775972,0.783364,20000
+paladin,protection,Balanced / BiS,StatParryRating,DPS,-0.0351033,0.59592,20000
+paladin,protection,Balanced / BiS,StatArmor,DPS,7.99611e-06,0.00730635,20000
+paladin,protection,Balanced / BiS,StatBonusArmor,DPS,7.99611e-06,0.00730635,20000
+paladin,protection,Balanced / BiS,StatArmorNoMods,DPS,2.15232e-05,0.00660326,20000
+paladin,protection,Balanced / BiS,StatHP5,DPS,0,0,10000
+paladin,protection,Balanced / BiS,PseudoStatMainHandDps,DPS,1.34279,0.082499,20000
+paladin,protection,Balanced / BiS,PseudoStatRangedHitPercent,DPS,0,0,0
+paladin,protection,Balanced / BiS,PseudoStatMainHandWeaponSkill,DPS,1.94608,2.59746,10000
+paladin,protection,Balanced / BiS,StatStrength,TPS,0.498587,0.0594151,20000
+paladin,protection,Balanced / BiS,StatAgility,TPS,0.323675,3.34913,20000
+paladin,protection,Balanced / BiS,StatStamina,TPS,0.00177758,0.524539,20000
+paladin,protection,Balanced / BiS,StatSpellDamage,TPS,0.976254,0.0353493,20000
+paladin,protection,Balanced / BiS,StatHolyDamage,TPS,0.976254,0.0353493,20000
+paladin,protection,Balanced / BiS,StatAttackPower,TPS,0.226657,0.0130391,20000
+paladin,protection,Balanced / BiS,StatHitRating,TPS,0.757031,0.742634,10000
+paladin,protection,Balanced / BiS,StatCritRating,TPS,0.79409,0.62723,20000
+paladin,protection,Balanced / BiS,StatHasteRating,TPS,0.952491,4.28675,20000
+paladin,protection,Balanced / BiS,StatArmorPenetration,TPS,0.0316454,0.00232093,20000
+paladin,protection,Balanced / BiS,StatExpertiseRating,TPS,2.26995,4.19606,10000
+paladin,protection,Balanced / BiS,StatDefenseRating,TPS,-0.34541,4.05341,20000
+paladin,protection,Balanced / BiS,StatBlockRating,TPS,0.714015,6.21432,20000
+paladin,protection,Balanced / BiS,StatBlockValue,TPS,-0.00910476,0.141851,20000
+paladin,protection,Balanced / BiS,StatDodgeRating,TPS,-0.290031,3.24273,20000
+paladin,protection,Balanced / BiS,StatParryRating,TPS,-0.157625,2.4707,20000
+paladin,protection,Balanced / BiS,StatArmor,TPS,-0.00187592,0.0316275,20000
+paladin,protection,Balanced / BiS,StatBonusArmor,TPS,-0.00187592,0.0316275,20000
+paladin,protection,Balanced / BiS,StatArmorNoMods,TPS,-0.00168947,0.0286053,20000
+paladin,protection,Balanced / BiS,StatHP5,TPS,-0.0034323,0.00837441,10000
+paladin,protection,Balanced / BiS,PseudoStatMainHandDps,TPS,2.90172,0.166978,20000
+paladin,protection,Balanced / BiS,PseudoStatRangedHitPercent,TPS,0,0,0
+paladin,protection,Balanced / BiS,PseudoStatMainHandWeaponSkill,TPS,4.01901,10.5895,10000
+paladin,protection,Balanced / BiS,StatStrength,DTPS,-0.0119097,0.0157838,20000
+paladin,protection,Balanced / BiS,StatAgility,DTPS,-0.784946,1.91708,20000
+paladin,protection,Balanced / BiS,StatStamina,DTPS,-0.0351745,0.229691,20000
+paladin,protection,Balanced / BiS,StatSpellDamage,DTPS,-0.0320808,0.0183193,20000
+paladin,protection,Balanced / BiS,StatHolyDamage,DTPS,-0.0320808,0.0183193,20000
+paladin,protection,Balanced / BiS,StatAttackPower,DTPS,0,0,20000
+paladin,protection,Balanced / BiS,StatHitRating,DTPS,0.00221084,0.132913,10000
+paladin,protection,Balanced / BiS,StatCritRating,DTPS,-0.0209959,0.132299,20000
+paladin,protection,Balanced / BiS,StatHasteRating,DTPS,0.00444999,1.95787,20000
+paladin,protection,Balanced / BiS,StatArmorPenetration,DTPS,0,0,20000
+paladin,protection,Balanced / BiS,StatExpertiseRating,DTPS,-0.417774,1.94388,10000
+paladin,protection,Balanced / BiS,StatDefenseRating,DTPS,-1.69898,2.61215,20000
+paladin,protection,Balanced / BiS,StatBlockRating,DTPS,-0.0728592,3.57802,20000
+paladin,protection,Balanced / BiS,StatBlockValue,DTPS,-0.308685,0.0576319,20000
+paladin,protection,Balanced / BiS,StatDodgeRating,DTPS,-0.953644,1.98035,20000
+paladin,protection,Balanced / BiS,StatParryRating,DTPS,-0.757435,1.53694,20000
+paladin,protection,Balanced / BiS,StatArmor,DTPS,-0.0602405,0.0128096,20000
+paladin,protection,Balanced / BiS,StatBonusArmor,DTPS,-0.0602405,0.0128096,20000
+paladin,protection,Balanced / BiS,StatArmorNoMods,DTPS,-0.0540174,0.0112414,20000
+paladin,protection,Balanced / BiS,StatHP5,DTPS,0,0,10000
+paladin,protection,Balanced / BiS,PseudoStatMainHandDps,DTPS,0,0,20000
+paladin,protection,Balanced / BiS,PseudoStatRangedHitPercent,DTPS,0,0,0
+paladin,protection,Balanced / BiS,PseudoStatMainHandWeaponSkill,DTPS,-0.0188065,5.0291,10000
+paladin,protection,Balanced / BiS,StatStrength,TMI,-0.000615049,0.00208617,20000
+paladin,protection,Balanced / BiS,StatAgility,TMI,-0.0289808,0.827284,20000
+paladin,protection,Balanced / BiS,StatStamina,TMI,-0.127246,0.107246,20000
+paladin,protection,Balanced / BiS,StatSpellDamage,TMI,-0.00287103,0.004023,20000
+paladin,protection,Balanced / BiS,StatHolyDamage,TMI,-0.00287103,0.004023,20000
+paladin,protection,Balanced / BiS,StatAttackPower,TMI,0,0,20000
+paladin,protection,Balanced / BiS,StatHitRating,TMI,-0.000258776,0.0586085,10000
+paladin,protection,Balanced / BiS,StatCritRating,TMI,-0.00179467,0.0574815,20000
+paladin,protection,Balanced / BiS,StatHasteRating,TMI,0.0150595,0.880626,20000
+paladin,protection,Balanced / BiS,StatArmorPenetration,TMI,0,0,20000
+paladin,protection,Balanced / BiS,StatExpertiseRating,TMI,-0.0728461,0.885624,10000
+paladin,protection,Balanced / BiS,StatDefenseRating,TMI,-0.106827,1.13164,20000
+paladin,protection,Balanced / BiS,StatBlockRating,TMI,0.0172649,1.8107,20000
+paladin,protection,Balanced / BiS,StatBlockValue,TMI,-0.0161871,0.0289174,20000
+paladin,protection,Balanced / BiS,StatDodgeRating,TMI,-0.00468814,0.850134,20000
+paladin,protection,Balanced / BiS,StatParryRating,TMI,-0.00213321,0.661499,20000
+paladin,protection,Balanced / BiS,StatArmor,TMI,-0.00762025,0.00588962,20000
+paladin,protection,Balanced / BiS,StatBonusArmor,TMI,-0.00762025,0.00588962,20000
+paladin,protection,Balanced / BiS,StatArmorNoMods,TMI,-0.00700298,0.0052037,20000
+paladin,protection,Balanced / BiS,StatHP5,TMI,-0.00633787,0.00459873,10000
+paladin,protection,Balanced / BiS,PseudoStatMainHandDps,TMI,0,0,20000
+paladin,protection,Balanced / BiS,PseudoStatRangedHitPercent,TMI,0,0,0
+paladin,protection,Balanced / BiS,PseudoStatMainHandWeaponSkill,TMI,-0.00105625,2.25729,10000
+paladin,protection,Balanced / BiS,StatStrength,Death,-2.5e-05,0,20000
+paladin,protection,Balanced / BiS,StatAgility,Death,-0.00197,0,20000
+paladin,protection,Balanced / BiS,StatStamina,Death,-0.002825,0,20000
+paladin,protection,Balanced / BiS,StatSpellDamage,Death,-0.00011,0,20000
+paladin,protection,Balanced / BiS,StatHolyDamage,Death,-0.00011,0,20000
+paladin,protection,Balanced / BiS,StatAttackPower,Death,0,0,20000
+paladin,protection,Balanced / BiS,StatHitRating,Death,1e-05,0,10000
+paladin,protection,Balanced / BiS,StatCritRating,Death,-0.000107143,0,20000
+paladin,protection,Balanced / BiS,StatHasteRating,Death,0.00022,0,20000
+paladin,protection,Balanced / BiS,StatArmorPenetration,Death,0,0,20000
+paladin,protection,Balanced / BiS,StatExpertiseRating,Death,-0.00159,0,10000
+paladin,protection,Balanced / BiS,StatDefenseRating,Death,-0.004875,0,20000
+paladin,protection,Balanced / BiS,StatBlockRating,Death,0.00018,0,20000
+paladin,protection,Balanced / BiS,StatBlockValue,Death,-0.001005,0,20000
+paladin,protection,Balanced / BiS,StatDodgeRating,Death,-0.00154167,0,20000
+paladin,protection,Balanced / BiS,StatParryRating,Death,-0.00124333,0,20000
+paladin,protection,Balanced / BiS,StatArmor,Death,-0.000299,0,20000
+paladin,protection,Balanced / BiS,StatBonusArmor,Death,-0.000299,0,20000
+paladin,protection,Balanced / BiS,StatArmorNoMods,Death,-0.0002715,0,20000
+paladin,protection,Balanced / BiS,StatHP5,Death,-0.00033,0,10000
+paladin,protection,Balanced / BiS,PseudoStatMainHandDps,Death,0,0,20000
+paladin,protection,Balanced / BiS,PseudoStatRangedHitPercent,Death,0,0,0
+paladin,protection,Balanced / BiS,PseudoStatMainHandWeaponSkill,Death,-0.00025,0,10000
+paladin,protection,Balanced / BiS,StatStrength,HPS,0,0,20000
+paladin,protection,Balanced / BiS,StatAgility,HPS,-0.00140288,0.0404688,20000
+paladin,protection,Balanced / BiS,StatStamina,HPS,5.72204e-08,0.00544501,20000
+paladin,protection,Balanced / BiS,StatSpellDamage,HPS,0,0,20000
+paladin,protection,Balanced / BiS,StatHolyDamage,HPS,0,0,20000
+paladin,protection,Balanced / BiS,StatAttackPower,HPS,0,0,20000
+paladin,protection,Balanced / BiS,StatHitRating,HPS,2.25115e-07,0.00444402,10000
+paladin,protection,Balanced / BiS,StatCritRating,HPS,0.000104921,0.00378707,20000
+paladin,protection,Balanced / BiS,StatHasteRating,HPS,0.0213672,0.0496675,20000
+paladin,protection,Balanced / BiS,StatArmorPenetration,HPS,0,0,20000
+paladin,protection,Balanced / BiS,StatExpertiseRating,HPS,0.0629771,0.0606255,10000
+paladin,protection,Balanced / BiS,StatDefenseRating,HPS,-0.00389602,0.0497682,20000
+paladin,protection,Balanced / BiS,StatBlockRating,HPS,0.0071607,0.0790656,20000
+paladin,protection,Balanced / BiS,StatBlockValue,HPS,5.00616e-06,0.00149753,20000
+paladin,protection,Balanced / BiS,StatDodgeRating,HPS,-0.00217572,0.0397305,20000
+paladin,protection,Balanced / BiS,StatParryRating,HPS,0.000933615,0.0302563,20000
+paladin,protection,Balanced / BiS,StatArmor,HPS,-3.73856e-06,0.000303927,20000
+paladin,protection,Balanced / BiS,StatBonusArmor,HPS,-3.73856e-06,0.000303927,20000
+paladin,protection,Balanced / BiS,StatArmorNoMods,HPS,-2.03729e-06,0.000278257,20000
+paladin,protection,Balanced / BiS,StatHP5,HPS,0,0,10000
+paladin,protection,Balanced / BiS,PseudoStatMainHandDps,HPS,0,0,20000
+paladin,protection,Balanced / BiS,PseudoStatRangedHitPercent,HPS,0,0,0
+paladin,protection,Balanced / BiS,PseudoStatMainHandWeaponSkill,HPS,0.031822,0.134834,10000
+paladin,protection,Offensive / BiS,StatStrength,DPS,0.235504,0.0144237,20000
+paladin,protection,Offensive / BiS,StatAgility,DPS,0.179501,1.15074,20000
+paladin,protection,Offensive / BiS,StatStamina,DPS,-0.000898442,0.185371,20000
+paladin,protection,Offensive / BiS,StatSpellDamage,DPS,0.296813,0.010625,20000
+paladin,protection,Offensive / BiS,StatHolyDamage,DPS,0.296813,0.010625,20000
+paladin,protection,Offensive / BiS,StatAttackPower,DPS,0.107047,0.00655625,20000
+paladin,protection,Offensive / BiS,StatHitRating,DPS,0.219444,0.217147,10000
+paladin,protection,Offensive / BiS,StatCritRating,DPS,0.300447,0.196092,20000
+paladin,protection,Offensive / BiS,StatHasteRating,DPS,0.345509,1.38512,20000
+paladin,protection,Offensive / BiS,StatArmorPenetration,DPS,0.0242241,0.00180376,20000
+paladin,protection,Offensive / BiS,StatExpertiseRating,DPS,0.957218,1.44875,10000
+paladin,protection,Offensive / BiS,StatDefenseRating,DPS,-0.0380516,1.36841,20000
+paladin,protection,Offensive / BiS,StatBlockRating,DPS,0.355388,2.28307,20000
+paladin,protection,Offensive / BiS,StatBlockValue,DPS,1.88262e-05,0.0550452,20000
+paladin,protection,Offensive / BiS,StatDodgeRating,DPS,-0.0403996,1.09597,20000
+paladin,protection,Offensive / BiS,StatParryRating,DPS,0.00308596,0.850037,20000
+paladin,protection,Offensive / BiS,StatArmor,DPS,-5.22932e-06,0.0107427,20000
+paladin,protection,Offensive / BiS,StatBonusArmor,DPS,-5.22932e-06,0.0107427,20000
+paladin,protection,Offensive / BiS,StatArmorNoMods,DPS,2.33398e-09,0.0103694,20000
+paladin,protection,Offensive / BiS,StatHP5,DPS,0,0,10000
+paladin,protection,Offensive / BiS,PseudoStatMainHandDps,DPS,1.40698,0.0892361,20000
+paladin,protection,Offensive / BiS,PseudoStatRangedHitPercent,DPS,0,0,0
+paladin,protection,Offensive / BiS,PseudoStatMainHandWeaponSkill,DPS,2.6213,4.26769,10000
+paladin,protection,Offensive / BiS,StatStrength,TPS,0.525348,0.0313489,20000
+paladin,protection,Offensive / BiS,StatAgility,TPS,0.489051,4.51103,20000
+paladin,protection,Offensive / BiS,StatStamina,TPS,0.000568065,0.755946,20000
+paladin,protection,Offensive / BiS,StatSpellDamage,TPS,1.07546,0.0576585,20000
+paladin,protection,Offensive / BiS,StatHolyDamage,TPS,1.07546,0.0576585,20000
+paladin,protection,Offensive / BiS,StatAttackPower,TPS,0.238891,0.0142509,20000
+paladin,protection,Offensive / BiS,StatHitRating,TPS,0.790751,0.836861,10000
+paladin,protection,Offensive / BiS,StatCritRating,TPS,0.892889,0.702582,20000
+paladin,protection,Offensive / BiS,StatHasteRating,TPS,1.09628,5.47908,20000
+paladin,protection,Offensive / BiS,StatArmorPenetration,TPS,0.0436034,0.00324677,20000
+paladin,protection,Offensive / BiS,StatExpertiseRating,TPS,2.94813,5.59464,10000
+paladin,protection,Offensive / BiS,StatDefenseRating,TPS,-0.132938,5.37259,20000
+paladin,protection,Offensive / BiS,StatBlockRating,TPS,1.19934,8.95861,20000
+paladin,protection,Offensive / BiS,StatBlockValue,TPS,-0.00607237,0.218354,20000
+paladin,protection,Offensive / BiS,StatDodgeRating,TPS,-0.171342,4.30751,20000
+paladin,protection,Offensive / BiS,StatParryRating,TPS,-0.0335063,3.33397,20000
+paladin,protection,Offensive / BiS,StatArmor,TPS,-0.00129176,0.0437689,20000
+paladin,protection,Offensive / BiS,StatBonusArmor,TPS,-0.00129176,0.0437689,20000
+paladin,protection,Offensive / BiS,StatArmorNoMods,TPS,-0.00112165,0.0418908,20000
+paladin,protection,Offensive / BiS,StatHP5,TPS,-0.000860204,0.00409177,10000
+paladin,protection,Offensive / BiS,PseudoStatMainHandDps,TPS,2.93687,0.175186,20000
+paladin,protection,Offensive / BiS,PseudoStatRangedHitPercent,TPS,0,0,0
+paladin,protection,Offensive / BiS,PseudoStatMainHandWeaponSkill,TPS,5.47089,16.8573,10000
+paladin,protection,Offensive / BiS,StatStrength,DTPS,-0.0120023,0.00391437,20000
+paladin,protection,Offensive / BiS,StatAgility,DTPS,-1.02182,2.54084,20000
+paladin,protection,Offensive / BiS,StatStamina,DTPS,-0.0678771,0.357001,20000
+paladin,protection,Offensive / BiS,StatSpellDamage,DTPS,-0.0384484,0.0182786,20000
+paladin,protection,Offensive / BiS,StatHolyDamage,DTPS,-0.0384484,0.0182786,20000
+paladin,protection,Offensive / BiS,StatAttackPower,DTPS,0,0,20000
+paladin,protection,Offensive / BiS,StatHitRating,DTPS,0.00481956,0.190534,10000
+paladin,protection,Offensive / BiS,StatCritRating,DTPS,-0.0268194,0.184662,20000
+paladin,protection,Offensive / BiS,StatHasteRating,DTPS,-0.0205826,2.54591,20000
+paladin,protection,Offensive / BiS,StatArmorPenetration,DTPS,0,0,20000
+paladin,protection,Offensive / BiS,StatExpertiseRating,DTPS,-0.784683,2.69931,10000
+paladin,protection,Offensive / BiS,StatDefenseRating,DTPS,-2.38173,3.39694,20000
+paladin,protection,Offensive / BiS,StatBlockRating,DTPS,-0.429838,5.05399,20000
+paladin,protection,Offensive / BiS,StatBlockValue,DTPS,-0.312867,0.0966833,20000
+paladin,protection,Offensive / BiS,StatDodgeRating,DTPS,-1.25953,2.57155,20000
+paladin,protection,Offensive / BiS,StatParryRating,DTPS,-1.00408,2.0157,20000
+paladin,protection,Offensive / BiS,StatArmor,DTPS,-0.0783965,0.0216282,20000
+paladin,protection,Offensive / BiS,StatBonusArmor,DTPS,-0.0783965,0.0216282,20000
+paladin,protection,Offensive / BiS,StatArmorNoMods,DTPS,-0.0702616,0.0207703,20000
+paladin,protection,Offensive / BiS,StatHP5,DTPS,0,0,10000
+paladin,protection,Offensive / BiS,PseudoStatMainHandDps,DTPS,0,0,20000
+paladin,protection,Offensive / BiS,PseudoStatRangedHitPercent,DTPS,0,0,0
+paladin,protection,Offensive / BiS,PseudoStatMainHandWeaponSkill,DTPS,-0.0280566,7.86511,10000
+paladin,protection,Offensive / BiS,StatStrength,TMI,-0.001043,0.00115542,20000
+paladin,protection,Offensive / BiS,StatAgility,TMI,-0.0589866,1.40002,20000
+paladin,protection,Offensive / BiS,StatStamina,TMI,-0.266654,0.203869,20000
+paladin,protection,Offensive / BiS,StatSpellDamage,TMI,-0.00454346,0.0252789,20000
+paladin,protection,Offensive / BiS,StatHolyDamage,TMI,-0.00454346,0.0252789,20000
+paladin,protection,Offensive / BiS,StatAttackPower,TMI,0,0,20000
+paladin,protection,Offensive / BiS,StatHitRating,TMI,0.00160519,0.0997006,10000
+paladin,protection,Offensive / BiS,StatCritRating,TMI,-0.00249514,0.131452,20000
+paladin,protection,Offensive / BiS,StatHasteRating,TMI,-0.0118479,1.53655,20000
+paladin,protection,Offensive / BiS,StatArmorPenetration,TMI,0,0,20000
+paladin,protection,Offensive / BiS,StatExpertiseRating,TMI,-0.150784,1.62074,10000
+paladin,protection,Offensive / BiS,StatDefenseRating,TMI,-0.228803,1.79545,20000
+paladin,protection,Offensive / BiS,StatBlockRating,TMI,-0.0516822,2.99744,20000
+paladin,protection,Offensive / BiS,StatBlockValue,TMI,-0.026947,0.0456817,20000
+paladin,protection,Offensive / BiS,StatDodgeRating,TMI,-0.0515048,1.37793,20000
+paladin,protection,Offensive / BiS,StatParryRating,TMI,-0.0433679,1.07476,20000
+paladin,protection,Offensive / BiS,StatArmor,TMI,-0.0132681,0.0121041,20000
+paladin,protection,Offensive / BiS,StatBonusArmor,TMI,-0.0132681,0.0121041,20000
+paladin,protection,Offensive / BiS,StatArmorNoMods,TMI,-0.0121631,0.0115451,20000
+paladin,protection,Offensive / BiS,StatHP5,TMI,-0.00212672,0.00377732,10000
+paladin,protection,Offensive / BiS,PseudoStatMainHandDps,TMI,0,0,20000
+paladin,protection,Offensive / BiS,PseudoStatRangedHitPercent,TMI,0,0,0
+paladin,protection,Offensive / BiS,PseudoStatMainHandWeaponSkill,TMI,0.0276212,4.57187,10000
+paladin,protection,Offensive / BiS,StatStrength,Death,0,0,20000
+paladin,protection,Offensive / BiS,StatAgility,Death,0,0,20000
+paladin,protection,Offensive / BiS,StatStamina,Death,-7.5e-05,0,20000
+paladin,protection,Offensive / BiS,StatSpellDamage,Death,0,0,20000
+paladin,protection,Offensive / BiS,StatHolyDamage,Death,0,0,20000
+paladin,protection,Offensive / BiS,StatAttackPower,Death,0,0,20000
+paladin,protection,Offensive / BiS,StatHitRating,Death,1e-05,0,10000
+paladin,protection,Offensive / BiS,StatCritRating,Death,-3.57143e-06,0,20000
+paladin,protection,Offensive / BiS,StatHasteRating,Death,5e-06,0,20000
+paladin,protection,Offensive / BiS,StatArmorPenetration,Death,0,0,20000
+paladin,protection,Offensive / BiS,StatExpertiseRating,Death,3e-05,0,10000
+paladin,protection,Offensive / BiS,StatDefenseRating,Death,-8.5e-05,0,20000
+paladin,protection,Offensive / BiS,StatBlockRating,Death,5e-05,0,20000
+paladin,protection,Offensive / BiS,StatBlockValue,Death,-2.5e-05,0,20000
+paladin,protection,Offensive / BiS,StatDodgeRating,Death,-2.08333e-05,0,20000
+paladin,protection,Offensive / BiS,StatParryRating,Death,-2e-05,0,20000
+paladin,protection,Offensive / BiS,StatArmor,Death,-5.5e-06,0,20000
+paladin,protection,Offensive / BiS,StatBonusArmor,Death,-5.5e-06,0,20000
+paladin,protection,Offensive / BiS,StatArmorNoMods,Death,-5e-06,0,20000
+paladin,protection,Offensive / BiS,StatHP5,Death,0,0,10000
+paladin,protection,Offensive / BiS,PseudoStatMainHandDps,Death,0,0,20000
+paladin,protection,Offensive / BiS,PseudoStatRangedHitPercent,Death,0,0,0
+paladin,protection,Offensive / BiS,PseudoStatMainHandWeaponSkill,Death,0.00015,0,10000
+paladin,protection,Offensive / BiS,StatStrength,HPS,0,0,20000
+paladin,protection,Offensive / BiS,StatAgility,HPS,-0.000151053,0.0682653,20000
+paladin,protection,Offensive / BiS,StatStamina,HPS,4.07533e-05,0.0103726,20000
+paladin,protection,Offensive / BiS,StatSpellDamage,HPS,5.17663e-08,0.000877265,20000
+paladin,protection,Offensive / BiS,StatHolyDamage,HPS,5.17663e-08,0.000877265,20000
+paladin,protection,Offensive / BiS,StatAttackPower,HPS,0,0,20000
+paladin,protection,Offensive / BiS,StatHitRating,HPS,-5.47875e-05,0.00772958,10000
+paladin,protection,Offensive / BiS,StatCritRating,HPS,0.000156725,0.00611199,20000
+paladin,protection,Offensive / BiS,StatHasteRating,HPS,0.0266931,0.0784153,20000
+paladin,protection,Offensive / BiS,StatArmorPenetration,HPS,0,0,20000
+paladin,protection,Offensive / BiS,StatExpertiseRating,HPS,0.0847357,0.0910159,10000
+paladin,protection,Offensive / BiS,StatDefenseRating,HPS,-0.00315502,0.0818839,20000
+paladin,protection,Offensive / BiS,StatBlockRating,HPS,0.0128794,0.138586,20000
+paladin,protection,Offensive / BiS,StatBlockValue,HPS,1.70026e-05,0.00289604,20000
+paladin,protection,Offensive / BiS,StatDodgeRating,HPS,8.50501e-05,0.0655247,20000
+paladin,protection,Offensive / BiS,StatParryRating,HPS,0.00312229,0.0508501,20000
+paladin,protection,Offensive / BiS,StatArmor,HPS,4.67107e-06,0.000647026,20000
+paladin,protection,Offensive / BiS,StatBonusArmor,HPS,4.67107e-06,0.000647026,20000
+paladin,protection,Offensive / BiS,StatArmorNoMods,HPS,4.50566e-06,0.000631044,20000
+paladin,protection,Offensive / BiS,StatHP5,HPS,0,0,10000
+paladin,protection,Offensive / BiS,PseudoStatMainHandDps,HPS,0,0,20000
+paladin,protection,Offensive / BiS,PseudoStatRangedHitPercent,HPS,0,0,0
+paladin,protection,Offensive / BiS,PseudoStatMainHandWeaponSkill,HPS,0.0419879,0.248178,10000
+warrior,protection,Offensive / Pre-BiS,StatStrength,DPS,0.427192,0.139695,20000
+warrior,protection,Offensive / Pre-BiS,StatAgility,DPS,0.216276,1.51586,20000
+warrior,protection,Offensive / Pre-BiS,StatStamina,DPS,-0.0158174,1.04712,20000
+warrior,protection,Offensive / Pre-BiS,StatAttackPower,DPS,0.187301,0.0113369,20000
+warrior,protection,Offensive / Pre-BiS,StatHitRating,DPS,0.0386845,0.641405,10000
+warrior,protection,Offensive / Pre-BiS,StatCritRating,DPS,0.35439,0.331461,20000
+warrior,protection,Offensive / Pre-BiS,StatHasteRating,DPS,0.254111,2.30745,20000
+warrior,protection,Offensive / Pre-BiS,StatArmorPenetration,DPS,0.092732,0.00502307,20000
+warrior,protection,Offensive / Pre-BiS,StatExpertiseRating,DPS,1.52939,2.44102,10000
+warrior,protection,Offensive / Pre-BiS,StatDefenseRating,DPS,-0.0795991,1.87252,20000
+warrior,protection,Offensive / Pre-BiS,StatBlockRating,DPS,0.00549161,1.14132,20000
+warrior,protection,Offensive / Pre-BiS,StatBlockValue,DPS,0.302815,0.588635,20000
+warrior,protection,Offensive / Pre-BiS,StatDodgeRating,DPS,-0.0756534,1.48733,20000
+warrior,protection,Offensive / Pre-BiS,StatParryRating,DPS,-0.0127279,1.02907,20000
+warrior,protection,Offensive / Pre-BiS,StatArmor,DPS,-0.00120942,0.0929376,20000
+warrior,protection,Offensive / Pre-BiS,StatBonusArmor,DPS,-0.00120942,0.0929376,20000
+warrior,protection,Offensive / Pre-BiS,StatArmorNoMods,DPS,-0.00116435,0.0904849,20000
+warrior,protection,Offensive / Pre-BiS,StatHP5,DPS,-0.000229652,0.338148,10000
+warrior,protection,Offensive / Pre-BiS,PseudoStatMainHandDps,DPS,1.49442,0.118654,20000
+warrior,protection,Offensive / Pre-BiS,PseudoStatMainHandWeaponSkill,DPS,1.18449,7.92414,10000
+warrior,protection,Offensive / Pre-BiS,StatStrength,TPS,1.35882,0.53203,20000
+warrior,protection,Offensive / Pre-BiS,StatAgility,TPS,0.612146,5.44916,20000
+warrior,protection,Offensive / Pre-BiS,StatStamina,TPS,-0.0601762,3.80438,20000
+warrior,protection,Offensive / Pre-BiS,StatAttackPower,TPS,0.602622,0.0389362,20000
+warrior,protection,Offensive / Pre-BiS,StatHitRating,TPS,0.139814,2.31892,10000
+warrior,protection,Offensive / Pre-BiS,StatCritRating,TPS,0.986312,1.10103,20000
+warrior,protection,Offensive / Pre-BiS,StatHasteRating,TPS,0.700415,8.3768,20000
+warrior,protection,Offensive / Pre-BiS,StatArmorPenetration,TPS,0.258797,0.014896,20000
+warrior,protection,Offensive / Pre-BiS,StatExpertiseRating,TPS,4.81868,8.74143,10000
+warrior,protection,Offensive / Pre-BiS,StatDefenseRating,TPS,-0.224818,6.74814,20000
+warrior,protection,Offensive / Pre-BiS,StatBlockRating,TPS,0.0102609,4.11094,20000
+warrior,protection,Offensive / Pre-BiS,StatBlockValue,TPS,0.659618,2.15219,20000
+warrior,protection,Offensive / Pre-BiS,StatDodgeRating,TPS,-0.203421,5.34471,20000
+warrior,protection,Offensive / Pre-BiS,StatParryRating,TPS,-0.0443409,3.69265,20000
+warrior,protection,Offensive / Pre-BiS,StatArmor,TPS,-0.00344295,0.339063,20000
+warrior,protection,Offensive / Pre-BiS,StatBonusArmor,TPS,-0.00344295,0.339063,20000
+warrior,protection,Offensive / Pre-BiS,StatArmorNoMods,TPS,-0.00355108,0.330542,20000
+warrior,protection,Offensive / Pre-BiS,StatHP5,TPS,0.0105424,1.23156,10000
+warrior,protection,Offensive / Pre-BiS,PseudoStatMainHandDps,TPS,3.22794,0.256293,20000
+warrior,protection,Offensive / Pre-BiS,PseudoStatMainHandWeaponSkill,TPS,3.3914,28.6146,10000
+warrior,protection,Offensive / Pre-BiS,StatStrength,DTPS,-0.0144069,0.200291,20000
+warrior,protection,Offensive / Pre-BiS,StatAgility,DTPS,-1.02487,2.32181,20000
+warrior,protection,Offensive / Pre-BiS,StatStamina,DTPS,-0.011932,1.36273,20000
+warrior,protection,Offensive / Pre-BiS,StatAttackPower,DTPS,0,0,20000
+warrior,protection,Offensive / Pre-BiS,StatHitRating,DTPS,-0.0294512,0.797962,10000
+warrior,protection,Offensive / Pre-BiS,StatCritRating,DTPS,0.000971849,0.21204,20000
+warrior,protection,Offensive / Pre-BiS,StatHasteRating,DTPS,0.0369855,3.00791,20000
+warrior,protection,Offensive / Pre-BiS,StatArmorPenetration,DTPS,0,0,20000
+warrior,protection,Offensive / Pre-BiS,StatExpertiseRating,DTPS,-1.32386,3.40936,10000
+warrior,protection,Offensive / Pre-BiS,StatDefenseRating,DTPS,-1.90548,3.02672,20000
+warrior,protection,Offensive / Pre-BiS,StatBlockRating,DTPS,-0.0021607,1.96488,20000
+warrior,protection,Offensive / Pre-BiS,StatBlockValue,DTPS,-0.329171,0.804366,20000
+warrior,protection,Offensive / Pre-BiS,StatDodgeRating,DTPS,-1.2902,2.37225,20000
+warrior,protection,Offensive / Pre-BiS,StatParryRating,DTPS,-0.985756,1.73204,20000
+warrior,protection,Offensive / Pre-BiS,StatArmor,DTPS,-0.0913329,0.120757,20000
+warrior,protection,Offensive / Pre-BiS,StatBonusArmor,DTPS,-0.0913329,0.120757,20000
+warrior,protection,Offensive / Pre-BiS,StatArmorNoMods,DTPS,-0.0868858,0.117989,20000
+warrior,protection,Offensive / Pre-BiS,StatHP5,DTPS,-5.56873e-06,0.478968,10000
+warrior,protection,Offensive / Pre-BiS,PseudoStatMainHandDps,DTPS,0,0,20000
+warrior,protection,Offensive / Pre-BiS,PseudoStatMainHandWeaponSkill,DTPS,0.0791215,10.5541,10000
+warrior,protection,Offensive / Pre-BiS,StatStrength,TMI,-0.000894786,0.137806,20000
+warrior,protection,Offensive / Pre-BiS,StatAgility,TMI,-0.0651809,1.30878,20000
+warrior,protection,Offensive / Pre-BiS,StatStamina,TMI,-0.234616,0.871033,20000
+warrior,protection,Offensive / Pre-BiS,StatAttackPower,TMI,0,0,20000
+warrior,protection,Offensive / Pre-BiS,StatHitRating,TMI,-0.000458861,0.500736,10000
+warrior,protection,Offensive / Pre-BiS,StatCritRating,TMI,0.00199534,0.137825,20000
+warrior,protection,Offensive / Pre-BiS,StatHasteRating,TMI,0.0068957,1.91621,20000
+warrior,protection,Offensive / Pre-BiS,StatArmorPenetration,TMI,0,0,20000
+warrior,protection,Offensive / Pre-BiS,StatExpertiseRating,TMI,-0.288915,2.03625,10000
+warrior,protection,Offensive / Pre-BiS,StatDefenseRating,TMI,-0.129982,1.65265,20000
+warrior,protection,Offensive / Pre-BiS,StatBlockRating,TMI,-0.00745497,1.49398,20000
+warrior,protection,Offensive / Pre-BiS,StatBlockValue,TMI,-0.0408488,0.516868,20000
+warrior,protection,Offensive / Pre-BiS,StatDodgeRating,TMI,-0.0656818,1.30951,20000
+warrior,protection,Offensive / Pre-BiS,StatParryRating,TMI,-0.0468011,0.932307,20000
+warrior,protection,Offensive / Pre-BiS,StatArmor,TMI,-0.0145201,0.0782912,20000
+warrior,protection,Offensive / Pre-BiS,StatBonusArmor,TMI,-0.0145201,0.0782912,20000
+warrior,protection,Offensive / Pre-BiS,StatArmorNoMods,TMI,-0.0140251,0.076852,20000
+warrior,protection,Offensive / Pre-BiS,StatHP5,TMI,0.00163599,0.29662,10000
+warrior,protection,Offensive / Pre-BiS,PseudoStatMainHandDps,TMI,0,0,20000
+warrior,protection,Offensive / Pre-BiS,PseudoStatMainHandWeaponSkill,TMI,0.0900435,6.68499,10000
+warrior,protection,Offensive / Pre-BiS,StatStrength,Death,0,0,20000
+warrior,protection,Offensive / Pre-BiS,StatAgility,Death,-1.5e-05,0,20000
+warrior,protection,Offensive / Pre-BiS,StatStamina,Death,5e-06,0,20000
+warrior,protection,Offensive / Pre-BiS,StatAttackPower,Death,0,0,20000
+warrior,protection,Offensive / Pre-BiS,StatHitRating,Death,0,0,10000
+warrior,protection,Offensive / Pre-BiS,StatCritRating,Death,0,0,20000
+warrior,protection,Offensive / Pre-BiS,StatHasteRating,Death,0,0,20000
+warrior,protection,Offensive / Pre-BiS,StatArmorPenetration,Death,0,0,20000
+warrior,protection,Offensive / Pre-BiS,StatExpertiseRating,Death,2e-05,0,10000
+warrior,protection,Offensive / Pre-BiS,StatDefenseRating,Death,-1.5e-05,0,20000
+warrior,protection,Offensive / Pre-BiS,StatBlockRating,Death,0,0,20000
+warrior,protection,Offensive / Pre-BiS,StatBlockValue,Death,0,0,20000
+warrior,protection,Offensive / Pre-BiS,StatDodgeRating,Death,-8.33333e-06,0,20000
+warrior,protection,Offensive / Pre-BiS,StatParryRating,Death,-1e-05,0,20000
+warrior,protection,Offensive / Pre-BiS,StatArmor,Death,5e-07,0,20000
+warrior,protection,Offensive / Pre-BiS,StatBonusArmor,Death,5e-07,0,20000
+warrior,protection,Offensive / Pre-BiS,StatArmorNoMods,Death,0,0,20000
+warrior,protection,Offensive / Pre-BiS,StatHP5,Death,0,0,10000
+warrior,protection,Offensive / Pre-BiS,PseudoStatMainHandDps,Death,0,0,20000
+warrior,protection,Offensive / Pre-BiS,PseudoStatMainHandWeaponSkill,Death,0,0,10000
+warrior,protection,Offensive / Pre-BiS,StatStrength,HPS,-0.000153673,0.0160293,20000
+warrior,protection,Offensive / Pre-BiS,StatAgility,HPS,-0.00263975,0.0992264,20000
+warrior,protection,Offensive / Pre-BiS,StatStamina,HPS,-0.0031771,0.0945993,20000
+warrior,protection,Offensive / Pre-BiS,StatAttackPower,HPS,0,0,20000
+warrior,protection,Offensive / Pre-BiS,StatHitRating,HPS,-0.000751599,0.0322552,10000
+warrior,protection,Offensive / Pre-BiS,StatCritRating,HPS,0.00720977,0.0511734,20000
+warrior,protection,Offensive / Pre-BiS,StatHasteRating,HPS,0.000677057,0.121617,20000
+warrior,protection,Offensive / Pre-BiS,StatArmorPenetration,HPS,0,0,20000
+warrior,protection,Offensive / Pre-BiS,StatExpertiseRating,HPS,-0.00366218,0.15174,10000
+warrior,protection,Offensive / Pre-BiS,StatDefenseRating,HPS,-0.00603327,0.117411,20000
+warrior,protection,Offensive / Pre-BiS,StatBlockRating,HPS,-0.00030117,0.059327,20000
+warrior,protection,Offensive / Pre-BiS,StatBlockValue,HPS,-0.00113077,0.0590337,20000
+warrior,protection,Offensive / Pre-BiS,StatDodgeRating,HPS,-0.00368526,0.0913215,20000
+warrior,protection,Offensive / Pre-BiS,StatParryRating,HPS,-0.00293154,0.0657685,20000
+warrior,protection,Offensive / Pre-BiS,StatArmor,HPS,-0.000293179,0.0084846,20000
+warrior,protection,Offensive / Pre-BiS,StatBonusArmor,HPS,-0.000293179,0.0084846,20000
+warrior,protection,Offensive / Pre-BiS,StatArmorNoMods,HPS,-0.000283055,0.00836673,20000
+warrior,protection,Offensive / Pre-BiS,StatHP5,HPS,-0.000259275,0.040609,10000
+warrior,protection,Offensive / Pre-BiS,PseudoStatMainHandDps,HPS,0,0,20000
+warrior,protection,Offensive / Pre-BiS,PseudoStatMainHandWeaponSkill,HPS,0.00168987,0.408015,10000
+warrior,protection,Balanced / Pre-BiS,StatStrength,DPS,0.411582,0.122312,20000
+warrior,protection,Balanced / Pre-BiS,StatAgility,DPS,0.214459,1.06413,20000
+warrior,protection,Balanced / Pre-BiS,StatStamina,DPS,-0.000383583,0.80626,20000
+warrior,protection,Balanced / Pre-BiS,StatAttackPower,DPS,0.181104,0.0109851,20000
+warrior,protection,Balanced / Pre-BiS,StatHitRating,DPS,0.0210177,0.467135,10000
+warrior,protection,Balanced / Pre-BiS,StatCritRating,DPS,0.328057,0.357736,20000
+warrior,protection,Balanced / Pre-BiS,StatHasteRating,DPS,0.221392,1.63885,20000
+warrior,protection,Balanced / Pre-BiS,StatArmorPenetration,DPS,0.0852704,0.00479002,20000
+warrior,protection,Balanced / Pre-BiS,StatExpertiseRating,DPS,1.42222,1.76001,10000
+warrior,protection,Balanced / Pre-BiS,StatDefenseRating,DPS,-0.0573964,1.23835,20000
+warrior,protection,Balanced / Pre-BiS,StatBlockRating,DPS,-0.00771237,0.522722,20000
+warrior,protection,Balanced / Pre-BiS,StatBlockValue,DPS,0.307645,0.574287,20000
+warrior,protection,Balanced / Pre-BiS,StatDodgeRating,DPS,-0.0546195,0.984073,20000
+warrior,protection,Balanced / Pre-BiS,StatParryRating,DPS,-0.00972902,0.648677,20000
+warrior,protection,Balanced / Pre-BiS,StatArmor,DPS,-8.57676e-05,0.0856586,20000
+warrior,protection,Balanced / Pre-BiS,StatBonusArmor,DPS,-8.57676e-05,0.0856586,20000
+warrior,protection,Balanced / Pre-BiS,StatArmorNoMods,DPS,-9.13337e-05,0.0837154,20000
+warrior,protection,Balanced / Pre-BiS,StatHP5,DPS,-0.00612635,0.358799,10000
+warrior,protection,Balanced / Pre-BiS,PseudoStatMainHandDps,DPS,1.44493,0.116729,20000
+warrior,protection,Balanced / Pre-BiS,PseudoStatMainHandWeaponSkill,DPS,1.13781,5.06474,10000
+warrior,protection,Balanced / Pre-BiS,StatStrength,TPS,1.30867,0.513658,20000
+warrior,protection,Balanced / Pre-BiS,StatAgility,TPS,0.534244,4.02885,20000
+warrior,protection,Balanced / Pre-BiS,StatStamina,TPS,-0.0398033,3.07058,20000
+warrior,protection,Balanced / Pre-BiS,StatAttackPower,TPS,0.584614,0.0376258,20000
+warrior,protection,Balanced / Pre-BiS,StatHitRating,TPS,0.0903218,1.74735,10000
+warrior,protection,Balanced / Pre-BiS,StatCritRating,TPS,0.904593,1.22528,20000
+warrior,protection,Balanced / Pre-BiS,StatHasteRating,TPS,0.666996,6.26502,20000
+warrior,protection,Balanced / Pre-BiS,StatArmorPenetration,TPS,0.23717,0.0138589,20000
+warrior,protection,Balanced / Pre-BiS,StatExpertiseRating,TPS,4.54012,6.58768,10000
+warrior,protection,Balanced / Pre-BiS,StatDefenseRating,TPS,-0.2498,4.75284,20000
+warrior,protection,Balanced / Pre-BiS,StatBlockRating,TPS,-0.0217629,2.00057,20000
+warrior,protection,Balanced / Pre-BiS,StatBlockValue,TPS,0.641014,2.19615,20000
+warrior,protection,Balanced / Pre-BiS,StatDodgeRating,TPS,-0.210259,3.7704,20000
+warrior,protection,Balanced / Pre-BiS,StatParryRating,TPS,-0.0672041,2.46417,20000
+warrior,protection,Balanced / Pre-BiS,StatArmor,TPS,-0.0041559,0.326167,20000
+warrior,protection,Balanced / Pre-BiS,StatBonusArmor,TPS,-0.0041559,0.326167,20000
+warrior,protection,Balanced / Pre-BiS,StatArmorNoMods,TPS,-0.00431418,0.319545,20000
+warrior,protection,Balanced / Pre-BiS,StatHP5,TPS,-0.0354958,1.35963,10000
+warrior,protection,Balanced / Pre-BiS,PseudoStatMainHandDps,TPS,3.12106,0.252135,20000
+warrior,protection,Balanced / Pre-BiS,PseudoStatMainHandWeaponSkill,TPS,3.1644,19.2598,10000
+warrior,protection,Balanced / Pre-BiS,StatStrength,DTPS,-0.0113359,0.205442,20000
+warrior,protection,Balanced / Pre-BiS,StatAgility,DTPS,-0.828316,1.8789,20000
+warrior,protection,Balanced / Pre-BiS,StatStamina,DTPS,0.0574261,1.31145,20000
+warrior,protection,Balanced / Pre-BiS,StatAttackPower,DTPS,0,0,20000
+warrior,protection,Balanced / Pre-BiS,StatHitRating,DTPS,-0.0111737,0.681567,10000
+warrior,protection,Balanced / Pre-BiS,StatCritRating,DTPS,-0.00475099,0.355979,20000
+warrior,protection,Balanced / Pre-BiS,StatHasteRating,DTPS,0.0953386,2.50773,20000
+warrior,protection,Balanced / Pre-BiS,StatArmorPenetration,DTPS,0,0,20000
+warrior,protection,Balanced / Pre-BiS,StatExpertiseRating,DTPS,-0.498395,2.64663,10000
+warrior,protection,Balanced / Pre-BiS,StatDefenseRating,DTPS,-1.51915,2.45596,20000
+warrior,protection,Balanced / Pre-BiS,StatBlockRating,DTPS,0.0082788,1.25097,20000
+warrior,protection,Balanced / Pre-BiS,StatBlockValue,DTPS,-0.23706,0.931575,20000
+warrior,protection,Balanced / Pre-BiS,StatDodgeRating,DTPS,-1.03925,1.89443,20000
+warrior,protection,Balanced / Pre-BiS,StatParryRating,DTPS,-0.792095,1.36569,20000
+warrior,protection,Balanced / Pre-BiS,StatArmor,DTPS,-0.0602206,0.14039,20000
+warrior,protection,Balanced / Pre-BiS,StatBonusArmor,DTPS,-0.0602206,0.14039,20000
+warrior,protection,Balanced / Pre-BiS,StatArmorNoMods,DTPS,-0.0568617,0.137624,20000
+warrior,protection,Balanced / Pre-BiS,StatHP5,DTPS,0.0102255,0.597681,10000
+warrior,protection,Balanced / Pre-BiS,PseudoStatMainHandDps,DTPS,0,0,20000
+warrior,protection,Balanced / Pre-BiS,PseudoStatMainHandWeaponSkill,DTPS,-0.0168149,7.71079,10000
+warrior,protection,Balanced / Pre-BiS,StatStrength,TMI,-0.00102228,0.06397,20000
+warrior,protection,Balanced / Pre-BiS,StatAgility,TMI,-0.0389795,0.557056,20000
+warrior,protection,Balanced / Pre-BiS,StatStamina,TMI,-0.0885202,0.438148,20000
+warrior,protection,Balanced / Pre-BiS,StatAttackPower,TMI,0,0,20000
+warrior,protection,Balanced / Pre-BiS,StatHitRating,TMI,-0.000926148,0.248617,10000
+warrior,protection,Balanced / Pre-BiS,StatCritRating,TMI,-0.00130134,0.119702,20000
+warrior,protection,Balanced / Pre-BiS,StatHasteRating,TMI,0.0160201,0.837784,20000
+warrior,protection,Balanced / Pre-BiS,StatArmorPenetration,TMI,0,0,20000
+warrior,protection,Balanced / Pre-BiS,StatExpertiseRating,TMI,-0.0478123,0.864205,10000
+warrior,protection,Balanced / Pre-BiS,StatDefenseRating,TMI,-0.0526566,0.693078,20000
+warrior,protection,Balanced / Pre-BiS,StatBlockRating,TMI,-0.00549077,0.631634,20000
+warrior,protection,Balanced / Pre-BiS,StatBlockValue,TMI,-0.0230148,0.316691,20000
+warrior,protection,Balanced / Pre-BiS,StatDodgeRating,TMI,-0.0288213,0.539664,20000
+warrior,protection,Balanced / Pre-BiS,StatParryRating,TMI,-0.0214593,0.371506,20000
+warrior,protection,Balanced / Pre-BiS,StatArmor,TMI,-0.00682291,0.047343,20000
+warrior,protection,Balanced / Pre-BiS,StatBonusArmor,TMI,-0.00682291,0.047343,20000
+warrior,protection,Balanced / Pre-BiS,StatArmorNoMods,TMI,-0.00661095,0.0462681,20000
+warrior,protection,Balanced / Pre-BiS,StatHP5,TMI,-0.00541903,0.19246,10000
+warrior,protection,Balanced / Pre-BiS,PseudoStatMainHandDps,TMI,0,0,20000
+warrior,protection,Balanced / Pre-BiS,PseudoStatMainHandWeaponSkill,TMI,0.00496129,2.58903,10000
+warrior,protection,Balanced / Pre-BiS,StatStrength,Death,-9.5e-05,0,20000
+warrior,protection,Balanced / Pre-BiS,StatAgility,Death,-0.00362,0,20000
+warrior,protection,Balanced / Pre-BiS,StatStamina,Death,-0.00295,0,20000
+warrior,protection,Balanced / Pre-BiS,StatAttackPower,Death,0,0,20000
+warrior,protection,Balanced / Pre-BiS,StatHitRating,Death,-7e-05,0,10000
+warrior,protection,Balanced / Pre-BiS,StatCritRating,Death,-7.5e-05,0,20000
+warrior,protection,Balanced / Pre-BiS,StatHasteRating,Death,0.000685,0,20000
+warrior,protection,Balanced / Pre-BiS,StatArmorPenetration,Death,0,0,20000
+warrior,protection,Balanced / Pre-BiS,StatExpertiseRating,Death,-0.00266,0,10000
+warrior,protection,Balanced / Pre-BiS,StatDefenseRating,Death,-0.00548,0,20000
+warrior,protection,Balanced / Pre-BiS,StatBlockRating,Death,0.00029,0,20000
+warrior,protection,Balanced / Pre-BiS,StatBlockValue,Death,-0.00156,0,20000
+warrior,protection,Balanced / Pre-BiS,StatDodgeRating,Death,-0.00345,0,20000
+warrior,protection,Balanced / Pre-BiS,StatParryRating,Death,-0.00261,0,20000
+warrior,protection,Balanced / Pre-BiS,StatArmor,Death,-0.0003765,0,20000
+warrior,protection,Balanced / Pre-BiS,StatBonusArmor,Death,-0.0003765,0,20000
+warrior,protection,Balanced / Pre-BiS,StatArmorNoMods,Death,-0.0003635,0,20000
+warrior,protection,Balanced / Pre-BiS,StatHP5,Death,-0.00076,0,10000
+warrior,protection,Balanced / Pre-BiS,PseudoStatMainHandDps,Death,0,0,20000
+warrior,protection,Balanced / Pre-BiS,PseudoStatMainHandWeaponSkill,Death,-0.0011,0,10000
+warrior,protection,Balanced / Pre-BiS,StatStrength,HPS,-0.00143171,0.0514195,20000
+warrior,protection,Balanced / Pre-BiS,StatAgility,HPS,-0.0347753,0.325015,20000
+warrior,protection,Balanced / Pre-BiS,StatStamina,HPS,-0.0307937,0.286324,20000
+warrior,protection,Balanced / Pre-BiS,StatAttackPower,HPS,0,0,20000
+warrior,protection,Balanced / Pre-BiS,StatHitRating,HPS,-0.00165085,0.128801,10000
+warrior,protection,Balanced / Pre-BiS,StatCritRating,HPS,0.00435118,0.0741582,20000
+warrior,protection,Balanced / Pre-BiS,StatHasteRating,HPS,0.00398668,0.457567,20000
+warrior,protection,Balanced / Pre-BiS,StatArmorPenetration,HPS,0,0,20000
+warrior,protection,Balanced / Pre-BiS,StatExpertiseRating,HPS,-0.024147,0.479469,10000
+warrior,protection,Balanced / Pre-BiS,StatDefenseRating,HPS,-0.0535086,0.39295,20000
+warrior,protection,Balanced / Pre-BiS,StatBlockRating,HPS,0.000677146,0.241697,20000
+warrior,protection,Balanced / Pre-BiS,StatBlockValue,HPS,-0.0155212,0.209853,20000
+warrior,protection,Balanced / Pre-BiS,StatDodgeRating,HPS,-0.0347389,0.307994,20000
+warrior,protection,Balanced / Pre-BiS,StatParryRating,HPS,-0.0250364,0.216676,20000
+warrior,protection,Balanced / Pre-BiS,StatArmor,HPS,-0.00396563,0.0307326,20000
+warrior,protection,Balanced / Pre-BiS,StatBonusArmor,HPS,-0.00396563,0.0307326,20000
+warrior,protection,Balanced / Pre-BiS,StatArmorNoMods,HPS,-0.00385669,0.0303877,20000
+warrior,protection,Balanced / Pre-BiS,StatHP5,HPS,-0.00681327,0.135725,10000
+warrior,protection,Balanced / Pre-BiS,PseudoStatMainHandDps,HPS,0,0,20000
+warrior,protection,Balanced / Pre-BiS,PseudoStatMainHandWeaponSkill,HPS,-0.0177647,1.42896,10000

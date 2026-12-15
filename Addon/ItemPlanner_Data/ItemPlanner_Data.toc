@@ -1,0 +1,34 @@
+## Interface: 16001
+## Title: ItemPlanner Data
+## Notes: Item database for ItemPlanner. Generated for game build 1.60.1.71346; do not edit.
+## Author: Theo
+## Group: ItemPlanner
+## LoadOnDemand: 1
+## X-License: GPL-3.0-only
+## X-Build: 1.60.1.71346
+
+Data\Meta.lua
+Data\Suffixes.lua
+Data\Sources.lua
+Data\Enchants.lua
+Data\Items_head.lua
+Data\Items_neck.lua
+Data\Items_shoulder.lua
+Data\Items_shirt.lua
+Data\Items_chest.lua
+Data\Items_waist.lua
+Data\Items_legs.lua
+Data\Items_feet.lua
+Data\Items_wrist.lua
+Data\Items_hands.lua
+Data\Items_finger.lua
+Data\Items_trinket.lua
+Data\Items_onehand.lua
+Data\Items_shield.lua
+Data\Items_ranged.lua
+Data\Items_back.lua
+Data\Items_twohand.lua
+Data\Items_mainhand.lua
+Data\Items_offhand.lua
+Data\Items_holdable.lua
+Data\Items_relic.lua

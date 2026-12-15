@@ -1,0 +1,265 @@
+# The recipe for ItemPlanner's built-in presets: which simulator builds feed each preset, and the
+# numbers the simulator has none for. build.py reads this file; README.md explains it.
+#
+# For each preset:
+#   sim      the simulator's spec page, as collect.py names it; leave out for a preset set by hand
+#   role     "damage" or "tank"
+#   anchor   the stat that is 1; every other number is set against it
+#   builds   the page's builds to use; skip the ones to leave out. Every build must be in one of the two.
+#   use      the shared blocks below to add
+#   note     a line or two on what is special about the preset; it becomes a comment in the addon
+#   [preset.x.hand]   numbers set by hand
+#   [preset.x.copy]   numbers taken from another stat: hit_melee = "hit", or { from = "sta", times = 0.1 }
+#   [preset.x.holds]  what a build has in its hands, if its gear does not tell: pair, twohand, single, none
+#   mainhand          where the main hand's damage per second goes, if not to the kind of weapon held
+
+# How a tank's three measures are added. Each is the share one point of a stat adds or takes off:
+# threat, damage taken, and the worst burst of damage (after scaling: see build.py).
+# The burst is about staying alive and counts in full. Damage taken is about the healers' mana, and
+# threat about how hard the others can hit: each counts half.
+[tank]
+threat = 0.5
+damage_taken = 0.5
+burst = 1
+
+# ---------------------------------------------------------------------------------------------
+# Shared blocks
+
+# Staying alive, for everyone who is not a tank. The simulator cannot weigh it: its damage dealers
+# never die. Stamina counts a quarter of the main stat, enough to choose between two items that are
+# otherwise alike and too little to outweigh one that does more damage. Health follows at 10 to a
+# point of Stamina. Armor only works against physical hits, about a third of what a damage dealer
+# takes: 100 armor count as 2 Stamina.
+[shared.survival.hand]
+sta = 0.25
+health = 0.025
+armor = 0.005
+armor_bonus = 0.005
+
+# No item in the game has crit or hit for one kind of attack only, but the addon can hold such
+# stats. They count as plain crit and hit do for the preset's kind of attack.
+[shared.melee.copy]
+crit_melee = "crit"
+hit_melee = "hit"
+
+[shared.ranged.copy]
+crit_ranged = "crit"
+hit_ranged = "hit"
+
+[shared.caster.copy]
+crit_spell = "crit"
+hit_spell = "hit"
+
+# ---------------------------------------------------------------------------------------------
+# Druid
+
+[preset.druid_balance]
+sim = "druid/balance"
+role = "damage"
+anchor = "spelldmg"
+builds = ["Default"]
+use = ["survival", "caster"]
+note = "Wrath and Starfire: Arcane and Nature damage each count for the part of the casting they are in."
+
+[preset.druid_cat]
+sim = "druid/feralcat"
+role = "damage"
+anchor = "str"
+builds = ["Default"]
+use = ["survival", "melee"]
+mainhand = ["dps_melee"]
+note = "A weapon's damage counts in cat form, whatever the kind of weapon."
+[preset.druid_cat.copy]
+feral_ap = "ap"
+
+[preset.druid_bear]
+sim = "druid/feralbear"
+role = "tank"
+anchor = "sta"
+builds = ["Default"]
+use = ["melee"]
+mainhand = ["dps_melee"]
+note = "A bear cannot parry or block. Bear form multiplies the armor on gear, and a weapon's damage counts in the form."
+[preset.druid_bear.copy]
+feral_ap = "ap"
+health = { from = "sta", times = 0.1 }
+
+# The simulator has no healing simulation, so the four healer presets are set by hand, from the
+# game's rules: Intellect and healing at 1; what differs is Spirit and crit.
+[preset.druid_resto]
+use = ["survival", "caster"]
+note = "Set by hand. Healing over time cannot crit, so crit counts least here; Spirit keeps some mana coming in while casting."
+[preset.druid_resto.hand]
+int = 1
+spi = 0.7
+heal = 1
+mp5 = 2
+crit = 0.3
+haste = 0.4
+mana = 0.05
+
+# ---------------------------------------------------------------------------------------------
+# Hunter
+
+# The two builds left out fight in melee for much of their damage, and a melee weapon is worth more
+# to them than the bow. The preset is for a hunter at range.
+[preset.hunter]
+sim = "hunter/dps"
+role = "damage"
+anchor = "agi"
+builds = ["MM", "BM", "SV"]
+skip = ["SV Weave", "SV Melee"]
+use = ["survival", "ranged"]
+note = "A hunter at range: Marksmanship, Beast Mastery and Survival. Attack power on an item counts at range too."
+
+# ---------------------------------------------------------------------------------------------
+# Mage
+
+[preset.mage]
+sim = "mage/dps"
+role = "damage"
+anchor = "spelldmg"
+builds = ["Arcane / Arcane", "Arcane / Arcane Fire", "FFB / FFB", "Fire / Fire", "Frost / Frost Incin", "Frost / Frost Med"]
+use = ["survival", "caster"]
+note = "Arcane, Fire and Frost builds together. Damage of one school counts as it does for the build that uses that school most."
+
+# ---------------------------------------------------------------------------------------------
+# Paladin
+
+[preset.paladin_holy]
+use = ["survival", "caster"]
+note = "Set by hand. A crit heal gives its mana back (Illumination), so crit is worth nearly as much as Intellect; a paladin's Spirit does little."
+[preset.paladin_holy.hand]
+int = 1
+spi = 0.2
+heal = 1
+mp5 = 2
+crit = 0.8
+haste = 0.5
+mana = 0.05
+
+[preset.paladin_prot]
+sim = "paladin/protection"
+role = "tank"
+anchor = "sta"
+builds = ["Balanced / BiS", "Offensive / BiS"]
+use = ["melee"]
+note = "A one-hander and a shield. A paladin holds threat with Holy damage, which spell damage adds to."
+[preset.paladin_prot.copy]
+health = { from = "sta", times = 0.1 }
+
+[preset.paladin_ret]
+sim = "paladin/retribution"
+role = "damage"
+anchor = "str"
+builds = ["Unsealed Wrath", "Holy Shock"]
+use = ["survival", "melee"]
+note = "A two-hander. Spell damage adds to seals and judgements. Weapon speed is set by hand: a slow weapon hits harder with each seal."
+[preset.paladin_ret.hand]
+speed_twohand = 8
+
+# ---------------------------------------------------------------------------------------------
+# Priest
+
+[preset.priest_dps]
+sim = "priest/dps"
+role = "damage"
+anchor = "spelldmg"
+builds = ["Shadow"]
+use = ["survival", "caster"]
+note = "Shadow. Mana lasts the simulated fight, so Spirit and mana every 5 seconds count for nothing."
+
+[preset.priest_healer]
+use = ["survival", "caster"]
+note = "Set by hand. Spirit keeps mana coming in while casting (Meditation) and adds to healing (Spiritual Guidance)."
+[preset.priest_healer.hand]
+int = 1
+spi = 0.9
+heal = 1
+mp5 = 2
+crit = 0.4
+haste = 0.5
+mana = 0.05
+
+# ---------------------------------------------------------------------------------------------
+# Rogue
+
+[preset.rogue]
+sim = "rogue/dps"
+role = "damage"
+anchor = "agi"
+builds = ["Asn Muti", "Combat Venom", "Combat SS", "Combat BS", "Subtlety Death Mark", "Hemo Seal Fate"]
+use = ["survival", "melee"]
+note = "Dagger and sword builds together. Weapon speed is set by hand: most attacks use the main hand's weapon, and a slow one hits harder."
+[preset.rogue.hand]
+speed_mainhand = 4
+speed_onehand = 4
+
+# ---------------------------------------------------------------------------------------------
+# Shaman
+
+[preset.shaman_ele]
+sim = "shaman/elemental"
+role = "damage"
+anchor = "spelldmg"
+builds = ["Default"]
+use = ["survival", "caster"]
+note = "Lightning is Nature damage; the shocks and totems use Fire a little."
+
+[preset.shaman_enh]
+sim = "shaman/enhancement"
+role = "damage"
+anchor = "str"
+builds = ["Default"]
+use = ["survival", "melee"]
+note = "A two-hander. Spell damage adds to shocks and weapon enchants, and Intellect keeps them going. Weapon speed is set by hand: Windfury and Stormstrike hit hardest with a slow weapon."
+[preset.shaman_enh.hand]
+speed_twohand = 8
+
+[preset.shaman_resto]
+use = ["survival", "caster"]
+note = "Set by hand. A shaman's Spirit gives little mana while casting, so mana every 5 seconds and Intellect carry it."
+[preset.shaman_resto.hand]
+int = 1
+spi = 0.3
+heal = 1
+mp5 = 2
+crit = 0.5
+haste = 0.5
+mana = 0.05
+
+# ---------------------------------------------------------------------------------------------
+# Warlock
+
+[preset.warlock]
+sim = "warlock/dps"
+role = "damage"
+anchor = "spelldmg"
+builds = ["Demo (Fire Brand)", "Demo (Shadow Brand)", "Destro", "SM/Ruin", "Aff (Wrack)"]
+use = ["survival", "caster"]
+note = "Shadow and Fire builds together. Damage of one school counts as it does for the build that uses that school most."
+
+# ---------------------------------------------------------------------------------------------
+# Warrior
+
+[preset.warrior_dps]
+sim = "warrior/dps"
+role = "damage"
+anchor = "str"
+builds = ["Fury / Pre-BiS", "Fury 2H / Pre-BiS", "Arms / Pre-BiS"]
+use = ["survival", "melee"]
+note = "Fury with a pair of weapons, Fury and Arms with a two-hander. Weapon speed is set by hand: a slow weapon hits harder with instant attacks."
+[preset.warrior_dps.hand]
+speed_twohand = 8
+speed_mainhand = 4
+speed_onehand = 4
+
+[preset.warrior_prot]
+sim = "warrior/protection"
+role = "tank"
+anchor = "sta"
+builds = ["Offensive / Pre-BiS", "Balanced / Pre-BiS"]
+use = ["melee"]
+note = "A one-hander and a shield. Shield Block is up for most of a fight, so block rating adds nothing; block value takes damage off every blocked hit and adds to Shield Slam."
+[preset.warrior_prot.copy]
+health = { from = "sta", times = 0.1 }
