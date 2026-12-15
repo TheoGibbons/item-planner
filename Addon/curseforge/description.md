@@ -38,7 +38,7 @@ The README in the `ItemPlanner` folder explains every window and command.
 
 ## Credits and licence
 
-ItemPlanner is free software under the GNU General Public License, version 3.
+ItemPlanner is free software under the GNU General Public License, version 3. The source code is [on GitHub](https://github.com/TheoGibbons/item-planner), and problems can be reported [there](https://github.com/TheoGibbons/item-planner/issues).
 
 - Item sources: QuestieDB, by the [Questie](https://github.com/Questie/Questie) team; the [CMaNGOS Classic-DB](https://github.com/cmangos/classic-db); and [pfQuest](https://github.com/shagu/pfQuest), by Eric Mauser.
 - Talent trees, and the simulator behind the damage and tank presets: [WoWSims Forever](https://github.com/wowsims/forever).
