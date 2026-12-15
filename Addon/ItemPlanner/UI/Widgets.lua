@@ -5,7 +5,7 @@ local addonName, ns = ...
 local UI = {}
 ns.UI = UI
 
--- A picture shipped in the addon's Media folder (drawn by Addon/tools/make_icons.py).
+-- A picture shipped in the addon's Media folder (drawn by the scripts in Addon/tools).
 function UI.Media(name)
     return ("Interface\\AddOns\\%s\\Media\\%s.tga"):format(addonName, name)
 end

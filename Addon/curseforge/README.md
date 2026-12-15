@@ -5,7 +5,7 @@
 | Name | ItemPlanner |
 | Summary | `summary.txt` |
 | Description | `description.md`, with the editor set to Markdown |
-| Logo | A 400 x 400 PNG. Original artwork: no Blizzard icon, no plain colour |
+| Logo | `logo.png`, 400 x 400. Original artwork, as CurseForge asks; `logo.svg` is its drawing, and `Addon/tools/make_logo.py` makes the icon in the game from it |
 | Licence | GNU General Public License, version 3 |
 | File | `dist\ItemPlanner-<version>.zip`, made by `Addon\package.ps1` |
 | Game version | WoW Forever 1.60.1 |

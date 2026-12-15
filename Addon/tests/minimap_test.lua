@@ -52,7 +52,7 @@ if mode == "library" then
     check("library: the button is LibDBIcon's, and none is made here", { B.fromLibrary, button == _G.LibDBIcon10_ItemPlanner, _G.ItemPlannerMinimapButton },
         { true, true, nil })
     local object = objects.ItemPlanner
-    check("library: a launcher with the addon's icon", { object.type, object.text, object.icon }, { "launcher", "ItemPlanner", "Interface\\Icons\\INV_Misc_Note_01" })
+    check("library: a launcher with the addon's icon", { object.type, object.text, object.icon }, { "launcher", "ItemPlanner", "Interface\\AddOns\\ItemPlanner\\Media\\Logo.tga" })
     check("library: it keeps its place and its hiding in the addon's settings, in the library's words", { button.db == ns.db.minimap, ns.db.minimap },
         { true, { minimapPos = 90, hide = true } })
     check("library: hidden as it was saved", { button:IsShown(), B.IsShown() }, { false, false })

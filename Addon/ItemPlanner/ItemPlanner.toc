@@ -6,7 +6,7 @@
 ## Category: Equipment
 ## X-License: GPL-3.0-only
 ## SavedVariables: ItemPlannerDB
-## IconTexture: Interface\Icons\INV_Misc_Note_01
+## IconTexture: Interface\AddOns\ItemPlanner\Media\Logo.tga
 ## AddonCompartmentFunc: ItemPlanner_OnAddonCompartmentClick
 
 Core\Init.lua

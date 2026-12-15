@@ -18,7 +18,7 @@ local Button = {}
 UI.MinimapButton = Button
 
 local NAME = "ItemPlanner" -- LibDBIcon calls its button LibDBIcon10_ItemPlanner
-local ICON = "Interface\\Icons\\INV_Misc_Note_01"
+local ICON = UI.Media("Logo")
 local DEFAULT_ANGLE = 200 -- degrees, measured from the right, anticlockwise
 
 local button -- the button on the minimap, whichever made it

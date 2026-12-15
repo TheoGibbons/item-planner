@@ -14,6 +14,7 @@ The first release on CurseForge. Made for WoW Forever, game build 1.60.1.71346.
 - A **sort button**: slots from head to feet, or biggest upgrade first.
 - A slot's full list can show the items of every level, not only those you can use now.
 - The minimap button's right-click menu opens the gear list and its talents. When another addon has loaded LibDBIcon, the button works with addons that gather minimap buttons.
+- The addon has its own icon, on the minimap button and in the AddOns list.
 
 ### Changed
 
