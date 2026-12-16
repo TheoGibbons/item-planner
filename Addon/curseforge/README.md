@@ -24,7 +24,7 @@ If the two folders in `Interface\AddOns` are links to this repo, move them away 
 
 ## Screenshots
 
-For the project's gallery (Media), in this order. Taken in the game on 2026-12-16 with `/console screenshotQuality 10`, cropped to the addon's windows. The talents window's title shows the name of the list, which is named after the author's character; the author is happy for it to show.
+For the project's gallery (Media), in this order. Taken in the game on 2026-12-16 with `/console screenshotQuality 10`, cropped to the addon's windows. CurseForge takes images up to 2 MB, so shots 1, 5 and 6 are scaled to 65%, all by the same amount so their text is the same size. The talents window's title shows the name of the list, which is named after the author's character; the author is happy for it to show.
 
 | File | Title | Description |
 |---|---|---|
