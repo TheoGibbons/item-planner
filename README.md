@@ -2,9 +2,11 @@
 
 A WoW Forever addon that finds the best gear for a class, a level and a faction under stat weights the player sets, and plans gear lists.
 
+![The best items per slot for a level 39 mage, beside a gear list](Addon/curseforge/screenshots/1-results-and-gear-list.png)
+
 ## Download
 
-- [CurseForge](https://www.curseforge.com/wow/addons/itemplanner) — install and update it with the CurseForge app, once CurseForge approves the project
+- [CurseForge](https://www.curseforge.com/wow/addons/itemplanner) — install and update it with the CurseForge app
 - [Latest release](https://github.com/TheoGibbons/item-planner/releases/latest) — the addon zip; unzip it into `World of Warcraft\_forever_\Interface\AddOns`
 - [How to use it](Addon/ItemPlanner/README.md) — installing it, and what it does for players
 

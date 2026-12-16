@@ -22,9 +22,21 @@ If the two folders in `Interface\AddOns` are links to this repo, move them away 
 - [ ] Make a gear list, put an item on it, reload, and see that it is still there.
 - [ ] Close the game, delete the unzipped folders, and put the links and the saved file back.
 
-## Screenshots worth having
+## Screenshots
 
-The main window at a level in the middle of the game; the gear list window beside it; the talents window; the stat weights window; an item tooltip with its power.
+For the project's gallery (Media), in this order. Taken in the game on 2026-12-16 with `/console screenshotQuality 10`, cropped to the addon's windows, so no character, player or guild names show.
+
+| File | Title | Description |
+|---|---|---|
+| `screenshots/1-results-and-gear-list.png` | Best gear for every slot | The best three items per slot for a level 39 mage, each with its power, the change from your pick and where it comes from, beside a gear list made with Fill with best. |
+| `screenshots/2-character-view.png` | Character view | Your slots laid out like the character screen, each with its best item. Click a slot to list every item for it. |
+| `screenshots/3-tooltip.png` | Power in tooltips | Items in your bags, at vendors, in loot and in chat links show their power against what you are wearing. |
+| `screenshots/5-stat-weights.png` | Stat weights | Built-in presets for every class and spec. Change any number, save your own, or import and export Pawn scales. |
+| `screenshots/6-every-level.png` | Every level, and two-hander or a pair | The slot window with every level ticked, and the main window weighing the best two-hander against the best pair. |
+
+Still wanted: the talents window. The 2026-12-16 shot has a list named after the character in its title.
+
+To take more: `/console screenshotQuality 10`, then Print Screen; the files land in `_forever_\Screenshots`. Use a built-in preset and a list with a plain name, and keep the windows clear of other frames.
 
 ## The rules
 
