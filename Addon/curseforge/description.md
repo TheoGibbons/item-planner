@@ -2,8 +2,6 @@
 
 Type `/ip`, or click the minimap button, to open it.
 
-![The best items per slot for a level 39 mage, beside a gear list](https://media.forgecdn.net/attachments/2418/181/1-results-and-gear-list-png.png)
-
 ## Find your next upgrade
 
 - **The best items for every slot** at the level you choose, each with its power and how much better it is than what you are wearing.
@@ -13,8 +11,6 @@ Type `/ip`, or click the minimap button, to open it.
 - **Biggest upgrade first** puts the slot with the most to gain at the top.
 - **Power in tooltips:** gear in your bags, at vendors, in loot and in chat links shows its power against what you are wearing.
 
-![A linked staff's tooltip with its ItemPlanner power](https://media.forgecdn.net/attachments/2418/183/3-tooltip-png.png)
-
 ## Your stat weights
 
 - Built-in presets for every class, with separate ones for the ways a class is played.
@@ -23,16 +19,12 @@ Type `/ip`, or click the minimap button, to open it.
 
 The built-in presets describe a level 60 character in pre-raid gear fighting a raid boss. Treat them as a start, and change what you disagree with.
 
-![The stat weights window with the warrior DPS preset, beside the best level 60 items](https://media.forgecdn.net/attachments/2418/185/5-stat-weights-png.png)
-
 ## Plan gear lists
 
 - Put items in each slot by right-clicking or dragging, with alternatives, or let **Fill with best** do it.
 - Choose enchants, and see the total power and stats.
 - Plan talents in the order you will take them, and see the build at any level. Links from Wowhead's talent calculator can be imported.
 - Share a list as text. It holds nothing about your character or account.
-
-![A talent plan for a paladin at level 39](https://media.forgecdn.net/attachments/2418/184/4-talents-png.png)
 
 ## Good to know
 
