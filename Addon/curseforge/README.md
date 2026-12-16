@@ -24,11 +24,12 @@ If the two folders in `Interface\AddOns` are links to this repo, move them away 
 
 ## Screenshots
 
-For the project's gallery (Media), in this order. Taken in the game on 2026-12-16 with `/console screenshotQuality 10`, cropped to the addon's windows. CurseForge takes images up to 2 MB, so shots 1, 5 and 6 are scaled to 65%, all by the same amount so their text is the same size. The talents window's title shows the name of the list, which is named after the author's character; the author is happy for it to show.
+For the project's gallery (Media), in this order, with shot 0 as the primary image. CurseForge shows the gallery above the description, so the description has no images. Taken in the game on 2026-12-16 with `/console screenshotQuality 10`, cropped to the addon's windows. CurseForge takes images up to 2 MB, so shots 1, 5 and 6 are scaled to 65%, all by the same amount so their text is the same size. The talents window's title shows the name of the list, which is named after the author's character; the author is happy for it to show.
 
 | File | Title | Description |
 |---|---|---|
-| `screenshots/1-results-and-gear-list.png` | Best gear for every slot | The best three items per slot for a level 39 mage, each with its power, the change from your pick and where it comes from, beside a gear list made with Fill with best. |
+| `screenshots/0-main-window.png` | Best gear for every slot | The best three items per slot for a level 39 mage, each with its power, the change from your pick and where it comes from. The primary image. |
+| `screenshots/1-results-and-gear-list.png` | Plan a gear list | The results beside a gear list made with Fill with best, with its total power and stats. |
 | `screenshots/2-character-view.png` | Character view | Your slots laid out like the character screen, each with its best item. Click a slot to list every item for it. |
 | `screenshots/3-tooltip.png` | Power in tooltips | Items in your bags, at vendors, in loot and in chat links show their power against what you are wearing. |
 | `screenshots/4-talents.png` | Talent plans | Plan talents in the order you will take them and see the build at any level. Links from Wowhead's talent calculator can be imported. |
