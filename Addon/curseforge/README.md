@@ -35,6 +35,8 @@ For the project's gallery (Media), in this order. Taken in the game on 2026-12-1
 | `screenshots/5-stat-weights.png` | Stat weights | Built-in presets for every class and spec. Change any number, save your own, or import and export Pawn scales. |
 | `screenshots/6-every-level.png` | Every level, and two-hander or a pair | The slot window with every level ticked, and the main window weighing the best two-hander against the best pair. |
 
+`description.md` shows shots 1, 3, 5 and 4 from the gallery's own addresses on `media.forgecdn.net`. A shot replaced in the gallery gets a new address: put it in `description.md` too.
+
 To take more: `/console screenshotQuality 10`, then Print Screen; the files land in `_forever_\Screenshots`. Use a built-in preset and a list with a plain name, and keep the windows clear of other frames.
 
 ## The rules
