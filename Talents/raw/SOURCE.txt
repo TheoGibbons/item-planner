@@ -1,3 +1,3 @@
 https://github.com/wowsims/forever
-commit 72db81e866a6b309fe67fdd910b01fd91b480102
-date 2026-12-13T22:48:51Z
+commit 928ed7389919b295a2b38ba6e3596e9e9bbbc466
+date 2026-12-17T23:50:15Z

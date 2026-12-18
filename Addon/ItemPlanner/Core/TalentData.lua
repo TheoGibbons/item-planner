@@ -1,5 +1,5 @@
 -- The talent trees of every class. Written by Talents/build.py from the WoWSims Forever simulator's trees
--- (https://github.com/wowsims/forever, MIT licence), commit 72db81e of 2026-12-13. Do not edit by hand:
+-- (https://github.com/wowsims/forever, MIT licence), commit 928ed73 of 2026-12-17. Do not edit by hand:
 -- run the script again (Talents/README.md).
 --
 -- A talent: name, row, column, ranks, its spell, the game's talent definition and, when it needs another
@@ -529,7 +529,7 @@ ns.TalentData = {
         { name = "Protection", talents = {
             { "Improved Bloodrage", 1, 1, 2, 12301, 135505 },
             { "Shield Specialization", 1, 2, 5, 12298, 135507 },
-            { "Iron Will", 1, 3, 5, 12962, 145864 },
+            { "Iron Will", 1, 3, 3, 12962, 145864 },
             { "Anticipation", 2, 1, 5, 12297, 135506 },
             { "Improved Revenge", 2, 3, 3, 12797, 135500 },
             { "Improved Thunder Clap", 2, 4, 3, 12287, 135503 },
