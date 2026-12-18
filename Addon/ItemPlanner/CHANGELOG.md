@@ -1,5 +1,22 @@
 # Changes
 
+## 0.3.1 (2026-12-17)
+
+The item database rebuilt for game build 1.60.1.71427.
+
+### New
+
+- **449 more items**, nearly all level 60 epics the game now offers, among them Thaloruun, Crown of the Wild King and the three staves of the World Tree. Questie does not know where most of them come from yet: 282 say "Source unknown", and 152 name the creature that drops them by its number only. A later database will fill these in.
+- Two more stats can be weighted: attack power against giants (Strataspike) and maces skill (Beastbreaker).
+
+### Changed
+
+- Items the game's hotfixes changed have their new item levels and stats: the Premier PvP gear, Quel'Serrar, the Spiritcaller set, Wildstalker's Spaulders and the Warden's Signets.
+- Warrior talents: Iron Will has 3 ranks, not 5. A plan with more than 3 points in it loses the extra points, and any later pick that needed them in the rows above; the talents window says how many when it opens the plan.
+- Many more items say "*effect not scored" for an effect the power cannot count, now that their effect text has been read.
+- The Deflection enchants count 5 defense, as the game now gives. Lesser Arcanum of Constitution counts the 150 health the game gives, though its text says 100.
+- Sources from Questie 1.1.15: the Magram Clan centaur quests' rewards are for both factions, and some drop lists changed.
+
 ## 0.3.0 (2026-12-15)
 
 The first release on CurseForge. Made for WoW Forever, game build 1.60.1.71346.
