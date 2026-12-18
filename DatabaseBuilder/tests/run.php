@@ -65,7 +65,8 @@ $g = GameData::load("$root/Source", $build);
 $s = new Suffixes($g);
 $inv = static fn (int $id): int => $g->items[$id]['invType'];
 
-$check('gear count', count($g->gearIds()), 19069);
+// 19069 on build 71346; 71427 added three staves of the World Tree.
+$check('gear count', count($g->gearIds()), 19072);
 
 // Budgets behind the in-game fixtures.
 $check('budget ilvl 23 Good_2', $g->budgets[23]['Good'][2], 4);

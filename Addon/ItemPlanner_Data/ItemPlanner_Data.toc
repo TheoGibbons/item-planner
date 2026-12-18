@@ -1,11 +1,11 @@
 ## Interface: 16001
 ## Title: ItemPlanner Data
-## Notes: Item database for ItemPlanner. Generated for game build 1.60.1.71346; do not edit.
+## Notes: Item database for ItemPlanner. Generated for game build 1.60.1.71427; do not edit.
 ## Author: Theo
 ## Group: ItemPlanner
 ## LoadOnDemand: 1
 ## X-License: GPL-3.0-only
-## X-Build: 1.60.1.71346
+## X-Build: 1.60.1.71427
 
 Data\Meta.lua
 Data\Suffixes.lua

@@ -362,7 +362,8 @@ check("enchants: a shield enchant by inventory type", Enchants.SourceText(Enchan
     "Enchanting: Enchant Shield - Excellent Stamina")
 check("enchants: text, and one the database lacks", { Enchants.Text(data, 1885), Enchants.Text(data, 4) }, { "Strength +9", "Enchant 4" })
 check("enchants: Crusader does something the power does not count", { Enchants.HasExtra(data, 1900), Enchants.HasExtra(data, 1885) }, { true, false })
-check("enchants: two whose text and spell disagree", { Enchants.TextDiffers(data, 925), Enchants.TextDiffers(data, 1885) }, { true, false })
+-- 2618's text says Agility +15 and its spell gives 9. 925's said Defense +5 and gave 2 until build 71427 made it 5.
+check("enchants: one whose text and spell disagree", { Enchants.TextDiffers(data, 2618), Enchants.TextDiffers(data, 925), Enchants.TextDiffers(data, 1885) }, { true, false, false })
 
 -- Enchants from items: Arcanums for the head and legs, Zul'Gurub's (one class's each, at level 60), armour kits
 -- (gear of an item level).
