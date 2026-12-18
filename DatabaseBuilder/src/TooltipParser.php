@@ -27,7 +27,7 @@ final class TooltipParser
     /** "Equip: Increased Axes +1." and "Equip: Decreased Cooking -1.": skill name => canonical stat. */
     public const SKILLS = [
         'Axes' => 'skill_axe', 'Bows' => 'skill_bow', 'Daggers' => 'skill_dagger', 'Fist Weapons' => 'skill_fist',
-        'Polearms' => 'skill_polearm', 'Swords' => 'skill_sword', 'Two-Handed Axes' => 'skill_2h_axe',
+        'Maces' => 'skill_mace', 'Polearms' => 'skill_polearm', 'Swords' => 'skill_sword', 'Two-Handed Axes' => 'skill_2h_axe',
         'Two-Handed Maces' => 'skill_2h_mace', 'Two-Handed Swords' => 'skill_2h_sword', 'Cooking' => 'skill_cooking',
         'Fishing' => 'skill_fishing', 'Herbalism' => 'skill_herbalism', 'Mining' => 'skill_mining', 'Skinning' => 'skill_skinning',
     ];
@@ -35,7 +35,7 @@ final class TooltipParser
     /** Creature types in "+N Attack Power against X" and "damage done to X by magical spells": name => suffix. */
     public const CREATURES = [
         'Beasts' => 'beast', 'Demons' => 'demon', 'Dragonkin' => 'dragonkin', 'Elementals' => 'elemental',
-        'Humanoids' => 'humanoid', 'Mechanical units' => 'mechanical', 'Undead' => 'undead',
+        'Giants' => 'giant', 'Humanoids' => 'humanoid', 'Mechanical units' => 'mechanical', 'Undead' => 'undead',
     ];
 
     /**

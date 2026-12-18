@@ -35,6 +35,12 @@ final class ItemSources
         3456 => ItemRecord::F_RAID_NAXX,
     ];
 
+    /**
+     * Raid zones as a quest's zone. QuestieDB 1.1.15 puts Confront Yeh'kinya (8181) in area 19, the Zul'Gurub
+     * outside the raid in Stranglethorn Vale. Only for quests: mobs in area 19 are not in the raid.
+     */
+    private const QUEST_RAID_ZONES = self::RAID_ZONES + [19 => ItemRecord::F_RAID_ZG];
+
     /** What to call each raid. QuestieDB's zone constants give "Ahn Qiraj" for the temple. */
     public const RAID_NAMES = [
         ItemRecord::F_RAID_MC => 'Molten Core', ItemRecord::F_RAID_ONYXIA => "Onyxia's Lair", ItemRecord::F_RAID_ZG => "Zul'Gurub",
@@ -210,7 +216,7 @@ final class ItemSources
             return null;
         }
         // Questie hides the raids' turn-ins from its map. Any other quest it hides is not in the game.
-        if (isset($q->hiddenQuests[$quest]) && !isset(self::RAID_ZONES[$q->field('Quest', $quest, QuestieDb::QUEST_ZONE)])) {
+        if (isset($q->hiddenQuests[$quest]) && !isset(self::QUEST_RAID_ZONES[$q->field('Quest', $quest, QuestieDb::QUEST_ZONE)])) {
             return null;
         }
         $raids = $this->questRaids($quest, []);
@@ -284,7 +290,7 @@ final class ItemSources
         if ($raids !== [] && !in_array(0, $raids, true)) {
             $any |= array_reduce($raids, static fn (int $all, int $r): int => $all | $r, 0);
         }
-        return $any !== 0 ? self::lastRaid($any) : self::RAID_ZONES[$q->field('Quest', $quest, QuestieDb::QUEST_ZONE)] ?? 0;
+        return $any !== 0 ? self::lastRaid($any) : self::QUEST_RAID_ZONES[$q->field('Quest', $quest, QuestieDb::QUEST_ZONE)] ?? 0;
     }
 
     /**

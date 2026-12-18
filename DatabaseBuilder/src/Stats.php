@@ -83,6 +83,8 @@ final class Stats
         'ITEM_MOD_ATTACK_POWER_VS_HUMANOID_SHORT' => 'ap_humanoid',
         'ITEM_MOD_ATTACK_POWER_VS_UNDEAD_SHORT' => 'ap_undead',
         'ITEM_MOD_ATTACK_POWER_VS_MECHANICAL_SHORT' => 'ap_mechanical',
+        // First seen on build 71427: Strataspike (278614)
+        'ITEM_MOD_ATTACK_POWER_VS_GIANT_SHORT' => 'ap_giant',
         // "Increases damage done to Undead by magical spells and effects by up to N."
         'ITEM_MOD_SPELL_DAMAGE_VS_BEAST_SHORT' => 'sd_beast',
         'ITEM_MOD_SPELL_DAMAGE_VS_DEMON_SHORT' => 'sd_demon',
@@ -95,6 +97,8 @@ final class Stats
         'ITEM_MOD_BOWS_SHORT' => 'skill_bow',
         'ITEM_MOD_DAGGERS_SHORT' => 'skill_dagger',
         'ITEM_MOD_FIST_WEAPONS_SHORT' => 'skill_fist',
+        // One-handed maces. First seen on build 71427: Beastbreaker (278222)
+        'ITEM_MOD_MACES_SHORT' => 'skill_mace',
         'ITEM_MOD_POLEARMS_SHORT' => 'skill_polearm',
         'ITEM_MOD_SWORDS_SHORT' => 'skill_sword',
         'ITEM_MOD_TWOHANDED_AXES_SHORT' => 'skill_2h_axe',

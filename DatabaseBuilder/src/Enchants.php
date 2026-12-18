@@ -71,7 +71,7 @@ final class Enchants
 
     /** Skill line of a skill aura => stat. */
     private const SKILL_STATS = [95 => 'def', 182 => 'skill_herbalism', 185 => 'skill_cooking', 186 => 'skill_mining',
-        356 => 'skill_fishing', 393 => 'skill_skinning', 43 => 'skill_sword', 44 => 'skill_axe', 45 => 'skill_bow',
+        356 => 'skill_fishing', 393 => 'skill_skinning', 43 => 'skill_sword', 44 => 'skill_axe', 45 => 'skill_bow', 54 => 'skill_mace',
         55 => 'skill_2h_sword', 160 => 'skill_2h_mace', 172 => 'skill_2h_axe', 173 => 'skill_dagger',
         229 => 'skill_polearm', 473 => 'skill_fist'];
 
