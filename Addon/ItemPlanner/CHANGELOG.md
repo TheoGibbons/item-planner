@@ -1,5 +1,11 @@
 # Changes
 
+## 0.3.2 (2026-12-18)
+
+### Fixed
+
+- Five leather helms that Leatherworking makes no longer say they drop from dungeon bosses: Defender's, Totemic, Brawler's, Stormrider's and Wisdom's Leather Helm. The bosses drop their patterns, not the helms. Each now says "Crafted: Leatherworking".
+
 ## 0.3.1 (2026-12-17)
 
 The item database rebuilt for game build 1.60.1.71427.

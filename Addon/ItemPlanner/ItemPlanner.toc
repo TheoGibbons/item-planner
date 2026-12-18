@@ -2,7 +2,7 @@
 ## Title: ItemPlanner
 ## Notes: Finds the best gear for a level and your own stat weights. The item database (ItemPlanner_Data) loads the first time it is needed.
 ## Author: Theo
-## Version: 0.3.1
+## Version: 0.3.2
 ## Category: Equipment
 ## X-License: GPL-3.0-only
 ## SavedVariables: ItemPlannerDB
