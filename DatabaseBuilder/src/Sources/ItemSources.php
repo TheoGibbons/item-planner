@@ -70,6 +70,9 @@ final class ItemSources
     /** @var array<int, bool> item ID => true when the game's recipes were its only source, for items asked about */
     public array $fromRecipes = [];
 
+    /** @var array<int, list<int>> item ID => the creatures QuestieDB gave for it that drop its pattern instead */
+    public array $patternDrops = [];
+
     /** @var array<int, int> quest ID => required level including its prerequisite chain */
     private array $questLevelCache = [];
 
@@ -95,6 +98,10 @@ final class ItemSources
         }
 
         $npcs = $q->intList('Item', $itemId, QuestieDb::ITEM_NPC_DROPS);
+        if ($npcs !== [] && $this->dropPattern($itemId, $npcs)) {
+            $this->patternDrops[$itemId] = $npcs;
+            $npcs = [];
+        }
         if ($npcs !== []) {
             [$raids, $outside] = $this->raidsOf('Npc', $npcs, QuestieDb::NPC_ZONE);
             $out[] = $this->source(self::DROP, 0, self::BOTH, 0, $this->dropLabel($npcs), $raids, count($npcs) <= self::SPECIFIC_DROP_MAX_NPCS, $outside);
@@ -206,6 +213,28 @@ final class ItemSources
             $out[] = $this->source(self::CONTAINER, 0, self::BOTH, 0, $name ? "Contained in $name" : 'Containers', 0, false);
         }
         return $out;
+    }
+
+    /**
+     * Whether every creature QuestieDB lists as dropping a crafted item drops the item's pattern. QuestieDB 1.1.15
+     * lists Forever's leather helms (Defender's, Totemic and three more), which only Leatherworking makes, under
+     * some of the 31 dungeon bosses that drop their patterns; Wowhead lists the patterns there and the helms nowhere.
+     *
+     * @param list<int> $npcs
+     */
+    private function dropPattern(int $itemId, array $npcs): bool
+    {
+        $patterns = $this->recipes?->patterns($itemId) ?? [];
+        if ($patterns === []) {
+            return false;
+        }
+        $patternNpcs = [];
+        foreach ($patterns as $pattern) {
+            foreach ($this->questie->intList('Item', $pattern, QuestieDb::ITEM_NPC_DROPS) as $npc) {
+                $patternNpcs[$npc] = true;
+            }
+        }
+        return array_diff_key(array_flip($npcs), $patternNpcs) === [];
     }
 
     /** @return array{kind:int, level:int, faction:int, classMask:int, label:string, raid:bool, specific:bool}|null */

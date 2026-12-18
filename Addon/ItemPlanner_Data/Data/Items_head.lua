@@ -558,18 +558,18 @@ I[250597]={"Enriched Thorium Helm",3,63,58,58,1,4,4,{armor=534,def=8,sp=23,sta=2
 I[250599]={"Stalwart Helm",4,61,56,56,1,4,4,{armor=565,hit=20,sp=38,str=12},0,130,32,3,0,"Crafted: Blacksmithing"}
 I[252447]={"Defender's Leather Hood",3,25,20,20,1,4,2,{armor=76,sta=10,str=8},0,66,32,3,0,"Crafted: Leatherworking"}
 I[252448]={"Totemic Leather Hood",3,25,20,20,1,4,2,{armor=76,sp=9,sta=10},0,66,32,3,0,"Crafted: Leatherworking"}
-I[252455]={"Defender's Leather Helm",3,30,25,25,1,4,2,{armor=84,sta=13,str=12},0,66,34,3,0,"Drop: Kam Deepfury (The Stockade) and 16 more (+1)"}
-I[252456]={"Totemic Leather Helm",3,30,25,25,1,4,2,{armor=84,sp=12,sta=13},0,66,34,3,0,"Drop: Dextren Ward (The Stockade) and 13 more (+1)"}
+I[252455]={"Defender's Leather Helm",3,30,25,25,1,4,2,{armor=84,sta=13,str=12},0,66,32,3,0,"Crafted: Leatherworking"}
+I[252456]={"Totemic Leather Helm",3,30,25,25,1,4,2,{armor=84,sp=12,sta=13},0,66,32,3,0,"Crafted: Leatherworking"}
 I[252482]={"Blue Suede Hat",2,61,56,56,1,4,2,{agi=16,armor=127,sta=7,str=17},0,130,32,3,0,"Crafted: Leatherworking"}
 I[252485]={"Warbear Helm",4,61,56,56,1,4,2,{agi=14,armor=152,sta=33,str=18},0,130,32,3,0,"Crafted: Leatherworking"}
 I[252504]={"Brawler's Leather Hood",3,25,20,20,1,4,2,{agi=8,armor=76,sta=10},0,66,32,3,0,"Crafted: Leatherworking"}
 I[252505]={"Trapper's Leather Hood",3,25,20,20,1,4,2,{armor=76,int=8,sta=10},0,66,32,3,0,"Crafted: Leatherworking"}
 I[252506]={"Stormrider's Leather Hood",3,25,20,20,1,4,2,{armor=76,spi=9,sta=10},0,66,32,3,0,"Crafted: Leatherworking"}
 I[252507]={"Wisdom's Leather Hood",3,25,20,20,1,4,2,{armor=76,heal=17,spelldmg=6,sta=10},0,66,32,3,0,"Crafted: Leatherworking"}
-I[252512]={"Brawler's Leather Helm",3,30,25,25,1,4,2,{agi=10,armor=84,sta=13},0,66,34,3,0,"Drop: Aku'mai (Blackfathom Deeps) (+1)"}
+I[252512]={"Brawler's Leather Helm",3,30,25,25,1,4,2,{agi=10,armor=84,sta=13},0,66,32,3,0,"Crafted: Leatherworking"}
 I[252513]={"Trapper's Leather Helm",3,30,25,25,1,4,2,{armor=84,int=10,sta=13},0,66,32,3,0,"Crafted: Leatherworking"}
-I[252514]={"Stormrider's Leather Helm",3,30,25,25,1,4,2,{armor=84,spi=10,sta=13},0,66,34,3,0,"Drop: Bazil Thredd (The Stockade) and 3 more (+1)"}
-I[252515]={"Wisdom's Leather Helm",3,30,25,25,1,4,2,{armor=84,heal=21,spelldmg=7,sta=13},0,66,34,3,0,"Drop: Twilight Lord Kelris (Blackfathom Deeps) and 1 more (+1)"}
+I[252514]={"Stormrider's Leather Helm",3,30,25,25,1,4,2,{armor=84,spi=10,sta=13},0,66,32,3,0,"Crafted: Leatherworking"}
+I[252515]={"Wisdom's Leather Helm",3,30,25,25,1,4,2,{armor=84,heal=21,spelldmg=7,sta=13},0,66,32,3,0,"Crafted: Leatherworking"}
 I[252555]={"Tooled Leather Crown",2,58,53,53,1,4,2,{armor=122,int=12,sp=14,spi=15},0,130,32,3,0,"Crafted: Leatherworking"}
 I[252561]={"Living Crown",4,61,56,56,1,4,2,{armor=152,heal=73,int=18,spelldmg=25,spi=14},0,130,32,3,0,"Crafted: Leatherworking"}
 I[252581]={"Charged Scorpid Helm",2,53,48,48,1,4,3,{armor=234,int=16,sp=12,spi=10},0,130,32,3,0,"Crafted: Leatherworking"}

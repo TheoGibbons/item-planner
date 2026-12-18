@@ -391,6 +391,11 @@ final class Cli
             foreach (array_keys($season) as $id) {
                 $out[] = sprintf('    %d %s%s', $id, $db->rows[$id]['name'], ($db->rows[$id]['flags'] & ItemRecord::F_KNOWN) ? '' : ' (no other source)');
             }
+            $patternDrops = array_intersect_key($sources->patternDrops, $db->rows);
+            $out[] = sprintf('  QuestieDB\'s drops left out as its pattern\'s, which every one of those creatures drops (%d shipped):', count($patternDrops));
+            foreach ($patternDrops as $id => $npcs) {
+                $out[] = sprintf('    %d %s (%d %s)', $id, $db->rows[$id]['name'], count($npcs), count($npcs) === 1 ? 'creature' : 'creatures');
+            }
         }
         $out[] = '';
         $out[] = 'Level gap (item level minus required level) per quality, used for estimates: ' . json_encode($db->gaps);

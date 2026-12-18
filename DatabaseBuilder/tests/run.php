@@ -571,6 +571,11 @@ if (is_file("$addons/QuestieDB/QuestieDB_Forever.toc")) {
     $check('Bloodsail Shirt: a container, when nothing else gives it', $labels(22742), ["Contained in Buccaneer's Uniform"]);
     $check('Magnificent Cloak: a world drop, not the grab bag that also holds it', $labels(15671), ['World drop']);
     $check('Runic Breastplate: crafted only', $labels(12613), ['Crafted: Blacksmithing']);
+    $check('Totemic Leather Helm: the pattern teaches it', $recipes->patterns(252456), [252817]);
+    $check('Totemic Leather Helm: crafted only; the bosses QuestieDB lists drop its pattern', [$labels(252456), count($sources->patternDrops[252456] ?? [])],
+        [['Crafted: Leatherworking'], 14]);
+    $check('Copper Chain Vest: a drop its pattern does not share stays', [in_array(ItemSources::DROP, array_column($sources->sources(3471), 'kind'), true), isset($sources->patternDrops[3471])],
+        [true, false]);
     $check('Brilliant Gold Ring: only a parcel for a quest, so no source', $labels(9362), []);
     $check('a world drop with random suffixes is counted once', $run(15680, 56, 61, 2)['label'], 'World drop');
     $check('Striker\'s Hauberk: a quest Questie hides, for a token from the temple', [$labels(21366), $run(21370, 60, 81, 4)['label'], $run(21370, 60, 81, 4)['raids']],

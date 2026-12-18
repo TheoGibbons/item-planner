@@ -21,6 +21,9 @@ final class Recipes
 {
     public const TABLES = ['SkillLineAbility', 'SpellEffect'];
 
+    /** Optional: which item teaches which recipe. Without them no item is known as a pattern. */
+    public const PATTERN_TABLES = ['ItemXItemEffect', 'ItemEffect'];
+
     /** Professions that make gear, by skill line, with their names. */
     public const PROFESSIONS = [
         164 => 'Blacksmithing', 165 => 'Leatherworking', 197 => 'Tailoring', 202 => 'Engineering', 333 => 'Enchanting',
@@ -28,6 +31,9 @@ final class Recipes
     ];
 
     private const CREATE_ITEM = 24;
+
+    /** ItemEffect's trigger type for a pattern's effect: learning the recipe spell. */
+    private const LEARN_SPELL = 6;
     private const SEASON_FIRST = 400000;
     private const SEASON_LAST = 999999;
 
@@ -36,6 +42,9 @@ final class Recipes
 
     /** @var array<int, list<int>> item ID => the Season of Discovery recipe spells that alone make it */
     public array $seasonOnly = [];
+
+    /** @var array<int, list<int>> item ID => the items (patterns, plans, formulas) that teach a recipe for it */
+    private array $patterns = [];
 
     /** Null when a table is missing: the build then goes on without them. */
     public static function load(GameData $g): ?self
@@ -75,6 +84,7 @@ final class Recipes
                 $recipes->seasonOnly[$item] = array_keys($spells);
             }
         }
+        $recipes->readPatterns($g, $byItem);
         return $recipes;
     }
 
@@ -82,6 +92,46 @@ final class Recipes
     public function professions(int $item): array
     {
         return $this->makers[$item] ?? [];
+    }
+
+    /** @return list<int> the items that teach a recipe for the item */
+    public function patterns(int $item): array
+    {
+        return $this->patterns[$item] ?? [];
+    }
+
+    /**
+     * A pattern's item effects are a "Learning" spell and, with trigger type 6, the recipe spell it teaches.
+     *
+     * @param array<int, array<int, int>> $byItem item ID => recipe spell => skill line
+     */
+    private function readPatterns(GameData $g, array $byItem): void
+    {
+        foreach (self::PATTERN_TABLES as $table) {
+            if (!is_file(Csv::tablePath($g->sourceDir, $table, $g->build))) {
+                return;
+            }
+        }
+        $makes = [];
+        foreach ($byItem as $item => $spells) {
+            foreach (array_keys($spells) as $spell) {
+                if (!self::isSeason($spell)) {
+                    $makes[$spell][] = $item;
+                }
+            }
+        }
+        $learns = [];
+        foreach (Csv::rows(Csv::tablePath($g->sourceDir, 'ItemEffect', $g->build)) as $r) {
+            if ((int) $r['TriggerType'] === self::LEARN_SPELL && isset($makes[(int) $r['SpellID']])) {
+                $learns[(int) $r['ID']] = (int) $r['SpellID'];
+            }
+        }
+        foreach (Csv::rows(Csv::tablePath($g->sourceDir, 'ItemXItemEffect', $g->build)) as $r) {
+            $spell = $learns[(int) $r['ItemEffectID']] ?? null;
+            foreach ($spell === null ? [] : $makes[$spell] as $item) {
+                $this->patterns[$item][] = (int) $r['ItemID'];
+            }
+        }
     }
 
     private static function isSeason(int $spell): bool
